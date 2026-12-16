@@ -1,0 +1,42 @@
+{
+  "version": "0.4.0",
+  "date": "2026-12-16",
+  "sources": [
+    "Waterloo Mafia research",
+    "Public sources listed in each record",
+    "https://github.com/antoinenivard/dominionlist/blob/e96a0cc7298775dae526a79ec96b976b73a8d470/data/companies.json",
+    "https://github.com/antoinenivard/dominionlist/blob/e96a0cc7298775dae526a79ec96b976b73a8d470/data/investor-alias-map.json",
+    "https://www.velocityincubator.com/companies",
+    "Archived Velocity pages cited in data/velocity-index.json",
+    "https://www.acceleratorcentre.com/our-startups/",
+    "StartupCampWaterloo schedules cited in data/startupcamp-index.json",
+    "Company-only organizer records in data/organizer-affiliations.json"
+  ],
+  "dominion": {
+    "title": "The Dominion List",
+    "author": "Antoine Nivard",
+    "version": "v1.5.3",
+    "revision": "e96a0cc7298775dae526a79ec96b976b73a8d470",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "companies": 253
+  },
+  "velocity": {
+    "profiles": 653,
+    "current_directory": 632,
+    "archive_only": 68
+  },
+  "accelerator_centre": {
+    "url": "https://www.acceleratorcentre.com/our-startups/",
+    "listings": 650,
+    "companies": 634,
+    "velocity_overlap": 86
+  },
+  "startupcamp": {
+    "listings": 42,
+    "ventures": 41
+  },
+  "founders": {
+    "companies": 1092,
+    "entries": 1964
+  }
+}

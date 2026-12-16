@@ -1,0 +1,26 @@
+name: Add a company
+description: "What does the company do, and how is it connected to Waterloo?"
+title: "[add] "
+body:
+  - type: markdown
+    attributes:
+      value: Issues may be public. Please leave out personal contact details and private documents.
+  - type: input
+    id: company
+    attributes:
+      label: Company name or list ID
+    validations:
+      required: true
+  - type: textarea
+    id: request
+    attributes:
+      label: "What does the company do, and how is it connected to Waterloo?"
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Public source URL
+      placeholder: https://example.com/announcement
+    validations:
+      required: true

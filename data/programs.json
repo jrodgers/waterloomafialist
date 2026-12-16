@@ -1,0 +1,223 @@
+[
+  {
+    "name": "AC JumpStart",
+    "kind": "grant",
+    "link": "https://www.acceleratorcentre.com",
+    "about": "Funding and mentoring for early-stage businesses.",
+    "hosts": [
+      "Accelerator Centre"
+    ]
+  },
+  {
+    "name": "AC:RevLab",
+    "kind": "accelerator",
+    "link": "https://www.acceleratorcentre.com",
+    "about": "",
+    "hosts": [
+      "Accelerator Centre"
+    ]
+  },
+  {
+    "name": "AI Grant",
+    "kind": "accelerator",
+    "link": "https://aigrant.com",
+    "about": "",
+    "hosts": []
+  },
+  {
+    "name": "Accelerator Centre",
+    "kind": "accelerator",
+    "link": "https://www.acceleratorcentre.com",
+    "about": "Waterloo accelerator for technology startups.",
+    "hosts": []
+  },
+  {
+    "name": "Aerospace Accelerator",
+    "kind": "accelerator",
+    "link": "https://www.acceleratorcentre.com",
+    "about": "",
+    "hosts": [
+      "Accelerator Centre"
+    ]
+  },
+  {
+    "name": "Akatos",
+    "kind": "community",
+    "hosts": [],
+    "link": "https://akatos.com/companies/",
+    "about": "Links include the Akatos community roster and Arena demos. Neither establishes house residency. A joint event with Builders Club does not establish membership in either group."
+  },
+  {
+    "name": "Builders Club",
+    "kind": "community",
+    "hosts": [],
+    "link": "https://buildersclub.ca/",
+    "about": "Includes companies connected through the club, workshops, founder dinners and demos. Each company counts once."
+  },
+  {
+    "name": "Communitech Rev",
+    "kind": "accelerator",
+    "link": "https://communitech.ca/programs/",
+    "about": "A sales program for technology companies.",
+    "hosts": [
+      "Communitech"
+    ]
+  },
+  {
+    "name": "Conestoga Venture Lab",
+    "kind": "program",
+    "link": "https://research.conestogac.on.ca/conestoga-entrepreneurship-collective/programs/venturelab",
+    "about": "",
+    "hosts": []
+  },
+  {
+    "name": "Creative Destruction Lab (CDL)",
+    "kind": "program",
+    "link": "https://creativedestructionlab.com/",
+    "about": "Mentoring for science and technology ventures.",
+    "hosts": []
+  },
+  {
+    "name": "DMZ (Toronto Metropolitan U)",
+    "kind": "accelerator",
+    "link": "https://dmz.torontomu.ca/",
+    "about": "",
+    "hosts": []
+  },
+  {
+    "name": "Emergent Ventures",
+    "kind": "grant",
+    "link": "https://www.mercatus.org/emergent-ventures",
+    "about": "",
+    "hosts": []
+  },
+  {
+    "name": "Fierce Founders",
+    "kind": "program",
+    "link": "https://communitech.ca/programs/fierce-founders/",
+    "about": "",
+    "hosts": [
+      "Communitech"
+    ]
+  },
+  {
+    "name": "Grebel Peace Incubator",
+    "kind": "program",
+    "link": "https://uwaterloo.ca/grebel/peace-incubator",
+    "about": "",
+    "hosts": []
+  },
+  {
+    "name": "HF0 (Hacker Fellowship Zero)",
+    "kind": "accelerator",
+    "link": "https://www.hf0.com/",
+    "about": "",
+    "hosts": []
+  },
+  {
+    "name": "Lazaridis ScaleUp Program",
+    "kind": "program",
+    "link": "https://lazaridisinstitute.wlu.ca",
+    "about": "A program for leaders of growing Canadian technology companies.",
+    "hosts": []
+  },
+  {
+    "name": "Lightspeed Summer Fellowship",
+    "kind": "program",
+    "link": "https://lsvp.com",
+    "about": "",
+    "hosts": []
+  },
+  {
+    "name": "NEXT Canada",
+    "kind": "accelerator",
+    "link": "https://www.nextcanada.com/",
+    "about": "",
+    "hosts": []
+  },
+  {
+    "name": "Socratica",
+    "kind": "program",
+    "link": "https://socratica.info",
+    "about": "A community that hosts collaborative work sessions.",
+    "hosts": []
+  },
+  {
+    "name": "Techstars Toronto",
+    "kind": "accelerator",
+    "link": "https://www.techstars.com/accelerators/toronto",
+    "about": "The Toronto accelerator in the Techstars network.",
+    "hosts": [
+      "Techstars"
+    ]
+  },
+  {
+    "name": "The Knowledge Society",
+    "kind": "program",
+    "link": "https://tks.world",
+    "about": "",
+    "hosts": []
+  },
+  {
+    "name": "Thiel Fellowship",
+    "kind": "grant",
+    "link": "https://thielfellowship.org/",
+    "about": "Support for young founders pursuing projects outside school.",
+    "hosts": []
+  },
+  {
+    "name": "Velocity (U of Waterloo)",
+    "kind": "incubator",
+    "link": "https://www.velocityincubator.com/",
+    "about": "The University of Waterloo incubator for early-stage companies.",
+    "hosts": []
+  },
+  {
+    "name": "Velocity Fund Finals",
+    "kind": "grant",
+    "link": "https://www.velocityincubator.com",
+    "about": "A pitch competition for early-stage companies.",
+    "hosts": [
+      "Velocity (U of Waterloo)"
+    ]
+  },
+  {
+    "name": "Velocity Momentum Grant",
+    "kind": "grant",
+    "link": "https://uwaterloo.ca/news/velocity-building-momentum-waterloo-startups",
+    "about": "",
+    "hosts": [
+      "Velocity (U of Waterloo)"
+    ]
+  },
+  {
+    "name": "Velocity Venture Fund",
+    "kind": "grant",
+    "link": "https://web.archive.org/web/20130517143531/http://velocity.uwaterloo.ca/funding/vvf/vvf-alumni",
+    "about": "Early University of Waterloo funding competition for student ventures.",
+    "hosts": [
+      "Velocity (U of Waterloo)"
+    ]
+  },
+  {
+    "name": "Waterloo Enterprise Co-op",
+    "kind": "program",
+    "link": "https://uwaterloo.ca/entrepreneurship/enterprise-co-op",
+    "about": "",
+    "hosts": []
+  },
+  {
+    "name": "Y Combinator",
+    "kind": "accelerator",
+    "link": "https://www.ycombinator.com/",
+    "about": "Startup accelerator that organizes companies into batches.",
+    "hosts": []
+  },
+  {
+    "name": "a16z Speedrun",
+    "kind": "accelerator",
+    "link": "https://speedrun.a16z.com/",
+    "about": "An early-stage startup accelerator run by Andreessen Horowitz.",
+    "hosts": []
+  }
+]

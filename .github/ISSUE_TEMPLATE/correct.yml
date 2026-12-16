@@ -1,0 +1,26 @@
+name: Correct a company
+description: "Which fact should change, and what should it say?"
+title: "[correct] "
+body:
+  - type: markdown
+    attributes:
+      value: Issues may be public. Please leave out personal contact details and private documents.
+  - type: input
+    id: company
+    attributes:
+      label: Company name or list ID
+    validations:
+      required: true
+  - type: textarea
+    id: request
+    attributes:
+      label: "Which fact should change, and what should it say?"
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Public source URL
+      placeholder: https://example.com/announcement
+    validations:
+      required: true

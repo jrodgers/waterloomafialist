@@ -1,0 +1,19 @@
+name: Take mine down
+description: "Should we remove the entry or just a reported value?"
+title: "[remove] "
+body:
+  - type: markdown
+    attributes:
+      value: Issues may be public. Please leave out personal contact details and private documents.
+  - type: input
+    id: company
+    attributes:
+      label: Company name or list ID
+    validations:
+      required: true
+  - type: textarea
+    id: request
+    attributes:
+      label: "Should we remove the entry or just a reported value?"
+    validations:
+      required: true

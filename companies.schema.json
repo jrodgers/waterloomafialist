@@ -1,0 +1,384 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+      "id": {
+        "type": "string",
+        "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+      },
+      "name": {
+        "type": "string",
+        "minLength": 1
+      },
+      "website": {
+        "anyOf": [
+          {
+            "type": "string",
+            "format": "uri",
+            "pattern": "^https?://[^\\s]+$"
+          },
+          {
+            "const": ""
+          }
+        ]
+      },
+      "description": {
+        "type": "string"
+      },
+      "hq_city": {
+        "type": "string"
+      },
+      "hq_region": {
+        "type": "string"
+      },
+      "hq_country": {
+        "type": "string"
+      },
+      "founding_year": {
+        "type": ["integer", "null"],
+        "minimum": 0
+      },
+      "industry": {
+        "enum": [
+          "",
+          "Industrial",
+          "Fintech",
+          "Enterprise",
+          "AI",
+          "Crypto",
+          "Health",
+          "Consumer"
+        ]
+      },
+      "stage": {
+        "enum": [
+          "",
+          "Pre-Seed",
+          "Seed",
+          "Early Stage",
+          "Growth",
+          "Bootstrapped",
+          "Private (PE)",
+          "Series A",
+          "Series B",
+          "Series C",
+          "Series D",
+          "Series E",
+          "Series F",
+          "Series G",
+          "Series H",
+          "Series I",
+          "Series L"
+        ]
+      },
+      "status": {
+        "enum": ["", "Private", "Acquired", "Public", "Inactive"]
+      },
+      "yc_batch": {
+        "type": "string"
+      },
+      "capital_raised_usd": {
+        "type": ["integer", "null"],
+        "minimum": 0
+      },
+      "founders": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "name": {
+              "type": "string",
+              "minLength": 1
+            },
+            "role": {
+              "type": "string"
+            },
+            "waterloo_institution": {
+              "type": "string"
+            },
+            "wikipedia_url": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "format": "uri",
+                  "pattern": "^https?://[^\\s]+$"
+                },
+                {
+                  "const": ""
+                }
+              ]
+            }
+          },
+          "required": ["name", "role", "waterloo_institution", "wikipedia_url"]
+        },
+        "minItems": 0,
+        "uniqueItems": true
+      },
+      "funding_rounds": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "date": {
+              "type": "string",
+              "pattern": "^(?:[0-9]{4}(?:-(?:0[1-9]|1[0-2])(?:-(?:0[1-9]|[12][0-9]|3[01]))?)?)?$"
+            },
+            "round": {
+              "type": "string"
+            },
+            "amount_usd": {
+              "type": ["integer", "null"],
+              "minimum": 0
+            },
+            "valuation_usd": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "lead_investors": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              },
+              "minItems": 0,
+              "uniqueItems": true
+            },
+            "other_investors": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              },
+              "minItems": 0,
+              "uniqueItems": true
+            },
+            "source_urls": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "format": "uri",
+                "pattern": "^https?://[^\\s]+$"
+              },
+              "minItems": 1,
+              "uniqueItems": true
+            }
+          },
+          "required": [
+            "date",
+            "round",
+            "amount_usd",
+            "lead_investors",
+            "other_investors",
+            "source_urls"
+          ]
+        },
+        "minItems": 0,
+        "uniqueItems": true
+      },
+      "waterloo_ties": {
+        "type": "array",
+        "items": {
+          "enum": ["founder", "place", "program", "leadership", "event"]
+        },
+        "minItems": 1,
+        "uniqueItems": true
+      },
+      "events": {
+        "type": "array",
+        "uniqueItems": true,
+        "items": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "event": { "const": "StartupCampWaterloo" },
+            "id": { "type": "string" },
+            "name": { "type": "string", "minLength": 1 },
+            "date": { "type": "string", "format": "date" },
+            "role": { "type": "string", "minLength": 1 },
+            "url": { "type": "string", "format": "uri" }
+          },
+          "required": ["event", "id", "name", "date", "role", "url"]
+        }
+      },
+      "portfolios": {
+        "type": "array",
+        "uniqueItems": true,
+        "items": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "name": { "const": "Barn Ventures" },
+            "url": { "const": "https://barnvc.com/" }
+          },
+          "required": ["name", "url"]
+        }
+      },
+      "programs": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "relationship": { "type": "string", "minLength": 1, "maxLength": 160 },
+            "source": { "const": "Organizer records" },
+            "program": {
+              "type": "string",
+              "minLength": 1
+            },
+            "cohorts": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              },
+              "minItems": 0,
+              "uniqueItems": true
+            },
+            "years": {
+              "type": "array",
+              "items": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "minItems": 0,
+              "uniqueItems": true
+            },
+            "source_urls": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "format": "uri",
+                "pattern": "^https?://[^\\s]+$"
+              },
+              "uniqueItems": true
+            }
+          },
+          "if": { "required": ["source"] },
+          "then": {
+            "properties": {
+              "program": { "const": "Builders Club" },
+              "cohorts": { "maxItems": 0 },
+              "years": { "maxItems": 0 },
+              "source_urls": { "maxItems": 0 },
+              "relationship": { "const": "Company affiliation" }
+            },
+            "required": ["relationship"]
+          },
+          "else": { "properties": { "source_urls": { "minItems": 1 } } },
+          "required": ["program", "cohorts", "years", "source_urls"]
+        },
+        "minItems": 0,
+        "uniqueItems": true
+      },
+      "exit": {
+        "anyOf": [
+          {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "date": {
+                "type": "string",
+                "pattern": "^(?:[0-9]{4}(?:-(?:0[1-9]|1[0-2])(?:-(?:0[1-9]|[12][0-9]|3[01]))?)?)?$"
+              },
+              "kind": {
+                "enum": ["acquired", "ipo", "shutdown"]
+              },
+              "acquirer": {
+                "type": "string"
+              },
+              "value_usd": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "source_urls": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "format": "uri",
+                  "pattern": "^https?://[^\\s]+$"
+                },
+                "minItems": 0,
+                "uniqueItems": true
+              }
+            },
+            "required": ["date", "kind", "acquirer", "source_urls"],
+            "if": {
+              "required": ["value_usd"]
+            },
+            "then": {
+              "properties": {
+                "source_urls": {
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "format": "uri",
+                    "pattern": "^https?://[^\\s]+$"
+                  },
+                  "minItems": 1,
+                  "uniqueItems": true
+                }
+              }
+            }
+          },
+          {
+            "type": "null"
+          }
+        ]
+      },
+      "metadata": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "sources": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "format": "uri",
+              "pattern": "^https?://[^\\s]+$"
+            },
+            "uniqueItems": true
+          },
+          "dominion_id": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": ["sources"]
+      }
+    },
+    "if": { "properties": { "metadata": { "properties": { "sources": { "maxItems": 0 } } } } },
+    "then": {
+      "properties": {
+        "programs": { "contains": { "required": ["source"] } }
+      }
+    },
+    "required": [
+      "id",
+      "name",
+      "website",
+      "description",
+      "hq_city",
+      "hq_region",
+      "hq_country",
+      "founding_year",
+      "industry",
+      "stage",
+      "status",
+      "yc_batch",
+      "capital_raised_usd",
+      "founders",
+      "funding_rounds",
+      "waterloo_ties",
+      "programs",
+      "exit",
+      "metadata"
+    ]
+  },
+  "minItems": 1,
+  "uniqueItems": true
+}

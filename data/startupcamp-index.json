@@ -1,0 +1,296 @@
+[
+  {
+    "id": "purple",
+    "name": "Purple",
+    "date": "2007-10-23",
+    "role": "demo proposal",
+    "url": "https://web.archive.org/web/20080622191940/http://barcamp.org/StartupCampWaterloo1"
+  },
+  {
+    "id": "castroller",
+    "name": "CastRoller",
+    "date": "2007-10-23",
+    "role": "demo proposal",
+    "url": "https://web.archive.org/web/20080622191940/http://barcamp.org/StartupCampWaterloo1"
+  },
+  {
+    "id": "village-toolbox",
+    "name": "Village Toolbox",
+    "date": "2007-10-23",
+    "role": "demo proposal",
+    "url": "https://web.archive.org/web/20080622191940/http://barcamp.org/StartupCampWaterloo1"
+  },
+  {
+    "id": "postrank",
+    "name": "AideRSS",
+    "date": "2007-10-23",
+    "role": "launch",
+    "url": "https://web.archive.org/web/20080622191940/http://barcamp.org/StartupCampWaterloo1"
+  },
+  {
+    "id": "slashid-com",
+    "name": "SlashID.com",
+    "date": "2008-02-26",
+    "role": "demo proposal",
+    "url": "https://web.archive.org/web/20080406025827/http://barcamp.org/StartupCampWaterloo2"
+  },
+  {
+    "id": "tagiton-com",
+    "name": "tagiton.com",
+    "date": "2008-02-26",
+    "role": "demo proposal",
+    "url": "https://web.archive.org/web/20080406025827/http://barcamp.org/StartupCampWaterloo2"
+  },
+  {
+    "id": "smartpatterns-com",
+    "name": "smartpatterns.com",
+    "date": "2008-02-26",
+    "role": "demo proposal",
+    "url": "https://web.archive.org/web/20080406025827/http://barcamp.org/StartupCampWaterloo2"
+  },
+  {
+    "id": "chide-it",
+    "name": "chide.it",
+    "date": "2008-02-26",
+    "role": "demo proposal",
+    "url": "https://web.archive.org/web/20080406025827/http://barcamp.org/StartupCampWaterloo2"
+  },
+  {
+    "id": "garage-entrepreneurs",
+    "name": "Garage Entrepreneurs",
+    "date": "2008-02-26",
+    "role": "demo proposal",
+    "url": "https://web.archive.org/web/20080406025827/http://barcamp.org/StartupCampWaterloo2"
+  },
+  {
+    "id": "ghoti-studios",
+    "name": "Ghoti Studios",
+    "date": "2008-02-26",
+    "role": "demo proposal",
+    "url": "https://web.archive.org/web/20080406025827/http://barcamp.org/StartupCampWaterloo2"
+  },
+  {
+    "id": "sudokusweeper",
+    "name": "SudokuSweeper",
+    "date": "2008-02-26",
+    "role": "demo proposal",
+    "url": "https://web.archive.org/web/20080406025827/http://barcamp.org/StartupCampWaterloo2"
+  },
+  {
+    "id": "ubiety-lab",
+    "name": "Ubiety Lab",
+    "date": "2008-06-03",
+    "role": "demo proposal",
+    "url": "https://web.archive.org/web/20080615015541/http://barcamp.org/StartupCampWaterloo"
+  },
+  {
+    "id": "navarra-contracting-group",
+    "name": "Navarra Contracting Group",
+    "date": "2008-06-03",
+    "role": "demo proposal",
+    "url": "https://web.archive.org/web/20080615015541/http://barcamp.org/StartupCampWaterloo"
+  },
+  {
+    "id": "clutterme-inc",
+    "name": "Clutterme Inc",
+    "date": "2008-06-03",
+    "role": "demo proposal",
+    "url": "https://web.archive.org/web/20080615015541/http://barcamp.org/StartupCampWaterloo"
+  },
+  {
+    "id": "dailychallenge",
+    "name": "DailyChallenge",
+    "date": "2008-10-08",
+    "role": "demo proposal",
+    "url": "https://web.archive.org/web/20240311172715/http://barcamp.org/w/page/405052/StartupCampWaterloo4"
+  },
+  {
+    "id": "eqldata-com",
+    "name": "eqldata.com",
+    "date": "2009-02-25",
+    "role": "demo proposal",
+    "url": "https://web.archive.org/web/20240311173638/http://barcamp.org/w/page/405053/StartupCampWaterloo5"
+  },
+  {
+    "id": "startupwiki",
+    "name": "StartupWiki",
+    "date": "2009-02-25",
+    "role": "demo proposal",
+    "url": "https://web.archive.org/web/20240311173638/http://barcamp.org/w/page/405053/StartupCampWaterloo5"
+  },
+  {
+    "id": "ultrasaur-us",
+    "name": "ultrasaur.us",
+    "date": "2009-02-25",
+    "role": "demo proposal",
+    "url": "https://web.archive.org/web/20240311173638/http://barcamp.org/w/page/405053/StartupCampWaterloo5"
+  },
+  {
+    "id": "castroller",
+    "name": "CastRoller",
+    "date": "2009-02-25",
+    "role": "demo proposal",
+    "url": "https://web.archive.org/web/20240311173638/http://barcamp.org/w/page/405053/StartupCampWaterloo5"
+  },
+  {
+    "id": "outwick-com",
+    "name": "outwick.com",
+    "date": "2009-02-25",
+    "role": "demo proposal",
+    "url": "https://web.archive.org/web/20240311173638/http://barcamp.org/w/page/405053/StartupCampWaterloo5"
+  },
+  {
+    "id": "aeryon-labs",
+    "name": "Aeryon Labs",
+    "date": "2009-02-25",
+    "role": "demo proposal",
+    "url": "https://web.archive.org/web/20240311173638/http://barcamp.org/w/page/405053/StartupCampWaterloo5"
+  },
+  {
+    "id": "beyond-180",
+    "name": "Beyond 180",
+    "date": "2010-11-10",
+    "role": "one-minute pitch",
+    "url": "https://web.archive.org/web/20110207165058/http://startupcampwaterloo.org/"
+  },
+  {
+    "id": "classmate",
+    "name": "ClassMate",
+    "date": "2010-11-10",
+    "role": "one-minute pitch",
+    "url": "https://web.archive.org/web/20110207165058/http://startupcampwaterloo.org/"
+  },
+  {
+    "id": "igotihav",
+    "name": "igotihav",
+    "date": "2010-11-10",
+    "role": "one-minute pitch",
+    "url": "https://web.archive.org/web/20110207165058/http://startupcampwaterloo.org/"
+  },
+  {
+    "id": "think-security",
+    "name": "Think Security",
+    "date": "2010-11-10",
+    "role": "one-minute pitch",
+    "url": "https://web.archive.org/web/20110207165058/http://startupcampwaterloo.org/"
+  },
+  {
+    "id": "twitsprout",
+    "name": "TwitSprout",
+    "date": "2010-11-10",
+    "role": "one-minute pitch",
+    "url": "https://web.archive.org/web/20110207165058/http://startupcampwaterloo.org/"
+  },
+  {
+    "id": "waterloo-banking-project",
+    "name": "Waterloo Banking Project",
+    "date": "2010-11-10",
+    "role": "one-minute pitch",
+    "url": "https://web.archive.org/web/20110207165058/http://startupcampwaterloo.org/"
+  },
+  {
+    "id": "will-pwn-4-food",
+    "name": "Will Pwn 4 Food",
+    "date": "2010-11-10",
+    "role": "one-minute pitch",
+    "url": "https://web.archive.org/web/20110207165058/http://startupcampwaterloo.org/"
+  },
+  {
+    "id": "pebble",
+    "name": "Allerta",
+    "date": "2010-11-10",
+    "role": "one-minute pitch",
+    "url": "https://web.archive.org/web/20110207165058/http://startupcampwaterloo.org/"
+  },
+  {
+    "id": "balute",
+    "name": "Balute",
+    "date": "2010-11-10",
+    "role": "one-minute pitch",
+    "url": "https://web.archive.org/web/20110207165058/http://startupcampwaterloo.org/"
+  },
+  {
+    "id": "pocketpose",
+    "name": "PocketPose",
+    "date": "2010-11-10",
+    "role": "one-minute pitch",
+    "url": "https://web.archive.org/web/20110207165058/http://startupcampwaterloo.org/"
+  },
+  {
+    "id": "scribit-systems",
+    "name": "Scribit Systems",
+    "date": "2010-11-10",
+    "role": "one-minute pitch",
+    "url": "https://web.archive.org/web/20110207165058/http://startupcampwaterloo.org/"
+  },
+  {
+    "id": "simply-appointments",
+    "name": "Simply Appointments",
+    "date": "2010-11-10",
+    "role": "one-minute pitch",
+    "url": "https://web.archive.org/web/20110207165058/http://startupcampwaterloo.org/"
+  },
+  {
+    "id": "synekism",
+    "name": "Synekism",
+    "date": "2010-11-10",
+    "role": "one-minute pitch",
+    "url": "https://web.archive.org/web/20110207165058/http://startupcampwaterloo.org/"
+  },
+  {
+    "id": "tribehr",
+    "name": "TribeHR",
+    "date": "2010-11-10",
+    "role": "one-minute pitch",
+    "url": "https://web.archive.org/web/20110207165058/http://startupcampwaterloo.org/"
+  },
+  {
+    "id": "unbound-books",
+    "name": "Unbound books",
+    "date": "2010-11-10",
+    "role": "one-minute pitch",
+    "url": "https://web.archive.org/web/20110207165058/http://startupcampwaterloo.org/"
+  },
+  {
+    "id": "notewagon",
+    "name": "Notewagon",
+    "date": "2010-11-10",
+    "role": "ten-minute pitch",
+    "url": "https://web.archive.org/web/20110207165058/http://startupcampwaterloo.org/"
+  },
+  {
+    "id": "karos-health",
+    "name": "Karos Health",
+    "date": "2010-11-10",
+    "role": "ten-minute pitch",
+    "url": "https://web.archive.org/web/20110207165058/http://startupcampwaterloo.org/"
+  },
+  {
+    "id": "tiny-hippos",
+    "name": "Tiny Hippos",
+    "date": "2010-11-10",
+    "role": "ten-minute pitch",
+    "url": "https://web.archive.org/web/20110207165058/http://startupcampwaterloo.org/"
+  },
+  {
+    "id": "top-hat",
+    "name": "Top Hat Monocle",
+    "date": "2010-11-10",
+    "role": "ten-minute pitch",
+    "url": "https://web.archive.org/web/20110207165058/http://startupcampwaterloo.org/"
+  },
+  {
+    "id": "redwoods-media",
+    "name": "Redwoods Media",
+    "date": "2010-11-10",
+    "role": "ten-minute pitch",
+    "url": "https://web.archive.org/web/20110207165058/http://startupcampwaterloo.org/"
+  },
+  {
+    "id": "miovision",
+    "name": "Miovision",
+    "date": "2010-11-10",
+    "role": "ten-minute pitch",
+    "url": "https://web.archive.org/web/20110207165058/http://startupcampwaterloo.org/"
+  }
+]
