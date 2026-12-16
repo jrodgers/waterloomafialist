@@ -1,0 +1,34 @@
+name: Community review
+on:
+  pull_request_target:
+    types: [opened, synchronize, reopened, ready_for_review]
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  proposal:
+    name: Check proposal
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      # Only trusted main code runs. Read the proposed JSON as a blob without checking out the PR.
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          ref: ${{ github.event.pull_request.base.sha }}
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+        with:
+          node-version: 22
+      - run: npm ci --ignore-scripts
+      - name: Validate only the proposed data
+        env:
+          BASE: ${{ github.event.pull_request.base.sha }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+          NUMBER: ${{ github.event.pull_request.number }}
+        run: |
+          set -eu
+          [[ "$NUMBER" =~ ^[0-9]+$ ]]
+          git fetch -q --no-tags https://github.com/jrodgers/waterloomafialist.git "refs/pull/$NUMBER/head"
+          test "$(git rev-parse FETCH_HEAD)" = "$HEAD_SHA"
+          node scripts/proposal.cjs
