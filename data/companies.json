@@ -60936,6 +60936,70 @@
     }
   },
   {
+    "id": "opslevel",
+    "name": "OpsLevel",
+    "website": "https://www.opslevel.com/",
+    "description": "OpsLevel builds an internal developer portal for teams to catalog services, track ownership and manage software delivery.",
+    "hq_city": "",
+    "hq_region": "",
+    "hq_country": "",
+    "founding_year": null,
+    "industry": "",
+    "stage": "",
+    "status": "",
+    "yc_batch": "",
+    "capital_raised_usd": 20000000,
+    "founders": [
+      {
+        "name": "Kenneth Rose",
+        "role": "Co-founder",
+        "waterloo_institution": "University of Waterloo",
+        "wikipedia_url": ""
+      },
+      {
+        "name": "John Laban",
+        "role": "Co-founder",
+        "waterloo_institution": "University of Waterloo",
+        "wikipedia_url": ""
+      }
+    ],
+    "funding_rounds": [
+      {
+        "date": "2020-11",
+        "round": "Seed",
+        "amount_usd": 5000000,
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://betakit.com/opslevel-raises-15-million-series-a-funding-for-developer-portal/"
+        ]
+      },
+      {
+        "date": "2022-03",
+        "round": "Series A",
+        "amount_usd": 15000000,
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://techcrunch.com/2022/03/01/opslevel-raises-15m-to-help-developers-manage-their-microservices/"
+        ]
+      }
+    ],
+    "waterloo_ties": [
+      "founder"
+    ],
+    "programs": [],
+    "exit": null,
+    "metadata": {
+      "sources": [
+        "https://www.opslevel.com/about",
+        "https://betakit.com/opslevel-raises-15-million-series-a-funding-for-developer-portal/",
+        "https://github.com/jrodgers/waterloomafialist/issues/1",
+        "https://techcrunch.com/2022/03/01/opslevel-raises-15m-to-help-developers-manage-their-microservices/"
+      ]
+    }
+  },
+  {
     "id": "optifab",
     "name": "OptiFab",
     "website": "https://www.opti-fab.com/",
