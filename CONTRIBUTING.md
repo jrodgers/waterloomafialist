@@ -21,3 +21,9 @@ For a new company with a documented local operation, choose a unique lowercase I
 ## How review works
 
 Automated checks validate format, privacy patterns, duplicate IDs, names and website domains, and the source URL format. A maintainer checks the source itself and the Waterloo connection. An edit requires new approval. Accepted changes enter the reviewed research record and are published by automation. The maintainer closes the PR after publication. Public PRs never merge directly into the generated list.
+
+## Submit a founder-connected company
+
+Use the Add a company issue form. One founder who attended the University of Waterloo, Wilfrid Laurier University or Conestoga College, or lived in Waterloo Region, is enough. The company can operate anywhere. Include the exact company name, website, founder names and public evidence for the connection. Cite a source for each funding round, including the currency. Omit personal profile links and contact details.
+
+The daily import checks new additions against the Dominion List and independently researched records. Verified matches can publish automatically. Missing evidence, ambiguous matches and conflicts stay open for research. Editing the issue triggers a new evidence check.
