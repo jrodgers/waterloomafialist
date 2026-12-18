@@ -9,11 +9,13 @@ body:
     id: company
     attributes:
       label: Company name or list ID
+      description: Use the current name here and include former names in the description below.
     validations:
       required: true
   - type: textarea
     id: request
     attributes:
+      description: Include the company website, any former names and evidence of a local founder, operations, program or CEO leading the company from Waterloo Region. Please specify the currency for funding amounts.
       label: "What does the company do, and how is it connected to Waterloo?"
     validations:
       required: true

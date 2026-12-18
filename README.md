@@ -1,12 +1,12 @@
 # The Waterloo Mafia List
 
-A research dataset of companies connected to Waterloo through a founder, local operations or a program. A founder may have studied, taught or conducted research at a local institution. A company may have started, built a product or gone through incubation in the region. Its headquarters can be anywhere.
+A research dataset of companies connected to Waterloo through a founder, local operations, leadership or a program. A founder may have studied, taught or conducted research at a local institution. A company may have started, built a product or gone through incubation in the region. Its headquarters can be anywhere.
 
 [Companies](data/companies.json) · [Programs](data/programs.json) · [Version and sources](data/metadata.json) · [Releases](https://github.com/jrodgers/waterloomafialist/releases)
 
 ## Read the list
 
-The December 16, 2026 snapshot covers 2,019 companies and ventures, 501 funding rounds and 1,853 links to 29 programs and communities. Company details, including funding and location, can be incomplete. [Suggest a correction](#corrections-and-removal).
+The December 18, 2026 snapshot covers 2,023 companies and ventures, 503 funding rounds and 1,853 links to 29 programs and communities. Company details, including funding and location, can be incomplete. [Suggest a correction](#corrections-and-removal).
 
 The website and CSV export use the same company records. The directory includes only programs with a documented company or founder link. We keep unlinked programs separately for research. The optional `events` and `portfolios` arrays distinguish historical listings and investments from program participation.
 
@@ -34,13 +34,13 @@ This edition includes companies at different levels of documentation. We conside
 | `place` | The company started, operated or developed a product in the region. |
 | `program` | A local program or community links to the company or a founder. This can include remote teams. |
 | `event` | A historical event schedule lists the venture. |
-| `leadership` | A company leader mentored Waterloo founders. |
+| `leadership` | A current CEO leads the company from Waterloo Region, or a company leader has mentored Waterloo founders. |
 
 1,098 entries have only a program connection. To filter for founders or local operations, use `[c for c in companies if set(c["waterloo_ties"]) & {"founder", "place"}]`. Program participation does not imply investment. The [directory](data/programs.json) gives program details.
 
 ### Founder coverage
 
-Of 2,019 ventures, 1,092 have at least one named founder. The 1,964 founder entries count company relationships. One person can start several ventures. A blank list means we have no confirmed names in this edition. A populated list can still be incomplete.
+Of 2,023 ventures, 1,095 have at least one named founder. The 1,969 founder entries count company relationships. One person can start several ventures. A blank list means we have no confirmed names in this edition. A populated list can still be incomplete.
 
 | Source group | With a named founder | Total ventures |
 | --- | ---: | ---: |
@@ -48,7 +48,7 @@ Of 2,019 ventures, 1,092 have at least one named founder. The 1,964 founder entr
 | Accelerator Centre roster | 226 | 634 |
 | StartupCampWaterloo schedules | 13 | 41 |
 
-The groups overlap. The [people index](data/people-index.json) links 593 founder credits to specific public sources. For earlier credits, consult the company’s `metadata.sources`. Sources include archived Velocity profiles, Accelerator Centre interviews, public company team pages and the [Waterloo Mathematics founder directory](https://uwaterloo.ca/math/entrepreneurship-and-innovation/startups-and-founders).
+The groups overlap. The [people index](data/people-index.json) links 598 founder credits to specific public sources. For earlier credits, consult the company’s `metadata.sources`. Sources include archived Velocity profiles, Accelerator Centre interviews, public company team pages and the [Waterloo Mathematics founder directory](https://uwaterloo.ca/math/entrepreneurship-and-innovation/startups-and-founders).
 
 The index also records one project creator credit and 19 proposed presenter credits. Only explicit founder or co-founder evidence qualifies for `founders`. A demo proposal records the person named on the schedule. For example, William Spaetzel [described creating CastRoller](https://www.marketingovercoffee.com/2007/06/27/businessweek/) and appeared on two demo lists. These credits do not establish that he founded an incorporated company.
 
@@ -90,7 +90,7 @@ The data files are generated. A pull request can illustrate a correction. We clo
 
 ## Cite this edition
 
-> Waterloo Mafia. *The Waterloo Mafia List*, version 0.4.0, December 16, 2026. https://github.com/jrodgers/waterloomafialist. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+> Waterloo Mafia. *The Waterloo Mafia List*, version 0.4.1, December 18, 2026. https://github.com/jrodgers/waterloomafialist. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
 For records with a Dominion ID and for the alias map, also credit Antoine Nivard, [The Dominion List v1.5.3](https://github.com/antoinenivard/dominionlist/tree/e96a0cc7298775dae526a79ec96b976b73a8d470), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), adapted by Waterloo Mafia. Indicate changes when redistributing it. The [data license](LICENSE-DATA) covers our data. The [MIT license](LICENSE) covers the scripts. Linked sites retain their own terms.
 

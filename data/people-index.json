@@ -3707,5 +3707,23 @@
     "name": "John Laban",
     "role": "founder",
     "url": "https://www.opslevel.com/about"
+  },
+  {
+    "id": "stackfwd",
+    "name": "Rob Darling",
+    "role": "founder",
+    "url": "https://github.com/jrodgers/waterloomafialist/issues/2"
+  },
+  {
+    "id": "mantle",
+    "name": "Amar Varma",
+    "role": "founder",
+    "url": "https://uwaterloo.ca/engineering/news/alums-startup-lands-105m-and-launches-new-equity-management"
+  },
+  {
+    "id": "mantle",
+    "name": "Amit Jethani",
+    "role": "founder",
+    "url": "https://amitjethani.com/"
   }
 ]

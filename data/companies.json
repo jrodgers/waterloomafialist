@@ -25487,6 +25487,35 @@
     }
   },
   {
+    "id": "drugbank",
+    "name": "DrugBank",
+    "website": "https://www.drugbank.com/",
+    "description": "DrugBank combines drug, target and clinical trial data for pharmaceutical research. CEO Lisa Downey leads the Edmonton company from Waterloo.",
+    "hq_city": "Edmonton",
+    "hq_region": "AB",
+    "hq_country": "CA",
+    "founding_year": null,
+    "industry": "",
+    "stage": "",
+    "status": "",
+    "yc_batch": "",
+    "capital_raised_usd": null,
+    "founders": [],
+    "funding_rounds": [],
+    "waterloo_ties": [
+      "leadership"
+    ],
+    "programs": [],
+    "exit": null,
+    "metadata": {
+      "sources": [
+        "https://blog.drugbank.com/drugbank-announces-leadership-transition-as-company-accelerates-into-ai-driven-future/",
+        "https://betakit.com/university-of-alberta-spinout-drugbank-closes-9-million-from-brightspark-amplitude-theodorus-to-fuel-drug-discovery-with-its-data-platform/",
+        "https://github.com/jrodgers/waterloomafialist/issues/4"
+      ]
+    }
+  },
+  {
     "id": "dspfactory",
     "name": "Dspfactory",
     "website": "",
@@ -51614,6 +51643,50 @@
     "metadata": {
       "sources": [
         "https://www.acceleratorcentre.com/our-startups/"
+      ]
+    }
+  },
+  {
+    "id": "mantle",
+    "name": "Mantle",
+    "website": "https://withmantle.com/",
+    "description": "Mantle, developed by Ten Key Labs, helps companies manage equity and gives institutional investors tools to track private funds.",
+    "hq_city": "Toronto",
+    "hq_region": "ON",
+    "hq_country": "CA",
+    "founding_year": 2022,
+    "industry": "",
+    "stage": "",
+    "status": "",
+    "yc_batch": "",
+    "capital_raised_usd": null,
+    "founders": [
+      {
+        "name": "Amar Varma",
+        "role": "Co-founder",
+        "waterloo_institution": "University of Waterloo",
+        "wikipedia_url": ""
+      },
+      {
+        "name": "Amit Jethani",
+        "role": "Co-founder",
+        "waterloo_institution": "University of Waterloo",
+        "wikipedia_url": ""
+      }
+    ],
+    "funding_rounds": [],
+    "waterloo_ties": [
+      "founder"
+    ],
+    "programs": [],
+    "exit": null,
+    "metadata": {
+      "sources": [
+        "https://uwaterloo.ca/engineering/news/alums-startup-lands-105m-and-launches-new-equity-management",
+        "https://amitjethani.com/",
+        "https://withmantle.com/",
+        "https://betakit.com/ten-key-labs-secures-10-5-million-launches-ai-equity-management-tool-for-founders/",
+        "https://github.com/jrodgers/waterloomafialist/issues/3"
       ]
     }
   },
@@ -81411,6 +81484,41 @@
         "https://betakit.com/waterloo-cycling-startup-stac-performance-acquired-by-4iiii-innovations/",
         "https://bicycleretailer.com/industry-news/2019/05/05/4iiii-innovations-acquires-stac-performance-line-indoor-trainers",
         "https://uwaterloo.ca/math/entrepreneurship-and-innovation/startups-and-founders"
+      ]
+    }
+  },
+  {
+    "id": "stackfwd",
+    "name": "StackFwd",
+    "website": "https://stackfwd.com/",
+    "description": "StackFwd helps teams build internal apps with AI coding assistants while IT controls access, infrastructure and deployment.",
+    "hq_city": "",
+    "hq_region": "",
+    "hq_country": "",
+    "founding_year": null,
+    "industry": "",
+    "stage": "",
+    "status": "",
+    "yc_batch": "",
+    "capital_raised_usd": null,
+    "founders": [
+      {
+        "name": "Rob Darling",
+        "role": "Founder",
+        "waterloo_institution": "",
+        "wikipedia_url": ""
+      }
+    ],
+    "funding_rounds": [],
+    "waterloo_ties": [
+      "founder"
+    ],
+    "programs": [],
+    "exit": null,
+    "metadata": {
+      "sources": [
+        "https://stackfwd.com/",
+        "https://github.com/jrodgers/waterloomafialist/issues/2"
       ]
     }
   },
