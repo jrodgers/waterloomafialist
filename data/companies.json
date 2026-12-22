@@ -162,7 +162,14 @@
         ]
       }
     ],
-    "exit": null,
+    "exit": {
+      "date": "",
+      "kind": "acquired",
+      "acquirer": "QS Quacquarelli Symonds",
+      "source_urls": [
+        "https://www.qs.com/insights/qs-acquires-1mentor-to-help-bridge-the-skills-gap-in-higher-education"
+      ]
+    },
     "metadata": {
       "sources": [
         "https://uwaterloo.ca/engineering/news/alums-ai-driven-startup-acquired-global-leader-higher",
@@ -565,9 +572,13 @@
     "programs": [],
     "exit": {
       "kind": "acquired",
-      "date": "2020-11",
+      "date": "2021-02-25",
       "acquirer": "Deca Games (Embracer Group)",
-      "source_urls": []
+      "source_urls": [
+        "https://embracer.com/wp-content/uploads/2021/08/Embracer-Annual-Report-and-Sustainability-Report-2021.pdf#page=130",
+        "https://embracer.com/wp-content/uploads/2022/11/Embracer-Q2-22-23-EN-B.pdf#page=57",
+        "https://www.embracer.com/releases/embracer-group-acquires-a-thinking-ape-entertainment/"
+      ]
     },
     "metadata": {
       "sources": [
@@ -692,9 +703,12 @@
     "programs": [],
     "exit": {
       "kind": "acquired",
-      "date": "2000",
+      "date": "2000-09-28",
       "acquirer": "Redback Networks",
-      "source_urls": []
+      "source_urls": [
+        "https://www.sec.gov/Archives/edgar/data/1081290/000109238800000732/0001.txt",
+        "https://www.sec.gov/Archives/edgar/data/1081290/000109238800000732/0003.txt"
+      ]
     },
     "metadata": {
       "sources": [
@@ -778,7 +792,15 @@
       "place"
     ],
     "programs": [],
-    "exit": null,
+    "exit": {
+      "date": "",
+      "kind": "acquired",
+      "acquirer": "Quadbridge",
+      "source_urls": [
+        "https://www.quadbridge.com/quadbridge-continues-to-grow-its-it-services-by-acquiring-able-one/",
+        "https://www.newswire.ca/news-releases/quadbridge-continues-to-grow-its-it-services-by-acquiring-able-one-854400990.html"
+      ]
+    },
     "metadata": {
       "sources": [
         "https://www.cbinsights.com/company/ableonecom"
@@ -2555,10 +2577,11 @@
     "programs": [],
     "exit": {
       "kind": "acquired",
-      "date": "2021-05",
+      "date": "2021-04-15",
       "acquirer": "Global Clean Energy Holdings",
       "source_urls": [
-        "https://www.crunchbase.com/organization/agribody-technologies"
+        "https://www.crunchbase.com/organization/agribody-technologies",
+        "https://www.sec.gov/Archives/edgar/data/748790/000157587221000193/gceh-20210630.htm"
       ]
     },
     "metadata": {
@@ -89258,7 +89281,20 @@
         "wikipedia_url": ""
       }
     ],
-    "funding_rounds": [],
+    "funding_rounds": [
+      {
+        "date": "2026-04-13",
+        "round": "Accelerator",
+        "amount_usd": 500000,
+        "lead_investors": [
+          "Y Combinator"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.totalis.trade/blogs/yc-500k-usdc"
+        ]
+      }
+    ],
     "waterloo_ties": [
       "founder",
       "program"

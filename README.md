@@ -6,7 +6,7 @@ A research dataset of companies connected to Waterloo through a founder, local o
 
 ## Read the list
 
-The December 22, 2026 snapshot covers 2,034 companies and ventures, 542 funding rounds and 1,853 links to 29 programs and communities. Company details, including funding and location, can be incomplete. [Suggest a correction](#corrections-and-removal).
+The December 22, 2026 snapshot covers 2,034 companies and ventures, 543 funding rounds and 1,853 links to 29 programs and communities. Company details, including funding and location, can be incomplete. [Suggest a correction](#corrections-and-removal).
 
 The website and CSV export use the same company records. The directory includes only programs with a documented company or founder link. We keep unlinked programs separately for research. The optional `events` and `portfolios` arrays distinguish historical listings and investments from program participation.
 
