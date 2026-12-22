@@ -1261,7 +1261,41 @@
         "wikipedia_url": ""
       }
     ],
-    "funding_rounds": [],
+    "funding_rounds": [
+      {
+        "date": "2019-01-16",
+        "round": "Seed",
+        "amount_usd": null,
+        "lead_investors": [],
+        "other_investors": [
+          "Real Ventures",
+          "Globalive Technology",
+          "Pool Global Partners",
+          "Epic Capital Management"
+        ],
+        "source_urls": [
+          "https://www.prnewswire.com/news-releases/cryopreservation-company-acorn-biolabs-closes-3-3m-seed-funding-and-ramps-towards-consumer-launch-300779814.html"
+        ]
+      },
+      {
+        "date": "2024-05-29",
+        "round": "Series A",
+        "amount_usd": 8000000,
+        "lead_investors": [
+          "Merz Aesthetics"
+        ],
+        "other_investors": [
+          "TELUS Global Ventures",
+          "MDE Investments",
+          "The Leslie Group",
+          "Lee Li Holdings"
+        ],
+        "source_urls": [
+          "https://www.fasken.com/en/experience/2024/02/acorn-biolabs-closes-series-a-funding-round-led-by-merz-aesthetics",
+          "https://www.americanmedspa.org/news/merz-aesthetics-invests-in-regenerative-aesthetics-innovation-leading-series-a-funding-of-acorn-biolabs/"
+        ]
+      }
+    ],
     "waterloo_ties": [
       "founder",
       "place"
@@ -1421,7 +1455,44 @@
         "wikipedia_url": ""
       }
     ],
-    "funding_rounds": [],
+    "funding_rounds": [
+      {
+        "date": "2023-01",
+        "round": "Pre-seed",
+        "amount_usd": null,
+        "lead_investors": [
+          "2048 Ventures"
+        ],
+        "other_investors": [
+          "Blue Vision Capital",
+          "Powerhouse Ventures"
+        ],
+        "source_urls": [
+          "https://buildingventures.com/investments/our-investment-in-adaptis/",
+          "https://betakit.com/adaptis-secures-2-million-cad-to-help-building-owners-move-to-net-zero-with-ai/"
+        ]
+      },
+      {
+        "date": "2024",
+        "round": "Seed",
+        "amount_usd": 4000000,
+        "lead_investors": [
+          "Building Ventures"
+        ],
+        "other_investors": [
+          "MetaProp",
+          "2048 Ventures",
+          "Powerhouse Ventures",
+          "Blue Vision Capital"
+        ],
+        "source_urls": [
+          "https://buildingventures.com/companies/adaptis/",
+          "https://buildingventures.com/investments/our-investment-in-adaptis/",
+          "https://uwaterloo.ca/news/adaptis-helps-building-owners-and-operators",
+          "https://www.metaprop.com/blog/backing-adaptis-real-estates-decarbonization-operating-system"
+        ]
+      }
+    ],
     "waterloo_ties": [
       "program"
     ],
@@ -2073,7 +2144,21 @@
         "wikipedia_url": ""
       }
     ],
-    "funding_rounds": [],
+    "funding_rounds": [
+      {
+        "date": "2015-10-23",
+        "round": "Growth financing",
+        "amount_usd": null,
+        "lead_investors": [],
+        "other_investors": [
+          "Summit Partners"
+        ],
+        "source_urls": [
+          "https://www.summitpartners.com/news/aeryon-labs-inc-secures-60-million-in-growth-financing",
+          "https://communitech.ca/technews/drone-maker-aeryon-labs-takes-flight-with-60-million-investment.html"
+        ]
+      }
+    ],
     "waterloo_ties": [
       "founder",
       "event"
@@ -2081,9 +2166,12 @@
     "programs": [],
     "exit": {
       "kind": "acquired",
-      "date": "2019-01",
+      "date": "2019-01-28",
       "acquirer": "FLIR Systems",
-      "source_urls": []
+      "source_urls": [
+        "https://www.sec.gov/Archives/edgar/data/354908/000035490819000018/flir-12312018x10k.htm",
+        "https://www.sec.gov/Archives/edgar/data/354908/000035490819000002/form8-kex991aeryonlabs.htm"
+      ]
     },
     "metadata": {
       "sources": [
@@ -2410,7 +2498,14 @@
       "place"
     ],
     "programs": [],
-    "exit": null,
+    "exit": {
+      "kind": "acquired",
+      "date": "2010-06-03",
+      "acquirer": "Allied Motion Technologies",
+      "source_urls": [
+        "https://www.sec.gov/Archives/edgar/data/46129/000110465910044582/a10-15904_110q.htm"
+      ]
+    },
     "metadata": {
       "sources": [
         "http://www.communitech.org:80/Zine/Newsevents/transcripts/richard_black.shtml",
@@ -2691,7 +2786,18 @@
         "wikipedia_url": ""
       }
     ],
-    "funding_rounds": [],
+    "funding_rounds": [
+      {
+        "date": "2025-12-11",
+        "round": "SOFII loan",
+        "amount_usd": null,
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://cfwesternontario.ca/ahead-simulations-receives-sofii-support-to-transform-the-future-of-hearing-care/"
+        ]
+      }
+    ],
     "waterloo_ties": [
       "program"
     ],
@@ -2874,7 +2980,15 @@
       "place"
     ],
     "programs": [],
-    "exit": null,
+    "exit": {
+      "kind": "acquired",
+      "date": "2016-04-01",
+      "acquirer": "Senstar Corporation",
+      "source_urls": [
+        "https://www.sec.gov/Archives/edgar/data/896494/000117891316006056/exhibit_99-2.htm",
+        "https://www.sec.gov/Archives/edgar/data/896494/000091066216000200/ex99_1.htm"
+      ]
+    },
     "metadata": {
       "sources": [
         "https://ipvm.com/reports/vms-company-aimetis-acquired-by-senstar",
@@ -3213,7 +3327,7 @@
     "founding_year": 2013,
     "industry": "Industrial",
     "stage": "Seed",
-    "status": "Private",
+    "status": "Public",
     "yc_batch": "S14",
     "capital_raised_usd": null,
     "founders": [
@@ -3241,6 +3355,21 @@
         "other_investors": [],
         "source_urls": [
           "https://www.ycombinator.com/companies/alchemy"
+        ]
+      },
+      {
+        "date": "2025-09",
+        "round": "Financing",
+        "amount_usd": null,
+        "lead_investors": [],
+        "other_investors": [
+          "NameSilo Technologies",
+          "Pathfinder Asset Management",
+          "Pembroke Management"
+        ],
+        "source_urls": [
+          "https://uwaterloo.ca/news/made-by-waterloo-alchemy-nanotechnology",
+          "https://communitech.ca/insights/alchemy-secures-6m-to-scale-global-defence-and-automotive-innovations.html"
         ]
       }
     ],
@@ -3273,7 +3402,16 @@
         ]
       }
     ],
-    "exit": null,
+    "exit": {
+      "kind": "ipo",
+      "date": "2026-07-09",
+      "acquirer": "",
+      "source_urls": [
+        "https://www.newsfilecorp.com/release/304575?lang=fr",
+        "https://www.alchemynano.com/investors",
+        "https://uwaterloo.ca/news/made-by-waterloo-alchemy-nanotechnology"
+      ]
+    },
     "metadata": {
       "sources": [
         "https://uwaterloo.ca/engineering/startup-list",
@@ -3410,7 +3548,20 @@
     "yc_batch": "",
     "capital_raised_usd": null,
     "founders": [],
-    "funding_rounds": [],
+    "funding_rounds": [
+      {
+        "date": "2017-04-19",
+        "round": "Strategic investment",
+        "amount_usd": null,
+        "lead_investors": [],
+        "other_investors": [
+          "Intact Ventures"
+        ],
+        "source_urls": [
+          "https://www.alertlabs.com/post/alert-labs-announces-intact-ventures-as-strategic-investor"
+        ]
+      }
+    ],
     "waterloo_ties": [
       "place"
     ],
@@ -3424,7 +3575,15 @@
         ]
       }
     ],
-    "exit": null,
+    "exit": {
+      "kind": "acquired",
+      "date": "2018-08-23",
+      "acquirer": "Watsco, Inc.",
+      "source_urls": [
+        "https://www.sec.gov/Archives/edgar/data/105016/000119312518322537/R14.htm",
+        "https://www.watsco.com/newsitem/watsco-completes-acquisition-of-alert-labs-inc/"
+      ]
+    },
     "metadata": {
       "sources": [
         "https://betakit.com/alert-labs-acquired-by-florida-based-hvac-distributor-watsco/",
