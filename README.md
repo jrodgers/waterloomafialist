@@ -6,7 +6,7 @@ A research dataset of companies connected to Waterloo through a founder, local o
 
 ## Read the list
 
-The December 22, 2026 snapshot covers 2,023 companies and ventures, 537 funding rounds and 1,853 links to 29 programs and communities. Company details, including funding and location, can be incomplete. [Suggest a correction](#corrections-and-removal).
+The December 22, 2026 snapshot covers 2,034 companies and ventures, 537 funding rounds and 1,853 links to 29 programs and communities. Company details, including funding and location, can be incomplete. [Suggest a correction](#corrections-and-removal).
 
 The website and CSV export use the same company records. The directory includes only programs with a documented company or founder link. We keep unlinked programs separately for research. The optional `events` and `portfolios` arrays distinguish historical listings and investments from program participation.
 
@@ -40,7 +40,7 @@ This edition includes companies at different levels of documentation. We conside
 
 ### Founder coverage
 
-Of 2,023 ventures, 1,095 have at least one named founder. The 1,969 founder entries count company relationships. One person can start several ventures. A blank list means we have no confirmed names in this edition. A populated list can still be incomplete.
+Of 2,034 ventures, 1,098 have at least one named founder. The 1,975 founder entries count company relationships. One person can start several ventures. A blank list means we have no confirmed names in this edition. A populated list can still be incomplete.
 
 | Source group | With a named founder | Total ventures |
 | --- | ---: | ---: |
@@ -48,7 +48,7 @@ Of 2,023 ventures, 1,095 have at least one named founder. The 1,969 founder entr
 | Accelerator Centre roster | 226 | 634 |
 | StartupCampWaterloo schedules | 13 | 41 |
 
-The groups overlap. The [people index](data/people-index.json) links 598 founder credits to specific public sources. For earlier credits, consult the company’s `metadata.sources`. Sources include archived Velocity profiles, Accelerator Centre interviews, public company team pages and the [Waterloo Mathematics founder directory](https://uwaterloo.ca/math/entrepreneurship-and-innovation/startups-and-founders).
+The groups overlap. The [people index](data/people-index.json) links 604 founder credits to specific public sources. For earlier credits, consult the company’s `metadata.sources`. Sources include archived Velocity profiles, Accelerator Centre interviews, public company team pages and the [Waterloo Mathematics founder directory](https://uwaterloo.ca/math/entrepreneurship-and-innovation/startups-and-founders).
 
 The index also records one project creator credit and 19 proposed presenter credits. Only explicit founder or co-founder evidence qualifies for `founders`. A demo proposal records the person named on the schedule. For example, William Spaetzel [described creating CastRoller](https://www.marketingovercoffee.com/2007/06/27/businessweek/) and appeared on two demo lists. These credits do not establish that he founded an incorporated company.
 

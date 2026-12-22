@@ -19747,6 +19747,33 @@
     }
   },
   {
+    "id": "conavi-medical-inc",
+    "name": "Conavi Medical Inc.",
+    "website": "https://conavi.com/",
+    "description": "",
+    "hq_city": "",
+    "hq_region": "",
+    "hq_country": "",
+    "founding_year": null,
+    "industry": "",
+    "stage": "",
+    "status": "",
+    "yc_batch": "",
+    "capital_raised_usd": null,
+    "founders": [],
+    "funding_rounds": [],
+    "waterloo_ties": [
+      "founder"
+    ],
+    "programs": [],
+    "exit": null,
+    "metadata": {
+      "sources": [
+        "https://uwaterloo.ca/engineering/startup-list"
+      ]
+    }
+  },
+  {
     "id": "conelabs-inc",
     "name": "ConeLabs Inc.",
     "website": "https://conelabs.ai/",
@@ -23397,6 +23424,33 @@
     "metadata": {
       "sources": [
         "https://www.velocityincubator.com/company/demystify"
+      ]
+    }
+  },
+  {
+    "id": "densify",
+    "name": "Densify",
+    "website": "https://densify.com/",
+    "description": "",
+    "hq_city": "",
+    "hq_region": "",
+    "hq_country": "",
+    "founding_year": null,
+    "industry": "",
+    "stage": "",
+    "status": "",
+    "yc_batch": "",
+    "capital_raised_usd": null,
+    "founders": [],
+    "funding_rounds": [],
+    "waterloo_ties": [
+      "founder"
+    ],
+    "programs": [],
+    "exit": null,
+    "metadata": {
+      "sources": [
+        "https://uwaterloo.ca/engineering/startup-list"
       ]
     }
   },
@@ -28628,6 +28682,33 @@
         "https://www.businesswire.com/news/home/20260507803803/en/"
       ],
       "dominion_id": "espa-ai"
+    }
+  },
+  {
+    "id": "essential-clinic",
+    "name": "Essential Clinic",
+    "website": "https://essentialclinic.ca/",
+    "description": "",
+    "hq_city": "",
+    "hq_region": "",
+    "hq_country": "",
+    "founding_year": null,
+    "industry": "",
+    "stage": "",
+    "status": "",
+    "yc_batch": "",
+    "capital_raised_usd": null,
+    "founders": [],
+    "funding_rounds": [],
+    "waterloo_ties": [
+      "founder"
+    ],
+    "programs": [],
+    "exit": null,
+    "metadata": {
+      "sources": [
+        "https://uwaterloo.ca/engineering/startup-list"
+      ]
     }
   },
   {
@@ -45825,6 +45906,33 @@
     }
   },
   {
+    "id": "keyhole",
+    "name": "Keyhole",
+    "website": "https://keyhole.co/",
+    "description": "",
+    "hq_city": "",
+    "hq_region": "",
+    "hq_country": "",
+    "founding_year": null,
+    "industry": "",
+    "stage": "",
+    "status": "",
+    "yc_batch": "",
+    "capital_raised_usd": null,
+    "founders": [],
+    "funding_rounds": [],
+    "waterloo_ties": [
+      "founder"
+    ],
+    "programs": [],
+    "exit": null,
+    "metadata": {
+      "sources": [
+        "https://uwaterloo.ca/engineering/startup-list"
+      ]
+    }
+  },
+  {
     "id": "kharis-infrastructure-solutions-corp",
     "name": "Kharis Infrastructure Solutions Corp.",
     "website": "https://kharissystems.com/",
@@ -49457,6 +49565,33 @@
     "exit": null,
     "metadata": {
       "sources": []
+    }
+  },
+  {
+    "id": "loginid",
+    "name": "LoginID",
+    "website": "https://loginid.io/",
+    "description": "",
+    "hq_city": "",
+    "hq_region": "",
+    "hq_country": "",
+    "founding_year": null,
+    "industry": "",
+    "stage": "",
+    "status": "",
+    "yc_batch": "",
+    "capital_raised_usd": null,
+    "founders": [],
+    "funding_rounds": [],
+    "waterloo_ties": [
+      "founder"
+    ],
+    "programs": [],
+    "exit": null,
+    "metadata": {
+      "sources": [
+        "https://uwaterloo.ca/engineering/startup-list"
+      ]
     }
   },
   {
@@ -59326,6 +59461,59 @@
     }
   },
   {
+    "id": "nulogy",
+    "name": "Nulogy",
+    "website": "https://nulogy.com/",
+    "description": "Supply chain software for manufacturers and their partners.",
+    "hq_city": "",
+    "hq_region": "",
+    "hq_country": "",
+    "founding_year": null,
+    "industry": "Enterprise",
+    "stage": "",
+    "status": "",
+    "yc_batch": "",
+    "capital_raised_usd": null,
+    "founders": [
+      {
+        "name": "Jason Tham",
+        "role": "",
+        "waterloo_institution": "University of Waterloo",
+        "wikipedia_url": ""
+      },
+      {
+        "name": "Sean Kirby",
+        "role": "",
+        "waterloo_institution": "University of Waterloo",
+        "wikipedia_url": ""
+      },
+      {
+        "name": "Kevin Wong",
+        "role": "",
+        "waterloo_institution": "University of Waterloo",
+        "wikipedia_url": ""
+      },
+      {
+        "name": "Jason Yuen",
+        "role": "",
+        "waterloo_institution": "University of Waterloo",
+        "wikipedia_url": ""
+      }
+    ],
+    "funding_rounds": [],
+    "waterloo_ties": [
+      "founder"
+    ],
+    "programs": [],
+    "exit": null,
+    "metadata": {
+      "sources": [
+        "https://uwaterloo.ca/systems-design-engineering/news/alumni-company-lands-20m-growth-innovation",
+        "https://uwaterloo.ca/engineering/startup-list"
+      ]
+    }
+  },
+  {
     "id": "numa-robotics",
     "name": "Numa Robotics",
     "website": "",
@@ -63481,6 +63669,41 @@
     }
   },
   {
+    "id": "passage",
+    "name": "Passage",
+    "website": "https://passage.com/",
+    "description": "Financing for international students pursuing education in Canada.",
+    "hq_city": "",
+    "hq_region": "",
+    "hq_country": "",
+    "founding_year": null,
+    "industry": "Fintech",
+    "stage": "",
+    "status": "",
+    "yc_batch": "",
+    "capital_raised_usd": null,
+    "founders": [
+      {
+        "name": "Martin Basiri",
+        "role": "",
+        "waterloo_institution": "University of Waterloo",
+        "wikipedia_url": ""
+      }
+    ],
+    "funding_rounds": [],
+    "waterloo_ties": [
+      "founder"
+    ],
+    "programs": [],
+    "exit": null,
+    "metadata": {
+      "sources": [
+        "https://uwaterloo.ca/engineering/news/applyboard-co-founder-launches-new-venture",
+        "https://www.passage.com/students/blog/seed-funding"
+      ]
+    }
+  },
+  {
     "id": "passintel",
     "name": "PassIntel",
     "website": "",
@@ -64970,6 +65193,33 @@
         "https://creativedestructionlab.com/companies/phantom-photonics/",
         "https://uwaterloo.ca/news/global-futures/stealth-quantum-sensors-unlock-possibilities-anywhere-gps",
         "https://www.velocityincubator.com/company/phantom-photonics-inc"
+      ]
+    }
+  },
+  {
+    "id": "pharmachieve",
+    "name": "PharmAchieve",
+    "website": "https://pharmachieve.com/",
+    "description": "",
+    "hq_city": "",
+    "hq_region": "",
+    "hq_country": "",
+    "founding_year": null,
+    "industry": "",
+    "stage": "",
+    "status": "",
+    "yc_batch": "",
+    "capital_raised_usd": null,
+    "founders": [],
+    "funding_rounds": [],
+    "waterloo_ties": [
+      "founder"
+    ],
+    "programs": [],
+    "exit": null,
+    "metadata": {
+      "sources": [
+        "https://uwaterloo.ca/engineering/startup-list"
       ]
     }
   },
@@ -77509,6 +77759,33 @@
     }
   },
   {
+    "id": "shoebox",
+    "name": "Shoebox",
+    "website": "",
+    "description": "",
+    "hq_city": "",
+    "hq_region": "",
+    "hq_country": "",
+    "founding_year": null,
+    "industry": "",
+    "stage": "",
+    "status": "",
+    "yc_batch": "",
+    "capital_raised_usd": null,
+    "founders": [],
+    "funding_rounds": [],
+    "waterloo_ties": [
+      "founder"
+    ],
+    "programs": [],
+    "exit": null,
+    "metadata": {
+      "sources": [
+        "https://uwaterloo.ca/engineering/startup-list"
+      ]
+    }
+  },
+  {
     "id": "shopreeal",
     "name": "ShopReeal",
     "website": "",
@@ -78016,6 +78293,41 @@
         "https://web.archive.org/web/20181111011955/http://velocity.uwaterloo.ca/companies/",
         "https://web.archive.org/web/20200803035412/http://velocity.uwaterloo.ca/companies/",
         "https://www.velocityincubator.com/company/signal"
+      ]
+    }
+  },
+  {
+    "id": "signal-1",
+    "name": "Signal 1",
+    "website": "https://signal1.ai/",
+    "description": "Predictive software that helps hospitals plan patient care and discharge.",
+    "hq_city": "",
+    "hq_region": "",
+    "hq_country": "",
+    "founding_year": null,
+    "industry": "Health",
+    "stage": "",
+    "status": "",
+    "yc_batch": "",
+    "capital_raised_usd": null,
+    "founders": [
+      {
+        "name": "Tomi Poutanen",
+        "role": "",
+        "waterloo_institution": "University of Waterloo",
+        "wikipedia_url": ""
+      }
+    ],
+    "funding_rounds": [],
+    "waterloo_ties": [
+      "founder"
+    ],
+    "programs": [],
+    "exit": null,
+    "metadata": {
+      "sources": [
+        "https://uwaterloo.ca/engineering/news/alum-startup-deploys-ai-grand-river-hospital",
+        "https://signal1.ai/wp-content/uploads/2024/11/S1-TechOverview-Oct2024.pdf"
       ]
     }
   },
@@ -91183,6 +91495,33 @@
         "https://web.archive.org/web/20160603131136/http://velocity.uwaterloo.ca/companies/",
         "https://web.archive.org/web/20170602020629/http://velocity.uwaterloo.ca/companies/",
         "https://web.archive.org/web/20170904162602/http://velocity.uwaterloo.ca/companies/"
+      ]
+    }
+  },
+  {
+    "id": "uforis-vr",
+    "name": "uForis VR",
+    "website": "https://uforis.com/",
+    "description": "",
+    "hq_city": "",
+    "hq_region": "",
+    "hq_country": "",
+    "founding_year": null,
+    "industry": "",
+    "stage": "",
+    "status": "",
+    "yc_batch": "",
+    "capital_raised_usd": null,
+    "founders": [],
+    "funding_rounds": [],
+    "waterloo_ties": [
+      "founder"
+    ],
+    "programs": [],
+    "exit": null,
+    "metadata": {
+      "sources": [
+        "https://uwaterloo.ca/engineering/startup-list"
       ]
     }
   },

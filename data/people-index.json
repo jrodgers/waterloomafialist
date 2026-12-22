@@ -1636,6 +1636,30 @@
     "url": "https://thevarsity.ca/2012/02/13/notewagon-founders-behind-university-meme-trend/"
   },
   {
+    "id": "nulogy",
+    "name": "Jason Tham",
+    "role": "founder",
+    "url": "https://uwaterloo.ca/systems-design-engineering/news/alumni-company-lands-20m-growth-innovation"
+  },
+  {
+    "id": "nulogy",
+    "name": "Sean Kirby",
+    "role": "founder",
+    "url": "https://uwaterloo.ca/systems-design-engineering/news/alumni-company-lands-20m-growth-innovation"
+  },
+  {
+    "id": "nulogy",
+    "name": "Kevin Wong",
+    "role": "founder",
+    "url": "https://uwaterloo.ca/systems-design-engineering/news/alumni-company-lands-20m-growth-innovation"
+  },
+  {
+    "id": "nulogy",
+    "name": "Jason Yuen",
+    "role": "founder",
+    "url": "https://uwaterloo.ca/systems-design-engineering/news/alumni-company-lands-20m-growth-innovation"
+  },
+  {
     "id": "numr-inc",
     "name": "Amitayu Basu",
     "role": "founder",
@@ -1755,6 +1779,12 @@
     "name": "Tina Chan",
     "role": "founder",
     "url": "https://web.archive.org/web/20200803035412/http://velocity.uwaterloo.ca/companies/"
+  },
+  {
+    "id": "passage",
+    "name": "Martin Basiri",
+    "role": "founder",
+    "url": "https://uwaterloo.ca/engineering/news/applyboard-co-founder-launches-new-venture"
   },
   {
     "id": "patient-pro",
@@ -2212,6 +2242,12 @@
     "name": "Tamara Bain",
     "role": "founder",
     "url": "https://web.archive.org/web/20200803035412/http://velocity.uwaterloo.ca/companies/"
+  },
+  {
+    "id": "signal-1",
+    "name": "Tomi Poutanen",
+    "role": "founder",
+    "url": "https://uwaterloo.ca/engineering/news/alum-startup-deploys-ai-grand-river-hospital"
   },
   {
     "id": "simpledirect",
