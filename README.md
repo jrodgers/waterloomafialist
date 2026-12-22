@@ -6,7 +6,7 @@ A research dataset of companies connected to Waterloo through a founder, local o
 
 ## Read the list
 
-The December 22, 2026 snapshot covers 2,034 companies and ventures, 551 funding rounds and 1,853 links to 29 programs and communities. Company details, including funding and location, can be incomplete. [Suggest a correction](#corrections-and-removal).
+The December 22, 2026 snapshot covers 2,034 companies and ventures, 557 funding rounds and 1,853 links to 29 programs and communities. Company details, including funding and location, can be incomplete. [Suggest a correction](#corrections-and-removal).
 
 The website and CSV export use the same company records. The directory includes only programs with a documented company or founder link. We keep unlinked programs separately for research. The optional `events` and `portfolios` arrays distinguish historical listings and investments from program participation.
 
@@ -77,7 +77,7 @@ This edition adapts 253 records from [The Dominion List v1.5.3 by Antoine Nivard
 To combine the two lists, join `metadata.dominion_id` here to `id` in the pinned [upstream data](https://github.com/antoinenivard/dominionlist/blob/e96a0cc7298775dae526a79ec96b976b73a8d470/data/companies.json). Do this before counting companies or summing capital. Our own IDs persist across editions. The [redirect file](data/redirects.json) maps retired IDs to surviving IDs after merges.
 
 - Dates preserve the available precision, including `YYYY` and `YYYY-MM`. Empty strings, empty arrays and nulls indicate missing or unclassified information. An active company with unknown ownership has a blank status.
-- Amounts are in USD. This edition includes 37 reported round valuations and two acquisition values. Only figures with a supporting link appear in `valuation_usd` and `value_usd`. Reported amounts may be approximate. Check the linked announcement for transaction terms and timing.
+- Amounts are in USD. This edition includes 43 reported round valuations and two acquisition values. Only figures with a supporting link appear in `valuation_usd` and `value_usd`. Reported amounts may be approximate. Check the linked announcement for transaction terms and timing.
 - Company descriptions are original summaries where available. A blank description leaves the linked source as the starting point for research.
 
 ## Corrections and removal

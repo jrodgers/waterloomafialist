@@ -3968,7 +3968,37 @@
         "wikipedia_url": ""
       }
     ],
-    "funding_rounds": [],
+    "funding_rounds": [
+      {
+        "date": "2022-04-07",
+        "round": "Seed",
+        "amount_usd": null,
+        "lead_investors": [],
+        "other_investors": [
+          "Toyota Ventures",
+          "Mistletoe"
+        ],
+        "source_urls": [
+          "https://www.prnewswire.com/news-releases/alora-creates-salt-tolerant-rice-plants-rebrands-to-expand-scope-and-recieves-investment-from-toyota-ventures-and-mistletoe-301520207.html",
+          "https://www.alora.world/"
+        ]
+      },
+      {
+        "date": "2026-03-03",
+        "round": "Financing",
+        "amount_usd": null,
+        "lead_investors": [
+          "Neglected Climate Opportunities Fund"
+        ],
+        "other_investors": [
+          "Toyota Ventures"
+        ],
+        "source_urls": [
+          "https://www.prnewswire.com/news-releases/alora-appoints-adam-helms-as-ceo-secures-funding-from-grantham-environmental-trust-and-toyota-ventures-302701895.html",
+          "https://www.alora.world/"
+        ]
+      }
+    ],
     "waterloo_ties": [
       "program"
     ],
@@ -4025,7 +4055,28 @@
         "wikipedia_url": ""
       }
     ],
-    "funding_rounds": [],
+    "funding_rounds": [
+      {
+        "date": "2021-05-19",
+        "round": "Pre-seed",
+        "amount_usd": null,
+        "lead_investors": [
+          "Garage Capital",
+          "Amplify Capital"
+        ],
+        "other_investors": [
+          "Globalive Capital",
+          "Panache Ventures",
+          "Ramen Ventures",
+          "Spacecadet Ventures",
+          "Presstar"
+        ],
+        "source_urls": [
+          "https://www.osler.com/en/about-us/representative-work/alt-tex/",
+          "https://presstar.com/alt-tex-raises-1-5m-to-scale-waste-to-wardrobe-fabric/"
+        ]
+      }
+    ],
     "waterloo_ties": [
       "founder",
       "place"
@@ -5258,34 +5309,93 @@
     ],
     "funding_rounds": [
       {
+        "date": "2018-07-04",
+        "round": "Series A",
+        "amount_usd": null,
+        "lead_investors": [
+          "Artiman Ventures"
+        ],
+        "other_investors": [
+          "500 Startups",
+          "Candou Ventures",
+          "Think+"
+        ],
+        "source_urls": [
+          "https://www.applyboard.com/blog/applyboard-announces-funding"
+        ]
+      },
+      {
+        "date": "2019-05-27",
+        "round": "Series B",
+        "amount_usd": null,
+        "lead_investors": [
+          "Anthos Capital"
+        ],
+        "other_investors": [
+          "Artiman Ventures"
+        ],
+        "source_urls": [
+          "https://www.applyboard.com/blog/applyboard-announces-55-million-series-b-funding"
+        ]
+      },
+      {
         "date": "2020-05",
-        "round": "Round",
-        "amount_usd": null,
-        "lead_investors": [],
-        "other_investors": [],
+        "round": "Series C",
+        "amount_usd": 72000000,
+        "lead_investors": [
+          "Drive Capital"
+        ],
+        "other_investors": [
+          "Fidelity Investments Canada ULC",
+          "Business Development Bank of Canada",
+          "Anthos Capital",
+          "Artiman Ventures",
+          "Garage Capital",
+          "Plug and Play Tech Center",
+          "Candou Ventures"
+        ],
         "source_urls": [
+          "https://www.applyboard.com/blog/applyboard-raises-100-million-series-c",
+          "https://www.applyboard.com/blog/70-million-series-c-extension-ets-partnership",
           "https://en.wikipedia.org/wiki/ApplyBoard"
         ]
       },
       {
-        "date": "2020-09",
+        "date": "2020-09-16",
         "round": "Series C extension",
-        "amount_usd": null,
+        "amount_usd": 55000000,
         "lead_investors": [],
-        "other_investors": [],
+        "other_investors": [
+          "ETS Strategic Capital",
+          "Index Ventures",
+          "Blue Cloud Ventures",
+          "Harmonic Growth Partners"
+        ],
         "source_urls": [
+          "https://www.applyboard.com/blog/70-million-series-c-extension-ets-partnership",
           "https://en.wikipedia.org/wiki/ApplyBoard"
         ]
       },
       {
-        "date": "2021-06",
+        "date": "2021-06-15",
         "round": "Series D",
         "amount_usd": 300000000,
-        "lead_investors": [],
-        "other_investors": [],
+        "lead_investors": [
+          "Ontario Teachers’ Pension Plan Board"
+        ],
+        "other_investors": [
+          "Fidelity Management & Research Company LLC",
+          "BDC",
+          "Harmonic Growth Partners",
+          "Index Ventures",
+          "Garage Capital",
+          "Blue Cloud Ventures"
+        ],
         "source_urls": [
+          "https://www.applyboard.com/blog/applyboard-series-d-funding",
           "https://betakit.com/applyboard-raises-375-million-cad-series-d-at-4-billion-valuation/"
-        ]
+        ],
+        "valuation_usd": 3200000000
       }
     ],
     "waterloo_ties": [
@@ -5430,7 +5540,21 @@
         "wikipedia_url": ""
       }
     ],
-    "funding_rounds": [],
+    "funding_rounds": [
+      {
+        "date": "2025-09-24",
+        "round": "Project funding",
+        "amount_usd": null,
+        "lead_investors": [],
+        "other_investors": [
+          "NorthX Climate Tech"
+        ],
+        "source_urls": [
+          "https://northx.ca/announcements/northx-invests-in-three-canadian-energy-storage-innovators",
+          "https://northx.ca/project/aqua-cell"
+        ]
+      }
+    ],
     "waterloo_ties": [
       "place"
     ],
@@ -5528,7 +5652,15 @@
       "place"
     ],
     "programs": [],
-    "exit": null,
+    "exit": {
+      "kind": "acquired",
+      "date": "",
+      "acquirer": "Rocscience",
+      "source_urls": [
+        "https://www.rocscience.com/learning/rocscience-completes-acquisition-of-aquanty-to-strengthen-leadership-in-water-resources-and-hydroclimate-analytics",
+        "https://uwaterloo.ca/computer-science/news/aquanty-water-modelling-company-co-founded-peter-forsyth-acquired-rocscience"
+      ]
+    },
     "metadata": {
       "sources": [
         "https://uwaterloo.ca/daily-bulletin/2026-02-13#water-modelling-company-aquanty-acquired",
@@ -6410,7 +6542,15 @@
       "place"
     ],
     "programs": [],
-    "exit": null,
+    "exit": {
+      "kind": "acquired",
+      "date": "",
+      "acquirer": "Doxim",
+      "source_urls": [
+        "https://uwaterloo.ca/engineering/startup-list",
+        "https://www.mnp.ca/en/services/corporate-finance/transactions/doxim"
+      ]
+    },
     "metadata": {
       "sources": [
         "https://pitchbook.com/profiles/company/97830-19"
