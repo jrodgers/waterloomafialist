@@ -6881,7 +6881,25 @@
         "wikipedia_url": ""
       }
     ],
-    "funding_rounds": [],
+    "funding_rounds": [
+      {
+        "date": "2026-11-09",
+        "round": "Financing",
+        "amount_usd": null,
+        "lead_investors": [
+          "MapleVC"
+        ],
+        "other_investors": [
+          "Stand Together Ventures Lab",
+          "Conversion Capital",
+          "Original Capital"
+        ],
+        "source_urls": [
+          "https://www.newswire.com/news/astral-raises-5-5m-to-bring-its-ai-tutor-to-families-in-all-50-states",
+          "https://stventureslab.com/insights/press-releases/astral-raises-55m-to-unlock-the-next-renaissance-through-hyper-personalized-education"
+        ]
+      }
+    ],
     "waterloo_ties": [
       "founder"
     ],
@@ -7509,7 +7527,7 @@
     ],
     "funding_rounds": [
       {
-        "date": "",
+        "date": "2024",
         "round": "Seed",
         "amount_usd": 500000,
         "lead_investors": [],
@@ -7517,7 +7535,8 @@
           "YC"
         ],
         "source_urls": [
-          "https://www.crunchbase.com/organization/attunement"
+          "https://www.crunchbase.com/organization/attunement",
+          "https://uwaterloo.ca/news/four-waterloo-founded-startups-earn-2-million-seed-funding"
         ]
       }
     ],
@@ -15054,7 +15073,8 @@
       "date": "2021",
       "acquirer": "ilumivu",
       "source_urls": [
-        "https://www.crunchbase.com/organization/cardiogram"
+        "https://www.crunchbase.com/organization/cardiogram",
+        "https://ilumivu.com/2021/10/ilumivu-announces-acquisition-of-cardiogram-and-series-a-investment-round-to-accelerate-personalized-decision-support-solutions-for-healthcare/"
       ]
     },
     "metadata": {
@@ -15995,7 +16015,7 @@
     ],
     "funding_rounds": [
       {
-        "date": "",
+        "date": "2025",
         "round": "Seed",
         "amount_usd": 500000,
         "lead_investors": [],
@@ -16003,7 +16023,8 @@
           "YC"
         ],
         "source_urls": [
-          "https://www.crunchbase.com/organization/cenote"
+          "https://www.crunchbase.com/organization/cenote",
+          "https://uwaterloo.ca/computer-science/news/alum-qa-how-landing-er-led-kristy-gao-y-combinator"
         ]
       }
     ],
@@ -23896,19 +23917,26 @@
     ],
     "funding_rounds": [
       {
-        "date": "2017-03",
+        "date": "2017-03-15",
         "round": "Seed",
         "amount_usd": 2000000,
-        "lead_investors": [],
+        "lead_investors": [
+          "Joe Lonsdale (8VC)"
+        ],
         "other_investors": [
-          "8VC",
           "Cherubic",
           "Garage Capital",
           "OVO Fund",
-          "Partech"
+          "Partech",
+          "Beehive",
+          "Partech Ventures",
+          "Sway Ventures",
+          "Garage VC",
+          "Pierre Lamond"
         ],
         "source_urls": [
-          "https://www.diamond.io/about"
+          "https://www.diamond.io/about",
+          "https://www.prnewswire.com/news-releases/diamond-raises-2-million-to-revolutionize-personal-data-management-300423633.html"
         ]
       }
     ],
@@ -25251,7 +25279,7 @@
     ],
     "funding_rounds": [
       {
-        "date": "",
+        "date": "2024",
         "round": "Seed",
         "amount_usd": 500000,
         "lead_investors": [],
@@ -25259,7 +25287,8 @@
           "YC"
         ],
         "source_urls": [
-          "https://www.crunchbase.com/organization/draftaid"
+          "https://www.crunchbase.com/organization/draftaid",
+          "https://uwaterloo.ca/news/four-waterloo-founded-startups-earn-2-million-seed-funding"
         ]
       }
     ],
@@ -59928,9 +59957,10 @@
     "exit": {
       "kind": "acquired",
       "date": "2024-04",
-      "acquirer": "Avanade",
+      "acquirer": "EY",
       "source_urls": [
-        "https://www.crunchbase.com/organization/nuvalence"
+        "https://www.ey.com/en_ca/newsroom/2024/04/ey-acquires-nuvalence-expanding-digital-engineering-and-gen-ai-capabilities",
+        "https://www.ey.com/en_us/newsroom/2024/04/nuvalence-joins-ey-expanding-digital-engineering-and-generative-ai-capabilities"
       ]
     },
     "metadata": {
@@ -74667,16 +74697,18 @@
     ],
     "funding_rounds": [
       {
-        "date": "2025-12",
+        "date": "2025-12-08",
         "round": "Pre-Seed",
         "amount_usd": 1000000,
-        "lead_investors": [],
-        "other_investors": [
+        "lead_investors": [
           "Boost VC",
           "Nova Threshold"
         ],
+        "other_investors": [],
         "source_urls": [
-          "https://www.crunchbase.com/organization/rotostitch"
+          "https://www.crunchbase.com/organization/rotostitch",
+          "https://www.prnewswire.com/news-releases/rotostitch-raises-1m-in-pre-seed-funding-to-revolutionize-apparel-manufacturing-302634690.html",
+          "https://uwaterloo.ca/engineering/news/alums-startup-gets-funds-improve-how-clothes-are-made"
         ]
       }
     ],
@@ -88706,7 +88738,7 @@
     ],
     "funding_rounds": [
       {
-        "date": "2025-11",
+        "date": "2025-11-26",
         "round": "Pre-Seed",
         "amount_usd": 2100000,
         "lead_investors": [
@@ -88717,7 +88749,8 @@
           "Panache Ventures"
         ],
         "source_urls": [
-          "https://www.finsmes.com/2025/11/the-intelligent-search-company-raises-us2-1m-in-pre-seed-funding.html"
+          "https://www.finsmes.com/2025/11/the-intelligent-search-company-raises-us2-1m-in-pre-seed-funding.html",
+          "https://finance.yahoo.com/news/intelligent-search-company-tisc-emerges-140000410.html"
         ]
       }
     ],
@@ -89396,7 +89429,7 @@
     ],
     "funding_rounds": [
       {
-        "date": "",
+        "date": "2024",
         "round": "Seed",
         "amount_usd": 500000,
         "lead_investors": [],
@@ -89404,7 +89437,9 @@
           "YC"
         ],
         "source_urls": [
-          "https://www.crunchbase.com/organization/tower"
+          "https://www.crunchbase.com/organization/tower",
+          "https://uwaterloo.ca/computer-science/news/alum-qa-tower-discusses-their-y-combinator-and-uwaterloo",
+          "https://cs.uwaterloo.ca/news/cs-founded-startups-earn-millions-seed-funding"
         ]
       }
     ],
