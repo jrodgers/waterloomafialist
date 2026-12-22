@@ -11648,12 +11648,15 @@
         "date": "2023",
         "round": "Pre-Seed",
         "amount_usd": 4000000,
-        "lead_investors": [],
-        "other_investors": [
+        "lead_investors": [
           "Maple VC"
         ],
+        "other_investors": [
+          "Altos Ventures"
+        ],
         "source_urls": [
-          "https://www.crunchbase.com/organization/blockus"
+          "https://www.crunchbase.com/organization/blockus",
+          "https://www.prnewswire.com/news-releases/all-in-one-web3-gaming-ecosystem-blockus-raises-4m-pre-seed-after-completing-a16z-incubator-program-302085489.html"
         ]
       }
     ],
@@ -12234,7 +12237,14 @@
       "founder"
     ],
     "programs": [],
-    "exit": null,
+    "exit": {
+      "kind": "acquired",
+      "acquirer": "ModMed",
+      "date": "",
+      "source_urls": [
+        "https://www.modmed.com/press-release/modmed-acquires-bonsai-health-to-accelerate-ai-powered-patient-engagement/"
+      ]
+    },
     "metadata": {
       "sources": [
         "https://github.com/antoinenivard/dominionlist/blob/e96a0cc7298775dae526a79ec96b976b73a8d470/data/companies.json"
@@ -14463,15 +14473,16 @@
     ],
     "funding_rounds": [
       {
-        "date": "2023-10",
+        "date": "2023-10-25",
         "round": "Series A",
         "amount_usd": 6500000,
-        "lead_investors": [],
-        "other_investors": [
-          "Nevcaut"
+        "lead_investors": [
+          "Nevcaut Ventures"
         ],
+        "other_investors": [],
         "source_urls": [
-          "https://www.crunchbase.com/organization/canopy-connect"
+          "https://www.crunchbase.com/organization/canopy-connect",
+          "https://www.prweb.com/releases/canopy-connect-raises-6-5m-series-a-led-by-nevcaut-ventures-301964140.html"
         ]
       }
     ],
@@ -15786,19 +15797,22 @@
     ],
     "funding_rounds": [
       {
-        "date": "2025-03",
+        "date": "2025-03-12",
         "round": "Seed",
         "amount_usd": 6000000,
-        "lead_investors": [],
+        "lead_investors": [
+          "Kindred Ventures"
+        ],
         "other_investors": [
           "BoxGroup",
           "Factorial",
           "Karman",
-          "Kindred",
-          "Refactor"
+          "Refactor",
+          "Otherwise"
         ],
         "source_urls": [
-          "https://www.crunchbase.com/organization/causal-labs"
+          "https://www.crunchbase.com/organization/causal-labs",
+          "https://kindredventures.com/announcement/causal-labs-pioneering-ai-driven-physics-models-to-address-causal-intelligence/"
         ]
       }
     ],
@@ -22921,13 +22935,16 @@
         ]
       },
       {
-        "date": "",
-        "round": "Pre-Seed",
+        "date": "2025-11-11",
+        "round": "Seed",
         "amount_usd": 4500000,
-        "lead_investors": [],
+        "lead_investors": [
+          "Y Combinator"
+        ],
         "other_investors": [],
         "source_urls": [
-          "https://www.crunchbase.com/organization/decoda-health"
+          "https://www.crunchbase.com/organization/decoda-health",
+          "https://decodahealth.com/blog/announcing-decoda"
         ]
       }
     ],
@@ -28134,13 +28151,16 @@
     ],
     "funding_rounds": [
       {
-        "date": "",
+        "date": "2022-02-23",
         "round": "Seed",
         "amount_usd": 3600000,
-        "lead_investors": [],
+        "lead_investors": [
+          "Rally Ventures"
+        ],
         "other_investors": [],
         "source_urls": [
-          "https://www.crunchbase.com/organization/epoch"
+          "https://www.crunchbase.com/organization/epoch",
+          "https://www.prnewswire.com/news-releases/epoch-raises-3-6m-to-make-employee-experiences-more-engaging-301487772.html"
         ]
       }
     ],
@@ -28882,7 +28902,26 @@
         "wikipedia_url": ""
       }
     ],
-    "funding_rounds": [],
+    "funding_rounds": [
+      {
+        "date": "2023-07-12",
+        "round": "Seed",
+        "amount_usd": 7000000,
+        "lead_investors": [
+          "Khosla Ventures"
+        ],
+        "other_investors": [
+          "South Park Commons",
+          "Bling Capital",
+          "SciFi VC",
+          "Able Partners",
+          "Bow Capital"
+        ],
+        "source_urls": [
+          "https://www.prweb.com/releases/Eureka_Health_Launches_with_7_million_For_Patient_Led_Platform_To_Share_and_Discover_Better_Treatments/prweb19437147.htm"
+        ]
+      }
+    ],
     "waterloo_ties": [
       "founder"
     ],
@@ -33200,7 +33239,18 @@
         "wikipedia_url": ""
       }
     ],
-    "funding_rounds": [],
+    "funding_rounds": [
+      {
+        "date": "2025-10-09",
+        "round": "Seed",
+        "amount_usd": 5000000,
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://finance.yahoo.com/news/focal-raises-5m-redefine-advisor-130800235.html"
+        ]
+      }
+    ],
     "waterloo_ties": [
       "founder"
     ],
@@ -37688,18 +37738,20 @@
     ],
     "funding_rounds": [
       {
-        "date": "2024-12",
+        "date": "2024-12-18",
         "round": "Seed",
         "amount_usd": 3800000,
-        "lead_investors": [],
+        "lead_investors": [
+          "Mischief"
+        ],
         "other_investors": [
           "AI Grant",
-          "Mischief",
           "Pioneer",
           "YC"
         ],
         "source_urls": [
-          "https://www.crunchbase.com/organization/hamming-ai"
+          "https://www.crunchbase.com/organization/hamming-ai",
+          "https://hamming.ai/blog/hamming-ai-seed-funding-to-make-voice-agents-more-reliable"
         ]
       }
     ],
@@ -38854,7 +38906,9 @@
         "date": "2024",
         "round": "Seed",
         "amount_usd": 2200000,
-        "lead_investors": [],
+        "lead_investors": [
+          "Canaan Partners"
+        ],
         "other_investors": [
           "ERA"
         ],
@@ -40593,7 +40647,15 @@
       "founder"
     ],
     "programs": [],
-    "exit": null,
+    "exit": {
+      "kind": "acquired",
+      "acquirer": "Motorola Solutions",
+      "date": "2026-03-24",
+      "source_urls": [
+        "https://www.motorolasolutions.com/content/dam/msi/investors/doc_financials/2026/q3-2026/msi_q3_2026_form_10_Q.pdf#page=10",
+        "https://www.motorolasolutions.com/newsroom/press-releases/hyper-acquisition-and-new-agentic-assist-agents.html"
+      ]
+    },
     "metadata": {
       "sources": [
         "https://github.com/antoinenivard/dominionlist/blob/e96a0cc7298775dae526a79ec96b976b73a8d470/data/companies.json",
@@ -41723,14 +41785,14 @@
         "amount_usd": 4000000,
         "lead_investors": [
           "Cherubic",
-          "Maple VC"
-        ],
-        "other_investors": [
+          "Maple VC",
           "Fusion Fund"
         ],
+        "other_investors": [],
         "source_urls": [
           "https://betakit.com/maple-vc-co-leads-4-million-seed-round-for-canadian-led-inference-ai/",
-          "https://www.crunchbase.com/organization/inferenceai"
+          "https://www.crunchbase.com/organization/inferenceai",
+          "https://cherubic.com/blog/founder-interview-inferenceai/"
         ]
       }
     ],
@@ -45880,15 +45942,18 @@
     ],
     "funding_rounds": [
       {
-        "date": "",
+        "date": "2025-07-29",
         "round": "Seed",
         "amount_usd": 5000000,
         "lead_investors": [],
         "other_investors": [
-          "YC"
+          "YC",
+          "Sorenson Capital",
+          "General Catalyst"
         ],
         "source_urls": [
-          "https://www.crunchbase.com/organization/keye"
+          "https://www.crunchbase.com/organization/keye",
+          "https://www.keye.co/post/keye-we-built-the-diligence-platform-we-wish-we-had"
         ]
       }
     ],
@@ -49890,6 +49955,20 @@
         ],
         "source_urls": [
           "https://www.crunchbase.com/organization/lotusflare"
+        ]
+      },
+      {
+        "date": "2025-12-03",
+        "round": "Equity investment",
+        "amount_usd": null,
+        "lead_investors": [
+          "Ericsson"
+        ],
+        "other_investors": [
+          "Kickstart Ventures"
+        ],
+        "source_urls": [
+          "https://lotusflare.com/news/ericsson-and-lotusflare-announce-equity-investment-and-strategic-partnership/"
         ]
       }
     ],
@@ -78574,7 +78653,7 @@
     "founding_year": 2021,
     "industry": "Enterprise",
     "stage": "Seed",
-    "status": "Acquired",
+    "status": "Private",
     "yc_batch": "W'21",
     "capital_raised_usd": 4350000,
     "founders": [
@@ -78608,18 +78687,12 @@
       "founder"
     ],
     "programs": [],
-    "exit": {
-      "kind": "acquired",
-      "date": "2025-01",
-      "acquirer": "Workday",
-      "source_urls": [
-        "https://www.crunchbase.com/organization/simplify"
-      ]
-    },
+    "exit": null,
     "metadata": {
       "sources": [
         "https://github.com/antoinenivard/dominionlist/blob/e96a0cc7298775dae526a79ec96b976b73a8d470/data/companies.json",
-        "https://simplify.jobs"
+        "https://simplify.jobs",
+        "https://www.ycombinator.com/companies/simplify"
       ],
       "dominion_id": "simplify"
     }
@@ -87953,7 +88026,7 @@
     ],
     "funding_rounds": [
       {
-        "date": "2026-09",
+        "date": "2026-09-21",
         "round": "Seed",
         "amount_usd": 5400000,
         "lead_investors": [
@@ -87967,7 +88040,8 @@
           "N49P"
         ],
         "source_urls": [
-          "https://betakit.com/thri5-raises-5-4-million-usd-to-expand-ai-platform-for-retail-businesses/"
+          "https://betakit.com/thri5-raises-5-4-million-usd-to-expand-ai-platform-for-retail-businesses/",
+          "https://www.thri5.com/news/2026-09-Thri5FundingSeed-1.html"
         ]
       }
     ],
@@ -90779,17 +90853,19 @@
     ],
     "funding_rounds": [
       {
-        "date": "2025-12",
+        "date": "2025-12-08",
         "round": "Seed",
         "amount_usd": 6000000,
-        "lead_investors": [],
+        "lead_investors": [
+          "FINTOP"
+        ],
         "other_investors": [
           "Capital One Ventures",
-          "FINTOP",
           "Lloyds Banking Group"
         ],
         "source_urls": [
-          "https://uwaterloo.ca/engineering/news/alumni-fintech-secures-backing-new-fraud-fighting-platform"
+          "https://uwaterloo.ca/engineering/news/alumni-fintech-secures-backing-new-fraud-fighting-platform",
+          "https://tools.prnewswire.com/en-us/live/20813/release/20251208EN36584"
         ]
       }
     ],
@@ -95688,8 +95764,7 @@
         "date": "2026-05-22",
         "round": "Pre-Seed",
         "amount_usd": 4300000,
-        "lead_investors": [],
-        "other_investors": [
+        "lead_investors": [
           "11 Tribes Ventures",
           "Argon Ventures",
           "Bulletpitch",
@@ -95697,6 +95772,7 @@
           "Companyon Ventures",
           "The Lighthouse"
         ],
+        "other_investors": [],
         "source_urls": [
           "https://wattdata.ai/blog/pre-seed-announcement"
         ]
@@ -97905,7 +97981,22 @@
         "wikipedia_url": ""
       }
     ],
-    "funding_rounds": [],
+    "funding_rounds": [
+      {
+        "date": "2022-09-06",
+        "round": "Seed",
+        "amount_usd": 4300000,
+        "lead_investors": [
+          "Sequoia Capital"
+        ],
+        "other_investors": [
+          "Race Capital"
+        ],
+        "source_urls": [
+          "https://www.globenewswire.com/news-release/2022/09/06/2510560/0/en/devops-automation-platform-zeet-raises-4-3m-seed-funding-led-by-sequoia-capital-with-participation-from-race-capital.html"
+        ]
+      }
+    ],
     "waterloo_ties": [
       "founder"
     ],
