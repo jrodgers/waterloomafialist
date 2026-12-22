@@ -3538,6 +3538,18 @@
     ],
     "funding_rounds": [
       {
+        "date": "2021-05-12",
+        "round": "Series B",
+        "amount_usd": 20000000,
+        "lead_investors": [
+          "Founders Fund"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.prnewswire.com/news-releases/all-day-kitchens-raises-20m-and-expands-to-chicago-301289381.html"
+        ]
+      },
+      {
         "date": "2021-10",
         "round": "Series C",
         "amount_usd": 65000000,
@@ -7354,10 +7366,11 @@
     "programs": [],
     "exit": {
       "kind": "acquired",
-      "date": "2026-06-17",
+      "date": "2026-10-28",
       "acquirer": "Vaisala",
       "source_urls": [
-        "https://www.vaisala.com/en/stock-exchange-releases/2026-06/inside-information-vaisala-acquires-ai-weather-company-atmo-inc-lead-transformation-meteorology"
+        "https://www.vaisala.com/en/stock-exchange-releases/2026-06/inside-information-vaisala-acquires-ai-weather-company-atmo-inc-lead-transformation-meteorology",
+        "https://www.vaisala.com/en/press-releases/2026-10/vaisala-completes-acquisition-ai-weather-company-atmo-inc"
       ]
     },
     "metadata": {
@@ -8218,8 +8231,10 @@
           "General Catalyst"
         ],
         "source_urls": [
-          "https://www.aven.com/press/series-e"
-        ]
+          "https://www.aven.com/press/series-e",
+          "https://www.aven.com/blog/aven-raises-110m-series-e"
+        ],
+        "valuation_usd": 2200000000
       }
     ],
     "waterloo_ties": [
@@ -11498,7 +11513,43 @@
         "wikipedia_url": ""
       }
     ],
-    "funding_rounds": [],
+    "funding_rounds": [
+      {
+        "date": "2019-06-24",
+        "round": "Series E",
+        "amount_usd": 130000000,
+        "lead_investors": [
+          "Temasek",
+          "General Atlantic"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://blend.com/blog/blend-momentum/announcing-blends-series-e-funding/"
+        ]
+      },
+      {
+        "date": "2020-08-12",
+        "round": "Series F",
+        "amount_usd": 75000000,
+        "lead_investors": [
+          "Canapi Ventures"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://blend.com/blog/blend-momentum/blend-series-f-funding/"
+        ]
+      },
+      {
+        "date": "2021-01-13",
+        "round": "Series G",
+        "amount_usd": 300000000,
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://blend.com/blog/blend-momentum/blend-series-g-funding/"
+        ]
+      }
+    ],
     "waterloo_ties": [
       "founder"
     ],
@@ -21950,6 +22001,50 @@
       }
     ],
     "funding_rounds": [
+      {
+        "date": "2018-11-01",
+        "round": "Venture",
+        "amount_usd": 15000000,
+        "lead_investors": [
+          "Venrock"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.prnewswire.com/news-releases/dapper-labs-the-company-behind-cryptokitties-raises-15m-in-financing-to-drive-consumer-adoption-of-blockchain-technology-300741850.html"
+        ]
+      },
+      {
+        "date": "2019-09-12",
+        "round": "Financing",
+        "amount_usd": 11000000,
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.prnewswire.com/news-releases/dapper-labs-announces-flow-a-new-blockchain-by-the-creators-of-cryptokitties-300916636.html"
+        ]
+      },
+      {
+        "date": "2020-08-06",
+        "round": "Financing",
+        "amount_usd": 12000000,
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.prnewswire.com/news-releases/nba-players-andre-iguodala-spencer-dinwiddie-javale-mcgee-and-aaron-gordon-join-samsung-coinbase-ventures-and-the-cultural-leadership-fund-in-dapper-labs-12m-investment-round-for-flow-blockchain-301107728.html"
+        ]
+      },
+      {
+        "date": "2021-03-30",
+        "round": "Venture",
+        "amount_usd": 305000000,
+        "lead_investors": [
+          "Coatue"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.prnewswire.com/news-releases/coatue-michael-jordan-kevin-durant-a16z-and-more-than-30-other-nba-and-nfl-players-and-vcs-invest-305-million-in-dapper-labs-makers-of-nba-top-shot-and-flow-blockchain-301258573.html"
+        ]
+      },
       {
         "date": "2021-09",
         "round": "Venture",
@@ -40588,9 +40683,11 @@
     "programs": [],
     "exit": {
       "kind": "acquired",
-      "date": "2026-04",
+      "date": "2025-09-29",
       "acquirer": "Credo Technology Group",
-      "source_urls": []
+      "source_urls": [
+        "https://www.sec.gov/Archives/edgar/data/1807794/000162828026076748/crdo-20261031.htm"
+      ]
     },
     "metadata": {
       "sources": [
@@ -41481,7 +41578,23 @@
         "wikipedia_url": ""
       }
     ],
-    "funding_rounds": [],
+    "funding_rounds": [
+      {
+        "date": "2026-01-22",
+        "round": "Seed",
+        "amount_usd": 150000000,
+        "valuation_usd": 800000000,
+        "lead_investors": [
+          "a16z",
+          "Lightspeed"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://inferact.ai/news/introducing-inferact-building-the-future-of-ai-inference",
+          "https://a16z.com/announcement/investing-in-inferact/"
+        ]
+      }
+    ],
     "waterloo_ties": [
       "founder"
     ],
@@ -48558,6 +48671,19 @@
         "source_urls": [
           "https://www.crunchbase.com/organization/lightfield"
         ]
+      },
+      {
+        "date": "2026-09-09",
+        "round": "Series A",
+        "amount_usd": 47000000,
+        "lead_investors": [
+          "Andreessen Horowitz"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://lightfield.com/blog/our-series-a",
+          "https://lightfield.com/terms"
+        ]
       }
     ],
     "waterloo_ties": [
@@ -50590,6 +50716,37 @@
           "https://investor.lyft.com/financials/sec-filings/content/0001759509-20-000009/0001759509-20-000009.pdf",
           "https://techcrunch.com/2018/06/27/lyft-15-billion-600-million-funding-round/",
           "https://www.axios.com/2018/06/27/lyft-raises-600-million-in-new-funding"
+        ]
+      },
+      {
+        "date": "2020-05",
+        "round": "Convertible Note",
+        "amount_usd": 747500000,
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.sec.gov/Archives/edgar/data/1759509/000175950920000045/lyft-20200930.htm"
+        ]
+      },
+      {
+        "date": "2024-02",
+        "round": "Convertible Note",
+        "amount_usd": 460000000,
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.sec.gov/Archives/edgar/data/1759509/000175950924000069/lyft-20240331.htm"
+        ]
+      },
+      {
+        "date": "2025-09-05",
+        "round": "Convertible Note",
+        "amount_usd": 500000000,
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.sec.gov/Archives/edgar/data/1759509/000175950925000141/lyft-20250902.htm",
+          "https://investor.lyft.com/news-events-presentations/press-releases/detail/90/lyft-announces-pricing-of-offering-of-450-million-of-convertible-senior-notes"
         ]
       }
     ],
@@ -56201,15 +56358,41 @@
     ],
     "funding_rounds": [
       {
+        "date": "2018-05-08",
+        "round": "Venture",
+        "amount_usd": null,
+        "lead_investors": [],
+        "other_investors": [
+          "Intel Capital"
+        ],
+        "source_urls": [
+          "https://www.movellus.com/press-release/closes-intel-capital-funding/"
+        ]
+      },
+      {
+        "date": "2018-12-12",
+        "round": "Venture",
+        "amount_usd": null,
+        "lead_investors": [],
+        "other_investors": [
+          "Intel Capital"
+        ],
+        "source_urls": [
+          "https://www.movellus.com/press-release/closes-second-round-of-intel-capital-funding/",
+          "https://www.movellus.com/press-release/raises-6m-series-a-venture-funding-stata-venture-partners/"
+        ]
+      },
+      {
         "date": "2019-04",
         "round": "Series A",
         "amount_usd": 6000000,
-        "lead_investors": [],
-        "other_investors": [
-          "Stata"
+        "lead_investors": [
+          "Stata Venture Partners"
         ],
+        "other_investors": [],
         "source_urls": [
-          "https://www.crunchbase.com/organization/movellus"
+          "https://www.crunchbase.com/organization/movellus",
+          "https://www.movellus.com/press-release/raises-6m-series-a-venture-funding-stata-venture-partners/"
         ]
       },
       {
@@ -57461,7 +57644,94 @@
         "wikipedia_url": ""
       }
     ],
-    "funding_rounds": [],
+    "funding_rounds": [
+      {
+        "date": "2014-05-15",
+        "round": "Series C",
+        "amount_usd": 35000000,
+        "lead_investors": [
+          "Accel"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.netskope.com/press-releases/netskope-raises-35-million-to-put-shadow-it-to-work"
+        ]
+      },
+      {
+        "date": "2015-09-03",
+        "round": "Series D",
+        "amount_usd": 75000000,
+        "lead_investors": [
+          "ICONIQ Capital"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.netskope.com/press-releases/netskope-closes-75-million-funding-round-led-by-iconiq-capital"
+        ]
+      },
+      {
+        "date": "2017-06-06",
+        "round": "Series E",
+        "amount_usd": 100000000,
+        "lead_investors": [
+          "Lightspeed",
+          "Accel"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.netskope.com/press-releases/netskope-closes-100-million-funding-round-led-lightspeed-venture-partners-accel"
+        ]
+      },
+      {
+        "date": "2018-11-13",
+        "round": "Series F",
+        "amount_usd": 168700000,
+        "lead_investors": [
+          "Lightspeed"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.netskope.com/press-releases/netskope-raises-168-7-million-to-accelerate-global-security-transformation"
+        ]
+      },
+      {
+        "date": "2020-02-06",
+        "round": "Venture",
+        "amount_usd": 340000000,
+        "lead_investors": [
+          "Sequoia Capital Global Equities"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.netskope.com/press-releases/netskope-attracts-340-million-additional-investment-sequoia-capital"
+        ]
+      },
+      {
+        "date": "2021-07-09",
+        "round": "Venture",
+        "amount_usd": 300000000,
+        "valuation_usd": 7500000000,
+        "lead_investors": [
+          "ICONIQ Growth"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.netskope.com/press-releases/netskope-attracts-300-million-in-additional-investment"
+        ]
+      },
+      {
+        "date": "2023-01-05",
+        "round": "Convertible Note",
+        "amount_usd": 401000000,
+        "lead_investors": [
+          "Morgan Stanley Tactical Value"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.prnewswire.com/news-releases/worlds-premier-investors-line-up-to-partner-with-netskope-as-the-sase-security-and-networking-platform-of-choice-301712417.html"
+        ]
+      }
+    ],
     "waterloo_ties": [
       "founder"
     ],
@@ -58148,13 +58418,16 @@
     ],
     "funding_rounds": [
       {
-        "date": "",
+        "date": "2020-01-14",
         "round": "Series A",
         "amount_usd": null,
-        "lead_investors": [],
+        "lead_investors": [
+          "Whitecap Venture Partners"
+        ],
         "other_investors": [],
         "source_urls": [
-          "https://nicoyalife.com/blog/nicoya-raises-10-million-in-series-a-funding/"
+          "https://nicoyalife.com/blog/nicoya-raises-10-million-in-series-a-funding/",
+          "https://nicoyalife.com/blog/nicoya-extends-series-a-to-advance-digital-proteomics-tools/"
         ]
       },
       {
@@ -60051,6 +60324,18 @@
         "source_urls": [
           "https://www.crunchbase.com/organization/offdeal"
         ]
+      },
+      {
+        "date": "2025-07-29",
+        "round": "Series A",
+        "amount_usd": 12000000,
+        "lead_investors": [
+          "Radical Ventures"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://offdeal.io/news/offdeal-series-a-funding-radical-ventures-2025"
+        ]
       }
     ],
     "waterloo_ties": [
@@ -60424,13 +60709,14 @@
         ]
       },
       {
-        "date": "",
+        "date": "2023-01",
         "round": "Series A",
         "amount_usd": 25000000,
         "lead_investors": [],
         "other_investors": [],
         "source_urls": [
-          "https://www.crunchbase.com/organization/onc-ai"
+          "https://www.crunchbase.com/organization/onc-ai",
+          "https://www.onc.ai"
         ]
       }
     ],
@@ -62173,7 +62459,55 @@
         "wikipedia_url": ""
       }
     ],
-    "funding_rounds": [],
+    "funding_rounds": [
+      {
+        "date": "2017-04-13",
+        "round": "Series C",
+        "amount_usd": 43800000,
+        "lead_investors": [
+          "Accel"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.pagerduty.com/newsroom/2017q1-company-momentum/"
+        ]
+      },
+      {
+        "date": "2018-09-06",
+        "round": "Series D",
+        "amount_usd": 90000000,
+        "valuation_usd": 1300000000,
+        "lead_investors": [
+          "T. Rowe Price",
+          "Wellington Management"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.pagerduty.com/newsroom/raises-series-d-investment/"
+        ]
+      },
+      {
+        "date": "2020-06-25",
+        "round": "Convertible Note",
+        "amount_usd": 287500000,
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.sec.gov/Archives/edgar/data/1568100/000156810021000037/pd-20210731.htm"
+        ]
+      },
+      {
+        "date": "2023-10-13",
+        "round": "Convertible Note",
+        "amount_usd": 402500000,
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.sec.gov/Archives/edgar/data/1568100/000156810023000048/pd-20231009.htm",
+          "https://www.pagerduty.com/newsroom/pagerduty-announces-pricing-of-350-million-convertible-senior-notes-offering/"
+        ]
+      }
+    ],
     "waterloo_ties": [
       "founder"
     ],
@@ -64969,8 +65303,10 @@
           "TELUS Global Ventures"
         ],
         "source_urls": [
-          "https://techfundingnews.com/photonic-raises-200m-at-2b-valuation-led-by-planet-first-partners-to-bring-quantum-computing-to-the-network/"
-        ]
+          "https://techfundingnews.com/photonic-raises-200m-at-2b-valuation-led-by-planet-first-partners-to-bring-quantum-computing-to-the-network/",
+          "https://photonic.com/news/photonic-inc-closes-investment-round-with-over-200m-usd-275m-cad/"
+        ],
+        "valuation_usd": 2000000000
       }
     ],
     "waterloo_ties": [
@@ -69492,13 +69828,32 @@
         ]
       },
       {
-        "date": "",
+        "date": "2022-02-10",
         "round": "Series A",
         "amount_usd": 15000000,
-        "lead_investors": [],
+        "lead_investors": [
+          "Northpond Ventures"
+        ],
         "other_investors": [],
         "source_urls": [
-          "https://www.crunchbase.com/organization/qbdvision"
+          "https://www.crunchbase.com/organization/qbdvision",
+          "https://www.qbdvision.com/resources/qbdvision-raises-15mm-series-a",
+          "https://www.qbdvision.com/privacy-policy"
+        ]
+      },
+      {
+        "date": "2019-01",
+        "round": "Seed",
+        "amount_usd": 2300000,
+        "lead_investors": [],
+        "other_investors": [
+          "ATX Seed Ventures",
+          "PLH Business Ventures",
+          "Hudson Park Capital"
+        ],
+        "source_urls": [
+          "https://www.qbdvision.com/resources/cherrycircle-software-funding-round",
+          "https://www.qbdvision.com/privacy-policy"
         ]
       },
       {
@@ -71964,6 +72319,20 @@
         "source_urls": [
           "https://www.crunchbase.com/organization/reflexion-medical"
         ]
+      },
+      {
+        "date": "2026-12",
+        "round": "Financing",
+        "amount_usd": 130000000,
+        "lead_investors": [],
+        "other_investors": [
+          "Ally Bridge Group",
+          "The Rise Fund",
+          "Pictet Alternative Advisors"
+        ],
+        "source_urls": [
+          "https://reflexion.com/press-releases/reflexion-announces-130-million-financing-with-strategic-investment-from-global-healthcare-leader/"
+        ]
       }
     ],
     "waterloo_ties": [
@@ -73410,7 +73779,7 @@
     "founding_year": 2014,
     "industry": "Consumer",
     "stage": "Series C",
-    "status": "Private",
+    "status": "Acquired",
     "yc_batch": "",
     "capital_raised_usd": 127500000,
     "founders": [
@@ -73455,7 +73824,16 @@
       "founder"
     ],
     "programs": [],
-    "exit": null,
+    "exit": {
+      "kind": "acquired",
+      "date": "2025-04-07",
+      "acquirer": "VerticalScope Inc.",
+      "source_urls": [
+        "https://ritual.co/terms",
+        "https://www.otcmarkets.com/filing/607104/content#page=8",
+        "https://financialfilings.com/filings/verticalscope-holdings-inc/interim-quarterly-report/2026/76412475/"
+      ]
+    },
     "metadata": {
       "sources": [
         "https://uwaterloo.ca/math/entrepreneurship-and-innovation/startups-and-founders",
@@ -74879,6 +75257,21 @@
       }
     ],
     "funding_rounds": [
+      {
+        "date": "2024-04",
+        "round": "Seed",
+        "amount_usd": 5000000,
+        "lead_investors": [],
+        "other_investors": [
+          "Primitive Ventures",
+          "Animoca",
+          "Artichoke Capital",
+          "Yield Guild Games"
+        ],
+        "source_urls": [
+          "https://www.prnewswire.com/news-releases/ai-company-sapien-raises-5-million-to-gamify-data-labeling-for-ai-302112788.html"
+        ]
+      },
       {
         "date": "2024-10",
         "round": "Seed",
@@ -84791,8 +85184,34 @@
         ]
       },
       {
-        "date": "2018-09-18",
+        "date": "2015-06-19",
         "round": "Series B",
+        "amount_usd": 25200000,
+        "lead_investors": [],
+        "other_investors": [
+          "Hewlett Packard Ventures",
+          "Thomson Reuters",
+          "MassMutual Ventures"
+        ],
+        "source_urls": [
+          "https://www.tamr.com/press-releases/tamr-receives-25-2-million-in-financing-from-hewlett-packard-ventures-thomson-reuters-massmutual-ventures-and-others",
+          "https://www.tamr.com/press-releases/tamr-secures-an-additional-10-million-investment-bringing-round-to-28m"
+        ]
+      },
+      {
+        "date": "2018-07-11",
+        "round": "Venture",
+        "amount_usd": 18000000,
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.tamr.com/press-releases/tamr-closes-18-million-investment-to-accelerate-growth-secure-leadership-of-the-enterprise-data-unification-market",
+          "https://www.tamr.com/press-releases/tamr-secures-an-additional-10-million-investment-bringing-round-to-28m"
+        ]
+      },
+      {
+        "date": "2018-09-18",
+        "round": "Venture extension",
         "amount_usd": 10000000,
         "lead_investors": [
           "Pear Tree Partners"
@@ -84801,7 +85220,9 @@
           "Granite Hill Capital Partners"
         ],
         "source_urls": [
-          "https://www.crunchbase.com/funding_round/tamr-series-b--0ae0a66d"
+          "https://www.crunchbase.com/funding_round/tamr-series-b--0ae0a66d",
+          "https://www.tamr.com/press-releases/tamr-closes-18-million-investment-to-accelerate-growth-secure-leadership-of-the-enterprise-data-unification-market",
+          "https://www.tamr.com/press-releases/tamr-secures-an-additional-10-million-investment-bringing-round-to-28m"
         ]
       },
       {
@@ -84812,6 +85233,18 @@
         "other_investors": [],
         "source_urls": [
           "https://www.crunchbase.com/funding_round/tamr-series-c--43ebf3fc"
+        ]
+      },
+      {
+        "date": "2026-10-14",
+        "round": "Growth equity",
+        "amount_usd": 21000000,
+        "lead_investors": [
+          "Volition Capital"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.tamr.com/press-releases/tamr-secures-21-million-in-growth-equity-investment-led-by-volition-capital-to-accelerate-ai-native-master-data-management"
         ]
       }
     ],
@@ -91340,6 +91773,18 @@
     ],
     "funding_rounds": [
       {
+        "date": "2022-04-19",
+        "round": "Series B",
+        "amount_usd": 50000000,
+        "lead_investors": [
+          "Insight Partners"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.insightpartners.com/ideas/unlearn-closes-50-million-series-b-funding-to-advance-the-use-of-its-machine-learning-powered-twinrcts-in-clinical-trials/"
+        ]
+      },
+      {
         "date": "2024-02",
         "round": "Series C",
         "amount_usd": 50000000,
@@ -95021,9 +95466,11 @@
     "programs": [],
     "exit": {
       "kind": "acquired",
-      "date": "2021-01",
+      "date": "2021-05-10",
       "acquirer": "Naver",
-      "source_urls": []
+      "source_urls": [
+        "https://www.sec.gov/Archives/edgar/data/1997859/000199785925000017/wbtn-20241231.htm"
+      ]
     },
     "metadata": {
       "sources": [
