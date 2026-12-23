@@ -6,7 +6,7 @@ A research dataset of companies connected to Waterloo through a founder, local o
 
 ## Read the list
 
-The December 22, 2026 snapshot covers 2,034 companies and ventures, 557 funding rounds and 1,853 links to 29 programs and communities. Company details, including funding and location, can be incomplete. [Suggest a correction](#corrections-and-removal).
+The December 23, 2026 snapshot covers 2,034 companies and ventures, 629 funding rounds and 1,853 links to 29 programs and communities. Company details, including funding and location, can be incomplete. [Suggest a correction](#corrections-and-removal).
 
 The website and CSV export use the same company records. The directory includes only programs with a documented company or founder link. We keep unlinked programs separately for research. The optional `events` and `portfolios` arrays distinguish historical listings and investments from program participation.
 
@@ -90,7 +90,7 @@ The data files are generated. A pull request can illustrate a correction. We clo
 
 ## Cite this edition
 
-> Waterloo Mafia. *The Waterloo Mafia List*, version 0.4.2, December 22, 2026. https://github.com/jrodgers/waterloomafialist. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+> Waterloo Mafia. *The Waterloo Mafia List*, version 0.4.9, December 23, 2026. https://github.com/jrodgers/waterloomafialist. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
 For records with a Dominion ID and for the alias map, also credit Antoine Nivard, [The Dominion List v1.5.3](https://github.com/antoinenivard/dominionlist/tree/e96a0cc7298775dae526a79ec96b976b73a8d470), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), adapted by Waterloo Mafia. Indicate changes when redistributing it. The [data license](LICENSE-DATA) covers our data. The [MIT license](LICENSE) covers the scripts. Linked sites retain their own terms.
 

@@ -6633,7 +6633,28 @@
         "wikipedia_url": ""
       }
     ],
-    "funding_rounds": [],
+    "funding_rounds": [
+      {
+        "date": "2024-02-15",
+        "round": "Seed",
+        "amount_usd": null,
+        "lead_investors": [
+          "Mistral Venture Partners"
+        ],
+        "other_investors": [
+          "Greenlight Re",
+          "Chaucer",
+          "MS&AD Ventures",
+          "SixThirty Ventures",
+          "Morgan Creek Digital",
+          "Y Combinator"
+        ],
+        "source_urls": [
+          "https://www.webwire.com/ViewPressRel.asp?aId=317540",
+          "https://www.torys.com/work/2024/02/22e01a84-ea2a-43a1-a07c-1caa55e6c48f"
+        ]
+      }
+    ],
     "waterloo_ties": [
       "founder"
     ],
@@ -6642,7 +6663,9 @@
     "metadata": {
       "sources": [
         "https://www.ycombinator.com/companies/armilla-ai",
-        "https://www.ycombinator.com/founders/613937-karthik-ramakrishnan"
+        "https://www.ycombinator.com/founders/613937-karthik-ramakrishnan",
+        "https://www.webwire.com/ViewPressRel.asp?aId=317540",
+        "https://www.torys.com/work/2024/02/22e01a84-ea2a-43a1-a07c-1caa55e6c48f"
       ]
     }
   },
@@ -6727,7 +6750,38 @@
         "wikipedia_url": ""
       }
     ],
-    "funding_rounds": [],
+    "funding_rounds": [
+      {
+        "date": "2024-02-14",
+        "round": "Seed",
+        "amount_usd": null,
+        "lead_investors": [
+          "Exponent Founders Capital"
+        ],
+        "other_investors": [
+          "General Catalyst",
+          "Y Combinator"
+        ],
+        "source_urls": [
+          "https://www.artie.com/blogs/artie-raises-3-3m-seed-round-from-exponent-founders-capital-general-catalyst-and-y-combinator-to-revolutionize-database-replication"
+        ]
+      },
+      {
+        "date": "2026-01-22",
+        "round": "Series A",
+        "amount_usd": null,
+        "lead_investors": [
+          "Standard Capital"
+        ],
+        "other_investors": [
+          "Y Combinator",
+          "Pathlight Ventures"
+        ],
+        "source_urls": [
+          "https://www.artie.com/blogs/artie-series-a-real-time-data-streaming-platform"
+        ]
+      }
+    ],
     "waterloo_ties": [
       "founder"
     ],
@@ -6736,7 +6790,9 @@
     "metadata": {
       "sources": [
         "https://www.ycombinator.com/companies/artie",
-        "https://www.ycombinator.com/founders/674147-robin-tang"
+        "https://www.ycombinator.com/founders/674147-robin-tang",
+        "https://www.artie.com/blogs/artie-raises-3-3m-seed-round-from-exponent-founders-capital-general-catalyst-and-y-combinator-to-revolutionize-database-replication",
+        "https://www.artie.com/blogs/artie-series-a-real-time-data-streaming-platform"
       ]
     }
   },
@@ -7104,6 +7160,41 @@
     ],
     "funding_rounds": [
       {
+        "date": "2016-05-06",
+        "round": "Financing",
+        "amount_usd": null,
+        "lead_investors": [
+          "Volition Capital"
+        ],
+        "other_investors": [
+          "OpenText Enterprise Application Fund",
+          "Business Development Bank of Canada",
+          "NRC IRAP",
+          "Royal Bank of Canada"
+        ],
+        "source_urls": [
+          "https://firstascentventures.com/hello-world/"
+        ]
+      },
+      {
+        "date": "2017-07-14",
+        "round": "Series B",
+        "amount_usd": null,
+        "lead_investors": [
+          "Greenspring Associates"
+        ],
+        "other_investors": [
+          "Volition Capital",
+          "OpenText Enterprise Application Fund",
+          "Business Development Bank of Canada",
+          "NRC IRAP",
+          "Royal Bank of Canada"
+        ],
+        "source_urls": [
+          "https://www.assent.com/blog/assent-compliance-attracts-40-million-series-b-funding-investment/"
+        ]
+      },
+      {
         "date": "2018",
         "round": "",
         "amount_usd": 100000000,
@@ -7141,7 +7232,9 @@
     "metadata": {
       "sources": [
         "https://uwaterloo.ca/news/engineering-entrepreneurship/creating-unicorn",
-        "https://www.theglobeandmail.com/business/article-vista-blackstone-assent-compliance-software-first-ascent/"
+        "https://www.theglobeandmail.com/business/article-vista-blackstone-assent-compliance-software-first-ascent/",
+        "https://firstascentventures.com/hello-world/",
+        "https://www.assent.com/blog/assent-compliance-attracts-40-million-series-b-funding-investment/"
       ]
     }
   },
@@ -7779,7 +7872,14 @@
       "place"
     ],
     "programs": [],
-    "exit": null,
+    "exit": {
+      "kind": "acquired",
+      "acquirer": "Rogers Communications",
+      "date": "2011-01-04",
+      "source_urls": [
+        "https://about.rogers.com/news-ideas/rogers-closes-acquisition-of-atria-networks-following-competition-bureauapproval/"
+      ]
+    },
     "metadata": {
       "sources": [
         "http://www.communitech.ca/includes/html/resources/361_makingmagicforweb.pdf",
@@ -8489,6 +8589,40 @@
     ],
     "funding_rounds": [
       {
+        "date": "2013-05-14",
+        "round": "Financing",
+        "amount_usd": null,
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.auvik.com/media-room/media-releases/auvik-networks-secures-funding/"
+        ]
+      },
+      {
+        "date": "2017-08-10",
+        "round": "Series B",
+        "amount_usd": null,
+        "lead_investors": [
+          "OpenView"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.auvik.com/media-room/media-releases/auvik-networks-raises-15-million-in-series-b-funding-round-led-by-openview/"
+        ]
+      },
+      {
+        "date": "2018-05-15",
+        "round": "Series C",
+        "amount_usd": null,
+        "lead_investors": [
+          "OpenView"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.auvik.com/media-room/media-releases/auvik-networks-raises-20-million-in-series-c-financing/"
+        ]
+      },
+      {
         "date": "2021-07",
         "round": "Growth equity",
         "amount_usd": 250000000,
@@ -8512,7 +8646,10 @@
       "sources": [
         "https://uwaterloo.ca/math/entrepreneurship-and-innovation/startups-and-founders",
         "https://uwaterloo.ca/news/waterloo-founders-lead-fastest-growing-tech-companies-canada",
-        "https://www.communitech.ca/technews/auvik-takes-on-us250m-private-equity-investment.html"
+        "https://www.communitech.ca/technews/auvik-takes-on-us250m-private-equity-investment.html",
+        "https://www.auvik.com/media-room/media-releases/auvik-networks-secures-funding/",
+        "https://www.auvik.com/media-room/media-releases/auvik-networks-raises-15-million-in-series-b-funding-round-led-by-openview/",
+        "https://www.auvik.com/media-room/media-releases/auvik-networks-raises-20-million-in-series-c-financing/"
       ]
     }
   },
@@ -8734,7 +8871,23 @@
         "wikipedia_url": ""
       }
     ],
-    "funding_rounds": [],
+    "funding_rounds": [
+      {
+        "date": "2021-08-11",
+        "round": "Financing",
+        "amount_usd": null,
+        "lead_investors": [],
+        "other_investors": [
+          "Samsung Next",
+          "Formic Ventures",
+          "Global Founders Capital",
+          "Y Combinator"
+        ],
+        "source_urls": [
+          "https://www.prnewswire.com/news-releases/aviron-raises-4-5m-to-drive-gamified-rowing-experiences-via-their-best-in-class-rowing-machine-301353371.html"
+        ]
+      }
+    ],
     "waterloo_ties": [
       "founder"
     ],
@@ -8743,7 +8896,8 @@
     "metadata": {
       "sources": [
         "https://www.ycombinator.com/companies/aviron-interactive",
-        "https://www.ycombinator.com/founders/374261-andy-hoang"
+        "https://www.ycombinator.com/founders/374261-andy-hoang",
+        "https://www.prnewswire.com/news-releases/aviron-raises-4-5m-to-drive-gamified-rowing-experiences-via-their-best-in-class-rowing-machine-301353371.html"
       ]
     }
   },
@@ -9835,7 +9989,20 @@
     "yc_batch": "",
     "capital_raised_usd": null,
     "founders": [],
-    "funding_rounds": [],
+    "funding_rounds": [
+      {
+        "date": "2016-12-07",
+        "round": "Investment",
+        "amount_usd": null,
+        "lead_investors": [],
+        "other_investors": [
+          "Nextlaw Ventures"
+        ],
+        "source_urls": [
+          "https://nextlawventures.vc/2016/12/07/nextlaw-ventures-expands-portfolio-with-investment-in-canadian-legal-tech-startup-beagle/"
+        ]
+      }
+    ],
     "waterloo_ties": [
       "place"
     ],
@@ -9845,7 +10012,8 @@
       "sources": [
         "https://communitech.ca/technews/tech-roundup-for-july-2015.html",
         "https://lawtimesnews.com/news/features/focus-legal-startup-tries-to-tap-unserved-market/262416",
-        "https://www.artificiallawyer.com/2020/01/20/is-beagle-the-first-legal-ai-casualty/"
+        "https://www.artificiallawyer.com/2020/01/20/is-beagle-the-first-legal-ai-casualty/",
+        "https://nextlawventures.vc/2016/12/07/nextlaw-ventures-expands-portfolio-with-investment-in-canadian-legal-tech-startup-beagle/"
       ]
     }
   },
@@ -10947,7 +11115,43 @@
         "wikipedia_url": ""
       }
     ],
-    "funding_rounds": [],
+    "funding_rounds": [
+      {
+        "date": "2020-04-21",
+        "round": "Seed",
+        "amount_usd": null,
+        "lead_investors": [
+          "The Engine"
+        ],
+        "other_investors": [
+          "AmFam Institute Impact Fund",
+          "Y Combinator",
+          "DCVC"
+        ],
+        "source_urls": [
+          "https://www.nacwa.org/news-publications/news-detail/2020/04/21/biobot-analytics-raises-%246.7-million-in-seed-funding-to-transform-wastewater-infrastructure-into-public-health-observatories",
+          "https://vcnewsdaily.com/biobot-analytics/venture-capital-funding/crlcpgcpdf"
+        ]
+      },
+      {
+        "date": "2021-10-22",
+        "round": "Series A",
+        "amount_usd": null,
+        "lead_investors": [
+          "Thursday Ventures"
+        ],
+        "other_investors": [
+          "The Engine",
+          "American Family Insurance for Corporate and Social Impact",
+          "Plum Alley Investments",
+          "Anne Wojcicki",
+          "Tom Knight"
+        ],
+        "source_urls": [
+          "https://biobot.io/press-release/biobot-analytics-raises-20m-series-a-to-expand-its-wastewater-epidemiology-data-platform/"
+        ]
+      }
+    ],
     "waterloo_ties": [
       "founder"
     ],
@@ -10956,7 +11160,10 @@
     "metadata": {
       "sources": [
         "https://www.ycombinator.com/companies/biobot-analytics",
-        "https://www.ycombinator.com/founders/210314-newsha-ghaeli"
+        "https://www.ycombinator.com/founders/210314-newsha-ghaeli",
+        "https://www.nacwa.org/news-publications/news-detail/2020/04/21/biobot-analytics-raises-%246.7-million-in-seed-funding-to-transform-wastewater-infrastructure-into-public-health-observatories",
+        "https://vcnewsdaily.com/biobot-analytics/venture-capital-funding/crlcpgcpdf",
+        "https://biobot.io/press-release/biobot-analytics-raises-20m-series-a-to-expand-its-wastewater-epidemiology-data-platform/"
       ]
     }
   },
@@ -12178,7 +12385,21 @@
         "wikipedia_url": ""
       }
     ],
-    "funding_rounds": [],
+    "funding_rounds": [
+      {
+        "date": "2021-05",
+        "round": "Equity investment",
+        "amount_usd": 300000,
+        "lead_investors": [],
+        "other_investors": [
+          "OTAQ"
+        ],
+        "source_urls": [
+          "https://otaq.com/content/uploads/2023/03/Notice-and-Circular-GM-2022.pdf#page=6",
+          "https://uwaterloo.ca/systems-design-engineering/news/startup-lands-backing-tech-help-fish-farmers"
+        ]
+      }
+    ],
     "waterloo_ties": [
       "place"
     ],
@@ -12217,7 +12438,8 @@
         "https://uwaterloo.ca/engineering/startup-list",
         "https://uwaterloo.ca/systems-design-engineering/news/startup-lands-backing-tech-help-fish-farmers",
         "https://web.archive.org/web/20250214125121/https://velocityincubator.com/companies/",
-        "https://www.velocityincubator.com/company/blue-lion-labs"
+        "https://www.velocityincubator.com/company/blue-lion-labs",
+        "https://otaq.com/content/uploads/2023/03/Notice-and-Circular-GM-2022.pdf#page=6"
       ]
     }
   },
@@ -12241,7 +12463,16 @@
       "place"
     ],
     "programs": [],
-    "exit": null,
+    "exit": {
+      "kind": "acquired",
+      "acquirer": "CheckFree Holdings",
+      "date": "2000-04-28",
+      "source_urls": [
+        "https://www.sec.gov/Archives/edgar/data/949341/000095015200005218/e8-ka.txt",
+        "https://www.sec.gov/Archives/edgar/data/949341/000095015200005222/s-4.txt",
+        "https://investors.fiserv.com/static-files/93cca66c-b880-41a6-b59f-fde32b57a8e2#page=46"
+      ]
+    },
     "metadata": {
       "sources": [
         "http://www.communitech.ca:80/NewsArticles/CheckFree%20banking%20on%20e-payment%20surge.htm",
@@ -12249,7 +12480,10 @@
         "https://itbusiness.ca/?p=5512",
         "https://www.sec.gov/Archives/edgar/data/0000949341/000095015200001755/0000950152-00-001755.txt",
         "https://www.sec.gov/Archives/edgar/data/0000949341/000095015200003039/0000950152-00-003039.txt",
-        "https://www.sec.gov/Archives/edgar/data/0000949341/000095015200005206/e8-ka.txt"
+        "https://www.sec.gov/Archives/edgar/data/0000949341/000095015200005206/e8-ka.txt",
+        "https://www.sec.gov/Archives/edgar/data/949341/000095015200005218/e8-ka.txt",
+        "https://www.sec.gov/Archives/edgar/data/949341/000095015200005222/s-4.txt",
+        "https://investors.fiserv.com/static-files/93cca66c-b880-41a6-b59f-fde32b57a8e2#page=46"
       ]
     }
   },
@@ -12829,7 +13063,15 @@
         "relationship": "Program roster"
       }
     ],
-    "exit": null,
+    "exit": {
+      "kind": "acquired",
+      "acquirer": "FabricAir",
+      "date": "2023-06",
+      "source_urls": [
+        "https://www.fabricair.com/us/about/history/",
+        "https://www.borealiswind.com/news/fabricair-acquires-cleantech-startup-borealis-wind/"
+      ]
+    },
     "metadata": {
       "sources": [
         "https://betakit.com/communitech-announces-first-cohort-of-female-led-companies-for-its-fierce-founders-accelerator/",
@@ -12837,7 +13079,9 @@
         "https://uwaterloo.ca/engineering/events/wise-public-lecture-daniela-roeper-founder-borealis-wind",
         "https://web.archive.org/web/20160603131136/http://velocity.uwaterloo.ca/companies/",
         "https://web.archive.org/web/20161203203743/http://velocity.uwaterloo.ca/companies/",
-        "https://www.velocityincubator.com/company/borealis-wind"
+        "https://www.velocityincubator.com/company/borealis-wind",
+        "https://www.fabricair.com/us/about/history/",
+        "https://www.borealiswind.com/news/fabricair-acquires-cleantech-startup-borealis-wind/"
       ]
     }
   },
@@ -13510,7 +13754,47 @@
         "wikipedia_url": ""
       }
     ],
-    "funding_rounds": [],
+    "funding_rounds": [
+      {
+        "date": "2020-07-14",
+        "round": "Strategic investment",
+        "amount_usd": 7000000,
+        "lead_investors": [
+          "Autodesk"
+        ],
+        "other_investors": [
+          "Export Development Canada",
+          "BDC",
+          "Salesforce Ventures",
+          "Sands Capital",
+          "StandUp Ventures"
+        ],
+        "source_urls": [
+          "https://gobridgit.com/press/bridgit-announces-7-million-usd-strategic-investment-led-by-autodesk/",
+          "https://www.newswire.ca/news-releases/bridgit-announces-9-4-million-cad-strategic-investment-led-by-autodesk-817443021.html"
+        ]
+      },
+      {
+        "date": "2021-10-26",
+        "round": "Series B",
+        "amount_usd": null,
+        "lead_investors": [
+          "Camber Creek",
+          "Storm Ventures"
+        ],
+        "other_investors": [
+          "Nine Four Ventures",
+          "BDC Capital Women in Technology Venture Fund",
+          "StandUp Ventures",
+          "Sands Capital",
+          "Vanedge Capital"
+        ],
+        "source_urls": [
+          "https://gobridgit.com/press/contech-company-bridgit-announces-24-million-series-b-funding-round/",
+          "https://cambercreek.com/how-camber-creek-helped-workforce-planning-company-bridgit-pursue-a-global-market/"
+        ]
+      }
+    ],
     "waterloo_ties": [
       "place"
     ],
@@ -13532,7 +13816,11 @@
       "sources": [
         "https://communitech.ca/technews/communitech-rev-names-10-companies-to-first-cohort.html",
         "https://web.archive.org/web/20161203203743/http://velocity.uwaterloo.ca/companies/",
-        "https://www.velocityincubator.com/company/bridgit"
+        "https://www.velocityincubator.com/company/bridgit",
+        "https://gobridgit.com/press/bridgit-announces-7-million-usd-strategic-investment-led-by-autodesk/",
+        "https://www.newswire.ca/news-releases/bridgit-announces-9-4-million-cad-strategic-investment-led-by-autodesk-817443021.html",
+        "https://gobridgit.com/press/contech-company-bridgit-announces-24-million-series-b-funding-round/",
+        "https://cambercreek.com/how-camber-creek-helped-workforce-planning-company-bridgit-pursue-a-global-market/"
       ]
     }
   },
@@ -14627,10 +14915,20 @@
       "place"
     ],
     "programs": [],
-    "exit": null,
+    "exit": {
+      "kind": "acquired",
+      "acquirer": "Perseus Group",
+      "date": "2014",
+      "source_urls": [
+        "https://campana.com/about/",
+        "https://www.csigemini.com/news/campana-systems-joins-constellation-software-inc/"
+      ]
+    },
     "metadata": {
       "sources": [
-        "https://www.cbinsights.com/company/campana-systems"
+        "https://www.cbinsights.com/company/campana-systems",
+        "https://campana.com/about/",
+        "https://www.csigemini.com/news/campana-systems-joins-constellation-software-inc/"
       ]
     }
   },
@@ -14868,7 +15166,22 @@
         "wikipedia_url": ""
       }
     ],
-    "funding_rounds": [],
+    "funding_rounds": [
+      {
+        "date": "2012-12-12",
+        "round": "Seed",
+        "amount_usd": null,
+        "lead_investors": [
+          "BDC IT Ventures Fund",
+          "Valar Ventures",
+          "Y Combinator"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ycombinator.com/blog/canopy-labs-yc-s12-raises-15m-to-bring-high-e"
+        ]
+      }
+    ],
     "waterloo_ties": [
       "founder"
     ],
@@ -14877,7 +15190,8 @@
     "metadata": {
       "sources": [
         "https://www.ycombinator.com/companies/canopy-labs",
-        "https://www.ycombinator.com/founders/45370-jorge-escobedo"
+        "https://www.ycombinator.com/founders/45370-jorge-escobedo",
+        "https://www.ycombinator.com/blog/canopy-labs-yc-s12-raises-15m-to-bring-high-e"
       ]
     }
   },
@@ -16186,7 +16500,47 @@
     "yc_batch": "",
     "capital_raised_usd": null,
     "founders": [],
-    "funding_rounds": [],
+    "funding_rounds": [
+      {
+        "date": "2021-02-04",
+        "round": "Pre-seed",
+        "amount_usd": null,
+        "lead_investors": [
+          "MaRS Investment Accelerator Fund"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.cavelo.com/newsroom/cavelo-announces-pre-seed-funding-round"
+        ]
+      },
+      {
+        "date": "2023-11-08",
+        "round": "Seed",
+        "amount_usd": null,
+        "lead_investors": [
+          "Inovia Capital"
+        ],
+        "other_investors": [
+          "Graphite Ventures"
+        ],
+        "source_urls": [
+          "https://www.cavelo.com/newsroom/cavelo-announces-5m-funding-round",
+          "https://www.inovia.vc/inovia-conversations/investing-in-cavelo-simplifying-data-protection-and-attack-surface-management/"
+        ]
+      },
+      {
+        "date": "2025-07-29",
+        "round": "Seed extension",
+        "amount_usd": null,
+        "lead_investors": [
+          "Inovia Capital"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.cavelo.com/newsroom/cavelo-announces-5m-seed-extension?04469372_page=2&4d18fa22_page=10&8f395f16_page=8&ab21e505_page=2&b542f830_page=5"
+        ]
+      }
+    ],
     "waterloo_ties": [
       "place"
     ],
@@ -16197,7 +16551,11 @@
         "https://betakit.com/cybersecurity-startup-cavelo-secures-5-million-seed-extension-round-led-by-inovia-capital/",
         "https://communitech.ca/technews/cavelo-raises-another-cdn5-million.html",
         "https://www.cavelo.com/",
-        "https://www.cbinsights.com/company/cavelo"
+        "https://www.cbinsights.com/company/cavelo",
+        "https://www.cavelo.com/newsroom/cavelo-announces-pre-seed-funding-round",
+        "https://www.cavelo.com/newsroom/cavelo-announces-5m-funding-round",
+        "https://www.inovia.vc/inovia-conversations/investing-in-cavelo-simplifying-data-protection-and-attack-surface-management/",
+        "https://www.cavelo.com/newsroom/cavelo-announces-5m-seed-extension?04469372_page=2&4d18fa22_page=10&8f395f16_page=8&ab21e505_page=2&b542f830_page=5"
       ]
     }
   },
@@ -16681,13 +17039,23 @@
       "place"
     ],
     "programs": [],
-    "exit": null,
+    "exit": {
+      "kind": "acquired",
+      "acquirer": "Research In Motion",
+      "date": "2009-03-23",
+      "source_urls": [
+        "https://www.sec.gov/Archives/edgar/data/1070235/000107023509000019/pr032309.htm",
+        "https://www.sec.gov/Archives/edgar/data/1070235/000095012309071976/o58407e6vk.htm"
+      ]
+    },
     "metadata": {
       "sources": [
         "http://www.communitech.ca:80/NewsArticles/4%20pillars.htm",
         "https://cacr.uwaterloo.ca/people/faculty/vanstone-obituary.html",
         "https://uwaterloo.ca/combinatorics-and-optimization/news/scott-vanstone-receives-honourary-lifetime-achievement-award",
-        "https://www.eweek.com/mobile/blackberry-maker-rim-doubles-up-for-certicom/"
+        "https://www.eweek.com/mobile/blackberry-maker-rim-doubles-up-for-certicom/",
+        "https://www.sec.gov/Archives/edgar/data/1070235/000107023509000019/pr032309.htm",
+        "https://www.sec.gov/Archives/edgar/data/1070235/000095012309071976/o58407e6vk.htm"
       ]
     }
   },
@@ -16864,7 +17232,15 @@
         ]
       }
     ],
-    "exit": null,
+    "exit": {
+      "kind": "acquired",
+      "acquirer": "PowerSchool",
+      "date": "2022-05-02",
+      "source_urls": [
+        "https://www.sec.gov/Archives/edgar/data/1835681/000183568123000160/pwsc-20230930.htm",
+        "https://www.sec.gov/Archives/edgar/data/1835681/000183568123000012/pwsc-20221231.htm"
+      ]
+    },
     "metadata": {
       "sources": [
         "https://communitech.ca/technews/communitech-rev-launches-fourth-cohort-with-five-startups.html",
@@ -16873,7 +17249,9 @@
         "https://web.archive.org/web/20131219202432/http://velocity.uwaterloo.ca/garage/startups-garage",
         "https://web.archive.org/web/20140513190546/http://velocity.uwaterloo.ca/garage/",
         "https://web.archive.org/web/20150702140318/http://velocity.uwaterloo.ca/companies/",
-        "https://www.velocityincubator.com/company/chalk-com"
+        "https://www.velocityincubator.com/company/chalk-com",
+        "https://www.sec.gov/Archives/edgar/data/1835681/000183568123000160/pwsc-20230930.htm",
+        "https://www.sec.gov/Archives/edgar/data/1835681/000183568123000012/pwsc-20221231.htm"
       ]
     }
   },
@@ -17646,6 +18024,19 @@
         "source_urls": [
           "https://betakit.com/cinchy-secures-10-million-looks-to-expand-data-network-into-healthcare-amid-covid-19/"
         ]
+      },
+      {
+        "date": "2022-10-27",
+        "round": "Series B",
+        "amount_usd": 14500000,
+        "lead_investors": [
+          "Forgepoint Capital"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.cinchy.com/newsroom/",
+          "https://www.businesswire.com/news/home/20221027005363/en/Cinchy-Announces-$14.5-Million-Series-B-Funding-Led-by-Forgepoint"
+        ]
       }
     ],
     "waterloo_ties": [
@@ -17656,7 +18047,9 @@
     "metadata": {
       "sources": [
         "https://betakit.com/cinchy-secures-10-million-looks-to-expand-data-network-into-healthcare-amid-covid-19/",
-        "https://uwaterloo.ca/engineering/startup-list"
+        "https://uwaterloo.ca/engineering/startup-list",
+        "https://www.cinchy.com/newsroom/",
+        "https://www.businesswire.com/news/home/20221027005363/en/Cinchy-Announces-$14.5-Million-Series-B-Funding-Led-by-Forgepoint"
       ]
     }
   },
@@ -18122,6 +18515,31 @@
         "source_urls": [
           "https://uwaterloo.ca/engineering/news/alumnus-company-clearco-achieves-unicorn-status"
         ]
+      },
+      {
+        "date": "2021-07-08",
+        "round": "Financing",
+        "amount_usd": 215000000,
+        "lead_investors": [
+          "SoftBank Vision Fund 2"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.prnewswire.com/news-releases/clearco-raises-215m-usd-in-new-round-of-funding-led-by-softbank-vision-fund-2-to-accelerate-international-expansion--continue-build-out-of-suite-of-ai-driven-founder-friendly-services-301327586.html"
+        ]
+      },
+      {
+        "date": "2023-10-04",
+        "round": "Series D",
+        "amount_usd": 60000000,
+        "lead_investors": [
+          "Inovia Capital",
+          "Founders Circle Capital"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.prnewswire.com/news-releases/clearco-announces-recapitalization-raises-60m-series-d-round-led-by-inovia-capital-and-founders-circle-capital-and-closes-new-asset-based-facility-with-pollen-street-capital-to-support-growth-of-e-commerce-businesses-301946617.html"
+        ]
       }
     ],
     "waterloo_ties": [
@@ -18145,7 +18563,9 @@
     "metadata": {
       "sources": [
         "https://en.wikipedia.org/wiki/Clearco",
-        "https://uwaterloo.ca/engineering/news/alumnus-company-clearco-achieves-unicorn-status"
+        "https://uwaterloo.ca/engineering/news/alumnus-company-clearco-achieves-unicorn-status",
+        "https://www.prnewswire.com/news-releases/clearco-raises-215m-usd-in-new-round-of-funding-led-by-softbank-vision-fund-2-to-accelerate-international-expansion--continue-build-out-of-suite-of-ai-driven-founder-friendly-services-301327586.html",
+        "https://www.prnewswire.com/news-releases/clearco-announces-recapitalization-raises-60m-series-d-round-led-by-inovia-capital-and-founders-circle-capital-and-closes-new-asset-based-facility-with-pollen-street-capital-to-support-growth-of-e-commerce-businesses-301946617.html"
       ]
     }
   },
@@ -18787,7 +19207,20 @@
         "wikipedia_url": ""
       }
     ],
-    "funding_rounds": [],
+    "funding_rounds": [
+      {
+        "date": "2025-07-09",
+        "round": "Strategic",
+        "amount_usd": 3000000,
+        "lead_investors": [
+          "TitletownTech"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.newswire.ca/news-releases/cobionix-secures-us-3-million-in-strategic-funding-led-by-titletowntech-to-advance-autonomous-medical-robotics-808976987.html"
+        ]
+      }
+    ],
     "waterloo_ties": [
       "founder",
       "place"
@@ -18825,7 +19258,8 @@
         "https://uwaterloo.ca/engineering/news/alumni-company-designs-robots-routine-health-care-tasks",
         "https://uwaterloo.ca/engineering/startup-list",
         "https://web.archive.org/web/20220123113709/https://velocityincubator.com/company/",
-        "https://www.velocityincubator.com/company/cobionix"
+        "https://www.velocityincubator.com/company/cobionix",
+        "https://www.newswire.ca/news-releases/cobionix-secures-us-3-million-in-strategic-funding-led-by-titletowntech-to-advance-autonomous-medical-robotics-808976987.html"
       ]
     }
   },
@@ -19580,7 +20014,30 @@
         "wikipedia_url": ""
       }
     ],
-    "funding_rounds": [],
+    "funding_rounds": [
+      {
+        "date": "2022-01-27",
+        "round": "Series A",
+        "amount_usd": null,
+        "lead_investors": [],
+        "other_investors": [
+          "Accel",
+          "General Catalyst",
+          "Initialized Capital",
+          "776 Ventures",
+          "Y Combinator",
+          "Coinbase Ventures",
+          "Kraken Ventures",
+          "Intuit Ventures"
+        ],
+        "source_urls": [
+          "https://www.cointracker.com/blog/cointracker-announces-series-a",
+          "https://sanity.cointracker.io/blog/cointracker-announces-series-a",
+          "https://www.ycombinator.com/companies/cointracker",
+          "https://www.accel.com/news/our-series-a-in-cointracker-the-leader-in-crypto-tax-portfolio-tracking"
+        ]
+      }
+    ],
     "waterloo_ties": [
       "founder"
     ],
@@ -19589,7 +20046,10 @@
     "metadata": {
       "sources": [
         "https://www.ycombinator.com/companies/cointracker",
-        "https://www.ycombinator.com/founders/42566-jon-lerner"
+        "https://www.ycombinator.com/founders/42566-jon-lerner",
+        "https://www.cointracker.com/blog/cointracker-announces-series-a",
+        "https://sanity.cointracker.io/blog/cointracker-announces-series-a",
+        "https://www.accel.com/news/our-series-a-in-cointracker-the-leader-in-crypto-tax-portfolio-tracking"
       ]
     }
   },
@@ -20564,7 +21024,40 @@
         "wikipedia_url": ""
       }
     ],
-    "funding_rounds": [],
+    "funding_rounds": [
+      {
+        "date": "2021-09-23",
+        "round": "Series A",
+        "amount_usd": null,
+        "lead_investors": [
+          "Lachy Groom"
+        ],
+        "other_investors": [
+          "Scott Belsky",
+          "Dave Cheesewright",
+          "Ram Shriram"
+        ],
+        "source_urls": [
+          "https://www.prnewswire.com/news-releases/convictional-announces-6-7-million-series-a-funding-301383546.html",
+          "https://www.prnewswire.com/news-releases/convictional-announces-40-million-series-b-funding-led-by-yc-continuity-301484142.html"
+        ]
+      },
+      {
+        "date": "2022-02-17",
+        "round": "Series B",
+        "amount_usd": null,
+        "lead_investors": [
+          "YC Continuity"
+        ],
+        "other_investors": [
+          "Lachy Groom",
+          "FundersClub"
+        ],
+        "source_urls": [
+          "https://www.prnewswire.com/news-releases/convictional-announces-40-million-series-b-funding-led-by-yc-continuity-301484142.html"
+        ]
+      }
+    ],
     "waterloo_ties": [
       "place",
       "program"
@@ -20609,7 +21102,9 @@
         "https://betakit.com/the-five-canadian-companies-participating-in-the-y-combinators-most-recent-cohort/",
         "https://www.velocityincubator.com/company/convictional",
         "https://www.ycombinator.com/companies/convictional",
-        "https://barnvc.com/dinners"
+        "https://barnvc.com/dinners",
+        "https://www.prnewswire.com/news-releases/convictional-announces-6-7-million-series-a-funding-301383546.html",
+        "https://www.prnewswire.com/news-releases/convictional-announces-40-million-series-b-funding-led-by-yc-continuity-301484142.html"
       ]
     }
   },
@@ -22268,13 +22763,23 @@
       "place"
     ],
     "programs": [],
-    "exit": null,
+    "exit": {
+      "kind": "acquired",
+      "acquirer": "Teledyne Technologies Incorporated",
+      "date": "2011-02-12",
+      "source_urls": [
+        "https://www.sec.gov/Archives/edgar/data/1094285/000095012311042221/v59317exv99w2.htm",
+        "https://www.teledyne.com/en-us/news/Pages/teledyne-and-dalsa-complete-plan-of-arrangement.aspx"
+      ]
+    },
     "metadata": {
       "sources": [
         "https://bulletin.uwaterloo.ca/2010/sep/16th.html",
         "https://kitchener.ctvnews.ca/waterloo-based-dalsa-sold-in-341-million-deal-1.588665",
         "https://uwaterloo.ca/engineering/heritage-project/savvas-chamberlain",
-        "https://vision-systems.com/cameras-accessories/article/16749486/teledyne-technologies-acquires-dalsa-in-bid-to-expand-markets"
+        "https://vision-systems.com/cameras-accessories/article/16749486/teledyne-technologies-acquires-dalsa-in-bid-to-expand-markets",
+        "https://www.sec.gov/Archives/edgar/data/1094285/000095012311042221/v59317exv99w2.htm",
+        "https://www.teledyne.com/en-us/news/Pages/teledyne-and-dalsa-complete-plan-of-arrangement.aspx"
       ]
     }
   },
@@ -25549,7 +26054,37 @@
         "wikipedia_url": ""
       }
     ],
-    "funding_rounds": [],
+    "funding_rounds": [
+      {
+        "date": "2019-02-27",
+        "round": "Series A",
+        "amount_usd": null,
+        "lead_investors": [
+          "BaseCamp Equity Partners"
+        ],
+        "other_investors": [
+          "FairVentures"
+        ],
+        "source_urls": [
+          "https://dozr.com/media/14-million-investment"
+        ]
+      },
+      {
+        "date": "2022-02-08",
+        "round": "Series B",
+        "amount_usd": null,
+        "lead_investors": [
+          "Builders VC",
+          "BDC Capital"
+        ],
+        "other_investors": [
+          "BaseCamp Equity Partners"
+        ],
+        "source_urls": [
+          "https://dozr.com/blog/dozr-series-b-funding-round"
+        ]
+      }
+    ],
     "waterloo_ties": [
       "place"
     ],
@@ -25561,7 +26096,9 @@
         "https://betakit.com/how-dozr-a-promising-construction-tech-firm-went-from-building-boom-to-receivership-to-asset-sale/",
         "https://dozr.com/blog/redefining-the-rental-experience",
         "https://kpmg.com/ca/en/services/advisory/deal-advisory/creditorlinks/dozr-inc.html",
-        "https://www.dozr.com/"
+        "https://www.dozr.com/",
+        "https://dozr.com/media/14-million-investment",
+        "https://dozr.com/blog/dozr-series-b-funding-round"
       ]
     }
   },
@@ -26497,6 +27034,21 @@
     ],
     "funding_rounds": [
       {
+        "date": "2010-01-20",
+        "round": "Venture financing",
+        "amount_usd": null,
+        "lead_investors": [],
+        "other_investors": [
+          "Ontario Emerging Technologies Fund",
+          "JLA Ventures",
+          "Tech Capital Partners"
+        ],
+        "source_urls": [
+          "https://www.prnewswire.com/news-releases/ecobee-raises-673-million-in-funding-from-the-ontario-emerging-technologies-fund-jla-ventures-and-tech-capital-82149017.html",
+          "https://www.ventureontario.ca/assets/images/about/venture-to-grow-en-2024.pdf#page=19"
+        ]
+      },
+      {
         "date": "2018-03",
         "round": "Series C",
         "amount_usd": null,
@@ -26507,6 +27059,21 @@
         ],
         "source_urls": [
           "https://en.wikipedia.org/wiki/Ecobee"
+        ]
+      },
+      {
+        "date": "2018-05-30",
+        "round": "Series C extension",
+        "amount_usd": 36000000,
+        "lead_investors": [
+          "CDPQ",
+          "AGL Energy Ltd.",
+          "Business Development Bank of Canada"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ecobee.com/en-ca/newsroom/press-releases/inventor-of-the-smart-thermostat-bolsters-c-suite-announces-usd47m-in/",
+          "https://www.ventureontario.ca/assets/images/about/venture-to-grow-en-2024.pdf#page=19"
         ]
       }
     ],
@@ -26524,7 +27091,10 @@
       "sources": [
         "https://en.wikipedia.org/wiki/Ecobee",
         "https://uwaterloo.ca/math/entrepreneurship-and-innovation/startups-and-founders",
-        "https://uwaterloo.ca/math/news/top-12-mathematics-entrepreneurial-spinoffs"
+        "https://uwaterloo.ca/math/news/top-12-mathematics-entrepreneurial-spinoffs",
+        "https://www.prnewswire.com/news-releases/ecobee-raises-673-million-in-funding-from-the-ontario-emerging-technologies-fund-jla-ventures-and-tech-capital-82149017.html",
+        "https://www.ventureontario.ca/assets/images/about/venture-to-grow-en-2024.pdf#page=19",
+        "https://www.ecobee.com/en-ca/newsroom/press-releases/inventor-of-the-smart-thermostat-bolsters-c-suite-announces-usd47m-in/"
       ]
     }
   },
@@ -27639,12 +28209,26 @@
       "place"
     ],
     "programs": [],
-    "exit": null,
+    "exit": {
+      "kind": "acquired",
+      "acquirer": "SYNNEX Corporation",
+      "date": "2004-09",
+      "source_urls": [
+        "https://www.sec.gov/Archives/edgar/data/1177394/000119312505215363/d8k.htm",
+        "https://www.sec.gov/Archives/edgar/data/1177394/000119312506027212/d10k.htm",
+        "https://www.sec.gov/Archives/edgar/data/1177394/000119312504157027/dex991.htm",
+        "https://www.sec.gov/Archives/edgar/data/1177394/000119312504208833/d8k.htm"
+      ]
+    },
     "metadata": {
       "sources": [
         "http://www.communitech.ca:80/NewsArticles/e-LINK%20Communitech's%20Quarterly%20Newsletter%20Winter%202003%20.htm",
         "https://appleinsider.com/articles/04/07/20/apple_canada_distributor_acquired_by_synnex_corp",
-        "https://en.wikipedia.org/wiki/Jim_Estill"
+        "https://en.wikipedia.org/wiki/Jim_Estill",
+        "https://www.sec.gov/Archives/edgar/data/1177394/000119312505215363/d8k.htm",
+        "https://www.sec.gov/Archives/edgar/data/1177394/000119312506027212/d10k.htm",
+        "https://www.sec.gov/Archives/edgar/data/1177394/000119312504157027/dex991.htm",
+        "https://www.sec.gov/Archives/edgar/data/1177394/000119312504208833/d8k.htm"
       ]
     }
   },
@@ -28877,6 +29461,23 @@
     ],
     "funding_rounds": [
       {
+        "date": "2014-09-16",
+        "round": "Series C",
+        "amount_usd": null,
+        "lead_investors": [
+          "Georgian Partners"
+        ],
+        "other_investors": [
+          "Cisco Investments",
+          "Northleaf Venture Catalyst Fund",
+          "Edison Partners",
+          "VentureLink"
+        ],
+        "source_urls": [
+          "https://www.esentire.com/news-releases/esentire-raises-14-million-series-c-equity"
+        ]
+      },
+      {
         "date": "2016",
         "round": "Round",
         "amount_usd": null,
@@ -28925,7 +29526,8 @@
     "metadata": {
       "sources": [
         "https://betakit.com/esentire-raises-47-million-usd-will-build-new-office-in-waterloo/",
-        "https://uwaterloo.ca/alumni/news/esentire-inc"
+        "https://uwaterloo.ca/alumni/news/esentire-inc",
+        "https://www.esentire.com/news-releases/esentire-raises-14-million-series-c-equity"
       ]
     }
   },
@@ -29527,7 +30129,25 @@
         "wikipedia_url": ""
       }
     ],
-    "funding_rounds": [],
+    "funding_rounds": [
+      {
+        "date": "2024-02-13",
+        "round": "Seed",
+        "amount_usd": null,
+        "lead_investors": [
+          "Bioindustrial Innovation Canada (Sustainable Chemistry Alliance fund)"
+        ],
+        "other_investors": [
+          "Greensoil Ventures",
+          "Groundbreak Ventures",
+          "Ontario Centres of Innovation"
+        ],
+        "source_urls": [
+          "https://www.newswire.ca/news-releases/evercloak-raises-2m-in-seed-funding-to-radically-cut-the-energy-demands-of-air-conditioning-829649787.html",
+          "https://www.velocityincubator.com/news/beating-the-heat-without-warming-the-planet"
+        ]
+      }
+    ],
     "waterloo_ties": [
       "founder",
       "place"
@@ -29573,7 +30193,9 @@
         "https://velocityincubator.com/2020/03/evercloak-evelyn-allens-quest-for-a-startup-that-matters/",
         "https://web.archive.org/web/20190627172159/http://velocity.uwaterloo.ca/companies/",
         "https://www.acceleratorcentre.com/our-startups/",
-        "https://www.velocityincubator.com/company/evercloak"
+        "https://www.velocityincubator.com/company/evercloak",
+        "https://www.newswire.ca/news-releases/evercloak-raises-2m-in-seed-funding-to-radically-cut-the-energy-demands-of-air-conditioning-829649787.html",
+        "https://www.velocityincubator.com/news/beating-the-heat-without-warming-the-planet"
       ]
     }
   },
@@ -30032,12 +30654,22 @@
       "place"
     ],
     "programs": [],
-    "exit": null,
+    "exit": {
+      "kind": "acquired",
+      "acquirer": "Spire Global, Inc.",
+      "date": "2021-11-30",
+      "source_urls": [
+        "https://www.sec.gov/Archives/edgar/data/1816017/000095017022022663/spir-20211231.htm",
+        "https://www.sec.gov/Archives/edgar/data/1816017/000119312521343652/d149217dex991.htm"
+      ]
+    },
     "metadata": {
       "sources": [
         "http://news.communitech.ca/news/small-to-mid/space-communitechs-next-frontier/",
         "https://spire.com/press-release/spire-global-to-acquire-exactearth/",
-        "https://www.satellitetoday.com/business/2021/12/02/spire-global-adds-150-customers-with-exactearth-acquisition/"
+        "https://www.satellitetoday.com/business/2021/12/02/spire-global-adds-150-customers-with-exactearth-acquisition/",
+        "https://www.sec.gov/Archives/edgar/data/1816017/000095017022022663/spir-20211231.htm",
+        "https://www.sec.gov/Archives/edgar/data/1816017/000119312521343652/d149217dex991.htm"
       ]
     }
   },
@@ -34770,7 +35402,22 @@
     "yc_batch": "",
     "capital_raised_usd": null,
     "founders": [],
-    "funding_rounds": [],
+    "funding_rounds": [
+      {
+        "date": "2023-12-12",
+        "round": "Seed extension",
+        "amount_usd": null,
+        "lead_investors": [
+          "Relay Ventures",
+          "Garage Capital"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.globenewswire.com/news-release/2023/12/12/2794546/0/en/Friendlier-Secures-5M-to-Accelerate-Nationwide-Expansion.html",
+          "https://uwaterloo.ca/engineering/news/alum-shares-startup-experience-future-entrepreneurs"
+        ]
+      }
+    ],
     "waterloo_ties": [
       "place"
     ],
@@ -34781,7 +35428,9 @@
         "https://betakit.com/friendlier-closes-5-million-seed-extension-for-reusable-packaging-solution/",
         "https://communitech.ca/technews/2023-year-end-roundup.html",
         "https://guelphtoday.com/following-up/guelph-based-reusable-container-company-eyes-national-expansion-7026474",
-        "https://www.friendlier.com/"
+        "https://www.friendlier.com/",
+        "https://www.globenewswire.com/news-release/2023/12/12/2794546/0/en/Friendlier-Secures-5M-to-Accelerate-Nationwide-Expansion.html",
+        "https://uwaterloo.ca/engineering/news/alum-shares-startup-experience-future-entrepreneurs"
       ]
     }
   },
@@ -39171,7 +39820,25 @@
         "wikipedia_url": ""
       }
     ],
-    "funding_rounds": [],
+    "funding_rounds": [
+      {
+        "date": "2026-10-02",
+        "round": "Seed",
+        "amount_usd": 7400000,
+        "lead_investors": [
+          "Insight Partners"
+        ],
+        "other_investors": [
+          "Chalfen Ventures",
+          "Rock Yard Ventures",
+          "Garage Capital"
+        ],
+        "source_urls": [
+          "https://www.hestus.co/media",
+          "https://www.insightpartners.com/portfolio/hestus/"
+        ]
+      }
+    ],
     "waterloo_ties": [
       "founder"
     ],
@@ -39180,7 +39847,9 @@
     "metadata": {
       "sources": [
         "https://www.ycombinator.com/companies/hestus-inc",
-        "https://www.ycombinator.com/founders/295796-sohrab-haghighat"
+        "https://www.ycombinator.com/founders/295796-sohrab-haghighat",
+        "https://www.hestus.co/media",
+        "https://www.insightpartners.com/portfolio/hestus/"
       ]
     }
   },
@@ -40094,12 +40763,22 @@
       "place"
     ],
     "programs": [],
-    "exit": null,
+    "exit": {
+      "kind": "acquired",
+      "acquirer": "FloSports",
+      "date": "2021-10-04",
+      "source_urls": [
+        "https://www.hockeytech.com/about-us/",
+        "https://www.hockeytech.com/flosports-bolsters-its-hockey-offering-with-acquisition-of-hockeytech-a-leading-live-and-on-demand-streaming-platform-and-sports-data-provider/"
+      ]
+    },
     "metadata": {
       "sources": [
         "https://communitech.ca/technews/hockeytech-announces-multi-year-contract-renewal-with-saskatchewan-junior-a-league.html",
         "https://uwaterloo.ca/news/game-changing-hockey-analytics-company-connects-waterloo",
-        "https://www.hockeytech.com/"
+        "https://www.hockeytech.com/",
+        "https://www.hockeytech.com/about-us/",
+        "https://www.hockeytech.com/flosports-bolsters-its-hockey-offering-with-acquisition-of-hockeytech-a-leading-live-and-on-demand-streaming-platform-and-sports-data-provider/"
       ]
     }
   },
@@ -45450,6 +46129,19 @@
     ],
     "funding_rounds": [
       {
+        "date": "2017-07-10",
+        "round": "Seed",
+        "amount_usd": null,
+        "lead_investors": [],
+        "other_investors": [
+          "FACIT Prospects Fund"
+        ],
+        "source_urls": [
+          "https://facit.ca/wp-content/uploads/2024/07/FACIT-NR_FACIT-Prospects-Fund-investments-2017-0710_final.pdf#page=1",
+          "https://facit.ca/news/facit-features-portfolio-company-ka-imaging-secures-series-financing-and-new-global-strategic"
+        ]
+      },
+      {
         "date": "2022-11",
         "round": "Strategic",
         "amount_usd": null,
@@ -45497,7 +46189,9 @@
     "metadata": {
       "sources": [
         "https://kaimaging.com/strategic-funding-for-innovation/",
-        "https://uwaterloo.ca/engineering/news/waterloo-spin-gets-funding-digital-x-ray-device"
+        "https://uwaterloo.ca/engineering/news/waterloo-spin-gets-funding-digital-x-ray-device",
+        "https://facit.ca/wp-content/uploads/2024/07/FACIT-NR_FACIT-Prospects-Fund-investments-2017-0710_final.pdf#page=1",
+        "https://facit.ca/news/facit-features-portfolio-company-ka-imaging-secures-series-financing-and-new-global-strategic"
       ]
     }
   },
@@ -45751,14 +46445,24 @@
       "event"
     ],
     "programs": [],
-    "exit": null,
+    "exit": {
+      "kind": "acquired",
+      "acquirer": "Vital Images",
+      "date": "2016-11-21",
+      "source_urls": [
+        "https://www.globenewswire.com/news-release/2016/11/01/885453/0/en/Vital-Enters-into-an-Agreement-to-Acquire-Innovative-Healthcare-Informatics-Company-Karos-Health.html",
+        "https://www.fasken.com/en/experience/2016/11/vital-images-acquires-karos-health"
+      ]
+    },
     "metadata": {
       "sources": [
         "http://www.communitechblog.ca/?p=403",
         "https://web.archive.org/web/20110207165058/http://startupcampwaterloo.org/",
         "https://www.canhealth.com/2016/11/16/vital-images-to-acquire-karos-health/",
         "https://www.marketscreener.com/insider/RICK-STROOBOSSCHER-A1LKFA/",
-        "https://www.mobihealthnews.com/news/diagnostic-imaging-company-vital-images-acquires-clinical-information-system-karos-health"
+        "https://www.mobihealthnews.com/news/diagnostic-imaging-company-vital-images-acquires-clinical-information-system-karos-health",
+        "https://www.globenewswire.com/news-release/2016/11/01/885453/0/en/Vital-Enters-into-an-Agreement-to-Acquire-Innovative-Healthcare-Informatics-Company-Karos-Health.html",
+        "https://www.fasken.com/en/experience/2016/11/vital-images-acquires-karos-health"
       ]
     },
     "events": [
@@ -46662,7 +47366,32 @@
         "wikipedia_url": ""
       }
     ],
-    "funding_rounds": [],
+    "funding_rounds": [
+      {
+        "date": "2022-03-07",
+        "round": "Pre-seed",
+        "amount_usd": null,
+        "lead_investors": [
+          "NGIF Cleantech Ventures"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.ngif.ca/ngif-cleantech-ventures-leads-investment-in-kinitics-automation-to-scale-up-disruptive-shape-memory-alloy-technology/"
+        ]
+      },
+      {
+        "date": "2024-03-05",
+        "round": "Seed",
+        "amount_usd": null,
+        "lead_investors": [],
+        "other_investors": [
+          "NGIF Cleantech Ventures"
+        ],
+        "source_urls": [
+          "https://www.ngif.ca/ngif-capital-makes-second-investment-in-kinitics-to-accelerate-disruptive-shape-memory-alloy-technology-to-reduce-emissions-for-the-natural-gas-sector/"
+        ]
+      }
+    ],
     "waterloo_ties": [
       "founder"
     ],
@@ -46684,7 +47413,9 @@
     "metadata": {
       "sources": [
         "https://creativedestructionlab.com/companies/kinitics-automation-limited/",
-        "https://uwaterloo.ca/engineering/startup-list"
+        "https://uwaterloo.ca/engineering/startup-list",
+        "https://www.ngif.ca/ngif-cleantech-ventures-leads-investment-in-kinitics-automation-to-scale-up-disruptive-shape-memory-alloy-technology/",
+        "https://www.ngif.ca/ngif-capital-makes-second-investment-in-kinitics-to-accelerate-disruptive-shape-memory-alloy-technology-to-reduce-emissions-for-the-natural-gas-sector/"
       ]
     }
   },
@@ -46821,7 +47552,23 @@
         "wikipedia_url": ""
       }
     ],
-    "funding_rounds": [],
+    "funding_rounds": [
+      {
+        "date": "2016-08-10",
+        "round": "Series A",
+        "amount_usd": null,
+        "lead_investors": [],
+        "other_investors": [
+          "Relay Ventures",
+          "BDC Capital IT Venture Fund",
+          "Globalive",
+          "Roger Martin"
+        ],
+        "source_urls": [
+          "https://www.kiratalent.com/press-release/kira-talent-raises-5m-in-series-a-financing-round/"
+        ]
+      }
+    ],
     "waterloo_ties": [
       "place"
     ],
@@ -46858,7 +47605,8 @@
         "https://web.archive.org/web/20131219200855/http://velocity.uwaterloo.ca/garage/alumni",
         "https://web.archive.org/web/20140513190546/http://velocity.uwaterloo.ca/garage/",
         "https://web.archive.org/web/20150702140318/http://velocity.uwaterloo.ca/companies/",
-        "https://www.velocityincubator.com/company/kira-talent"
+        "https://www.velocityincubator.com/company/kira-talent",
+        "https://www.kiratalent.com/press-release/kira-talent-raises-5m-in-series-a-financing-round/"
       ]
     }
   },
@@ -52592,6 +53340,35 @@
     ],
     "funding_rounds": [
       {
+        "date": "2015-03",
+        "round": "Seed",
+        "amount_usd": null,
+        "lead_investors": [
+          "Amolino"
+        ],
+        "other_investors": [
+          "Mike Stork"
+        ],
+        "source_urls": [
+          "https://www.mappedin.com/resources/news/with-new-funding-and-senior-talent-mappedin-is-hungry-for-global-growth/"
+        ]
+      },
+      {
+        "date": "2016-06-30",
+        "round": "Seed extension",
+        "amount_usd": null,
+        "lead_investors": [
+          "Green Century Investments"
+        ],
+        "other_investors": [
+          "Amolino"
+        ],
+        "source_urls": [
+          "https://www.mappedin.com/resources/news/mappedin-raises-3-5-million-in-venture-financing-after-growing-revenue-by-500-percent-in-2015/",
+          "https://www.mappedin.com/resources/news/with-new-funding-and-senior-talent-mappedin-is-hungry-for-global-growth/"
+        ]
+      },
+      {
         "date": "2023-02",
         "round": "Series A",
         "amount_usd": null,
@@ -52675,7 +53452,9 @@
         "https://web.archive.org/web/20150702140318/http://velocity.uwaterloo.ca/companies/",
         "https://web.archive.org/web/20161203203743/http://velocity.uwaterloo.ca/companies/",
         "https://www.edisonpartners.com/blog/mappedin-secures-24.5m-growth-investment-led-by-edison-partners-to-map-the-worlds-indoor-spaces",
-        "https://www.velocityincubator.com/company/mappedin"
+        "https://www.velocityincubator.com/company/mappedin",
+        "https://www.mappedin.com/resources/news/with-new-funding-and-senior-talent-mappedin-is-hungry-for-global-growth/",
+        "https://www.mappedin.com/resources/news/mappedin-raises-3-5-million-in-venture-financing-after-growing-revenue-by-500-percent-in-2015/"
       ]
     }
   },
@@ -54214,7 +54993,43 @@
         "wikipedia_url": ""
       }
     ],
-    "funding_rounds": [],
+    "funding_rounds": [
+      {
+        "date": "2019-02-26",
+        "round": "Seed",
+        "amount_usd": null,
+        "lead_investors": [
+          "TELUS Ventures"
+        ],
+        "other_investors": [
+          "ScaleUP Ventures",
+          "Panache Ventures",
+          "Ontario Centres of Excellence"
+        ],
+        "source_urls": [
+          "https://medstack.co/blog/medstack-raises-2-4m-oversubscribed-seed-round-to-drive-the-app-ecosystem-for-healthcare/"
+        ]
+      },
+      {
+        "date": "2021-09-15",
+        "round": "Pre-Series A",
+        "amount_usd": 3100000,
+        "lead_investors": [
+          "Blu Venture Investors",
+          "TELUS Ventures"
+        ],
+        "other_investors": [
+          "York IE",
+          "Argonautic Ventures",
+          "Archangel Network of Funds",
+          "MFD Investments",
+          "Donville-Kent Asset Management"
+        ],
+        "source_urls": [
+          "https://medstack.co/blog/medstack-raises-3-1m-usd-in-oversubscribed-pre-series-a-to-fuel-its-growth-momentum/"
+        ]
+      }
+    ],
     "waterloo_ties": [
       "founder"
     ],
@@ -54236,7 +55051,9 @@
     "metadata": {
       "sources": [
         "https://creativedestructionlab.com/companies/medstack/",
-        "https://uwaterloo.ca/math/entrepreneurship-and-innovation/startups-and-founders"
+        "https://uwaterloo.ca/math/entrepreneurship-and-innovation/startups-and-founders",
+        "https://medstack.co/blog/medstack-raises-2-4m-oversubscribed-seed-round-to-drive-the-app-ecosystem-for-healthcare/",
+        "https://medstack.co/blog/medstack-raises-3-1m-usd-in-oversubscribed-pre-series-a-to-fuel-its-growth-momentum/"
       ]
     }
   },
@@ -57908,12 +58725,24 @@
       "place"
     ],
     "programs": [],
-    "exit": null,
+    "exit": {
+      "kind": "acquired",
+      "acquirer": "Airbus Group",
+      "date": "2016-03-09",
+      "source_urls": [
+        "https://www.airbus.com/sites/default/files/2021-06/Airbus-SE-Financial-Statements-2017.pdf#page=21",
+        "https://www.airbus.com/sites/g/files/jlcbta136/files/cfa8bd5af93c968d1343abe50896fcea_Airbus%20Group%20completes%20acquisition%20of%20Navtech.pdf#page=1",
+        "https://www.airbus.com/en/newsroom/press-releases/2015-12-airbus-strengthens-its-services-business-with-the-acquisition-of"
+      ]
+    },
     "metadata": {
       "sources": [
         "http://www.communitech.org:80/news.cfm?itemid=5281&categoryId=106",
         "https://betakit.com/airbus-acquires-waterloo-based-flight-software-company-navtech",
-        "https://en.wikipedia.org/wiki/NAVBLUE"
+        "https://en.wikipedia.org/wiki/NAVBLUE",
+        "https://www.airbus.com/sites/default/files/2021-06/Airbus-SE-Financial-Statements-2017.pdf#page=21",
+        "https://www.airbus.com/sites/g/files/jlcbta136/files/cfa8bd5af93c968d1343abe50896fcea_Airbus%20Group%20completes%20acquisition%20of%20Navtech.pdf#page=1",
+        "https://www.airbus.com/en/newsroom/press-releases/2015-12-airbus-strengthens-its-services-business-with-the-acquisition-of"
       ]
     }
   },
@@ -58613,7 +59442,18 @@
         "wikipedia_url": ""
       }
     ],
-    "funding_rounds": [],
+    "funding_rounds": [
+      {
+        "date": "2010-04-23",
+        "round": "Private financing",
+        "amount_usd": null,
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.prnewswire.com/news-releases/nexj-systems-secures-225-million-in-private-financing-91896904.html"
+        ]
+      }
+    ],
     "waterloo_ties": [
       "founder"
     ],
@@ -58628,7 +59468,8 @@
       "sources": [
         "https://simplywall.st/stocks/ca/software/tsx-nxj/nexj-systems-shares",
         "https://uwaterloo.ca/engineering/news/start-ups-after-40-insight-william-tatham",
-        "https://www.nexj.com/company/"
+        "https://www.nexj.com/company/",
+        "https://www.prnewswire.com/news-releases/nexj-systems-secures-225-million-in-private-financing-91896904.html"
       ]
     }
   },
@@ -60888,7 +61729,40 @@
     "yc_batch": "",
     "capital_raised_usd": null,
     "founders": [],
-    "funding_rounds": [],
+    "funding_rounds": [
+      {
+        "date": "2020-04",
+        "round": "Seed",
+        "amount_usd": 6000000,
+        "lead_investors": [],
+        "other_investors": [
+          "Golden Ventures",
+          "a16z Cultural Leadership Fund"
+        ],
+        "source_urls": [
+          "https://www.osler.com/en/about-us/representative-work/odyssey-interactive/",
+          "https://www.odysseyinteractive.gg/press"
+        ]
+      },
+      {
+        "date": "2022-10-21",
+        "round": "Series A",
+        "amount_usd": null,
+        "lead_investors": [
+          "Makers Fund"
+        ],
+        "other_investors": [
+          "Anthos Capital",
+          "The Mini Fund",
+          "Andreessen Horowitz",
+          "Mitch Lasky"
+        ],
+        "source_urls": [
+          "https://www.businesswire.com/news/home/20221021005378/en/Odyssey-Interactive-Raises-%2419-Million-Series-A-to-Launch-Omega-Strikers-to-Mobile-Devices-and-Consoles-in-February-2023",
+          "https://www.gamedeveloper.com/game-platforms/odyssey-interactive-nets-19-million-in-series-a-funding-round"
+        ]
+      }
+    ],
     "waterloo_ties": [
       "place"
     ],
@@ -60898,7 +61772,11 @@
       "sources": [
         "https://communitech.ca/technews/roundup-for-january-2023.html",
         "https://www.businesswire.com/news/home/20221021005378/en/Odyssey-Interactive-Raises-%252419-Million-Series-A-to-Launch-Omega-Strikers-to-Mobile-Devices-and-Consoles-in-February-2023",
-        "https://www.waterlooedc.ca/blog/leveling-up-why-odyssey-interactive-chose-waterloo"
+        "https://www.waterlooedc.ca/blog/leveling-up-why-odyssey-interactive-chose-waterloo",
+        "https://www.osler.com/en/about-us/representative-work/odyssey-interactive/",
+        "https://www.odysseyinteractive.gg/press",
+        "https://www.businesswire.com/news/home/20221021005378/en/Odyssey-Interactive-Raises-%2419-Million-Series-A-to-Launch-Omega-Strikers-to-Mobile-Devices-and-Consoles-in-February-2023",
+        "https://www.gamedeveloper.com/game-platforms/odyssey-interactive-nets-19-million-in-series-a-funding-round"
       ]
     }
   },
@@ -61525,12 +62403,24 @@
       "place"
     ],
     "programs": [],
-    "exit": null,
+    "exit": {
+      "kind": "acquired",
+      "acquirer": "Newlook Industries Corp.",
+      "date": "2004-03-18",
+      "source_urls": [
+        "https://www.sec.gov/Archives/edgar/data/1040702/000104070204000024/eq22004.pdf#page=2",
+        "https://www.sec.gov/Archives/edgar/data/1040702/000104070204000017/mar182004.htm",
+        "https://www.sec.gov/Archives/edgar/data/1040702/000104070203000056/nov182003.htm"
+      ]
+    },
     "metadata": {
       "sources": [
         "http://www.garywill.com:80/digest/wtd0308.htm",
         "https://itworldcanada.com/?p=38272",
-        "https://sec.gov/Archives/edgar/data/1040702/000104070203000056/nov182003.htm"
+        "https://sec.gov/Archives/edgar/data/1040702/000104070203000056/nov182003.htm",
+        "https://www.sec.gov/Archives/edgar/data/1040702/000104070204000024/eq22004.pdf#page=2",
+        "https://www.sec.gov/Archives/edgar/data/1040702/000104070204000017/mar182004.htm",
+        "https://www.sec.gov/Archives/edgar/data/1040702/000104070203000056/nov182003.htm"
       ]
     }
   },
@@ -61832,7 +62722,22 @@
         "wikipedia_url": ""
       }
     ],
-    "funding_rounds": [],
+    "funding_rounds": [
+      {
+        "date": "2020-05-21",
+        "round": "Seed",
+        "amount_usd": null,
+        "lead_investors": [],
+        "other_investors": [
+          "Garage Capital",
+          "Advisors Fund",
+          "Insite Property Group"
+        ],
+        "source_urls": [
+          "https://www.openunit.com/press/seed-round"
+        ]
+      }
+    ],
     "waterloo_ties": [
       "founder"
     ],
@@ -61841,7 +62746,8 @@
     "metadata": {
       "sources": [
         "https://www.ycombinator.com/companies/openunit",
-        "https://www.ycombinator.com/founders/363201-taylor-cooney"
+        "https://www.ycombinator.com/founders/363201-taylor-cooney",
+        "https://www.openunit.com/press/seed-round"
       ]
     }
   },
@@ -62976,7 +63882,38 @@
     "yc_batch": "",
     "capital_raised_usd": null,
     "founders": [],
-    "funding_rounds": [],
+    "funding_rounds": [
+      {
+        "date": "2019-02-04",
+        "round": "Investment",
+        "amount_usd": null,
+        "lead_investors": [],
+        "other_investors": [
+          "Export Development Canada"
+        ],
+        "source_urls": [
+          "https://www.edc.ca/en/about-us/news/ppoptica-2019.html",
+          "https://uwaterloo.ca/systems-design-engineering/news/syde-grad-wins-one-million-backing"
+        ]
+      },
+      {
+        "date": "2021-07-08",
+        "round": "Series B",
+        "amount_usd": null,
+        "lead_investors": [
+          "Ag Capital Canada"
+        ],
+        "other_investors": [
+          "Synovus Family Office",
+          "Fulcrum Global Capital",
+          "Export Development Canada"
+        ],
+        "source_urls": [
+          "https://ppo.ca/blog/press_articles/pp-optica-secures-series-b-funding-round/",
+          "https://agcapitalcanada.com/press-releases/ag-capital-canada-leads-series-b-funding-round-for-pp-optica/"
+        ]
+      }
+    ],
     "waterloo_ties": [
       "place"
     ],
@@ -62987,7 +63924,11 @@
         "http://news.communitech.ca/news/startups/pp-optica-remains-optimistic-about-space-mission-post-rocket-disaster/",
         "https://betakit.com/federal-government-invests-2-4-million-in-pp-optica-to-help-meat-processors-automate-food-safety/",
         "https://gust.com/companies/p_p_optica",
-        "https://www.cbinsights.com/company/pp-optica"
+        "https://www.cbinsights.com/company/pp-optica",
+        "https://www.edc.ca/en/about-us/news/ppoptica-2019.html",
+        "https://uwaterloo.ca/systems-design-engineering/news/syde-grad-wins-one-million-backing",
+        "https://ppo.ca/blog/press_articles/pp-optica-secures-series-b-funding-round/",
+        "https://agcapitalcanada.com/press-releases/ag-capital-canada-leads-series-b-funding-round-for-pp-optica/"
       ]
     }
   },
@@ -67441,7 +68382,43 @@
     "yc_batch": "",
     "capital_raised_usd": null,
     "founders": [],
-    "funding_rounds": [],
+    "funding_rounds": [
+      {
+        "date": "2019-09-17",
+        "round": "Seed",
+        "amount_usd": null,
+        "lead_investors": [
+          "Real Ventures"
+        ],
+        "other_investors": [
+          "SAP.iO",
+          "BDC Capital Women in Technology Venture Fund"
+        ],
+        "source_urls": [
+          "https://www.prnewswire.com/news-releases/talent-data-platform-plum-raises-4-2m-to-prepare-organizations-for-the-future-of-work-300919930.html"
+        ]
+      },
+      {
+        "date": "2023-02-21",
+        "round": "Growth",
+        "amount_usd": 6000000,
+        "lead_investors": [
+          "Pearson Ventures"
+        ],
+        "other_investors": [
+          "JFF Ventures",
+          "Strada Education Network",
+          "Export Development Canada",
+          "Real Ventures",
+          "BDC Capital Women in Technology Venture Fund",
+          "EduLab Capital Partners",
+          "Impact Engine"
+        ],
+        "source_urls": [
+          "https://www.globenewswire.com/news-release/2023/02/21/2611961/0/en/Plum-Raises-6-Million-USD-to-Help-Employers-Ensure-Their-Employees-Flourish.html"
+        ]
+      }
+    ],
     "waterloo_ties": [
       "place"
     ],
@@ -67460,7 +68437,9 @@
       "sources": [
         "https://betakit.com/plum-acquired-by-us-based-phenom-to-reduce-bad-hires-in-the-age-of-ai/",
         "https://www.acceleratorcentre.com/",
-        "https://www.acceleratorcentre.com/our-startups/"
+        "https://www.acceleratorcentre.com/our-startups/",
+        "https://www.prnewswire.com/news-releases/talent-data-platform-plum-raises-4-2m-to-prepare-organizations-for-the-future-of-work-300919930.html",
+        "https://www.globenewswire.com/news-release/2023/02/21/2611961/0/en/Plum-Raises-6-Million-USD-to-Help-Employers-Ensure-Their-Employees-Flourish.html"
       ]
     }
   },
@@ -67685,6 +68664,20 @@
     ],
     "funding_rounds": [
       {
+        "date": "2015-01-21",
+        "round": "Financing",
+        "amount_usd": null,
+        "lead_investors": [
+          "iNovia Capital"
+        ],
+        "other_investors": [
+          "SoftTech VC"
+        ],
+        "source_urls": [
+          "https://www.prnewswire.com/news-releases/poka-raises-25m-in-funding-to-launch-a-social-industrial-revolution-289291001.html"
+        ]
+      },
+      {
         "date": "2018",
         "round": "",
         "amount_usd": null,
@@ -67728,7 +68721,8 @@
     "metadata": {
       "sources": [
         "https://betakit.com/poka-to-be-acquired-by-swedish-enterprise-software-giant-ifs-in-reported-200-million-deal/",
-        "https://uwaterloo.ca/news/waterloo-alumni-shine-deloitte-2021-technology-fast-50-list"
+        "https://uwaterloo.ca/news/waterloo-alumni-shine-deloitte-2021-technology-fast-50-list",
+        "https://www.prnewswire.com/news-releases/poka-raises-25m-in-funding-to-launch-a-social-industrial-revolution-289291001.html"
       ]
     }
   },
@@ -68167,7 +69161,20 @@
         "wikipedia_url": ""
       }
     ],
-    "funding_rounds": [],
+    "funding_rounds": [
+      {
+        "date": "2022-08-07",
+        "round": "Investment",
+        "amount_usd": null,
+        "lead_investors": [],
+        "other_investors": [
+          "Zillionize"
+        ],
+        "source_urls": [
+          "https://www.zillionize.com/2022/08/07/zillionize-invests-in-polymath-robotics-%E2%80%93-plug-play-autonomy-for-industrial-vehicles/"
+        ]
+      }
+    ],
     "waterloo_ties": [
       "founder"
     ],
@@ -68176,7 +69183,8 @@
     "metadata": {
       "sources": [
         "https://www.ycombinator.com/companies/polymath-robotics",
-        "https://www.ycombinator.com/founders/920849-ilia-baranov"
+        "https://www.ycombinator.com/founders/920849-ilia-baranov",
+        "https://www.zillionize.com/2022/08/07/zillionize-invests-in-polymath-robotics-%E2%80%93-plug-play-autonomy-for-industrial-vehicles/"
       ]
     }
   },
@@ -68620,7 +69628,34 @@
     "yc_batch": "",
     "capital_raised_usd": null,
     "founders": [],
-    "funding_rounds": [],
+    "funding_rounds": [
+      {
+        "date": "2019-08-22",
+        "round": "Series A",
+        "amount_usd": null,
+        "lead_investors": [
+          "McRock Capital"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.newswire.ca/news-releases/praemo-raises-3-5m-in-series-a-funding-for-razor-tm-technology-redefining-the-future-of-industrial-operations-899734603.html"
+        ]
+      },
+      {
+        "date": "2020-10-09",
+        "round": "Follow-on",
+        "amount_usd": null,
+        "lead_investors": [],
+        "other_investors": [
+          "McRock iNFund LP",
+          "Caterpillar Venture Capital",
+          "BDC Capital Industrial Innovation Venture Fund"
+        ],
+        "source_urls": [
+          "https://mcrockcapital.com/praemo-raises-cad-4-5-million-from-mcrock-caterpillar-venture-capital-and-bdc-capitals-industrial-innovation-venture-fund/"
+        ]
+      }
+    ],
     "waterloo_ties": [
       "place"
     ],
@@ -68630,7 +69665,9 @@
       "sources": [
         "https://betakit.com/praemo-raises-3-5-million-to-develop-industrial-iot-platform",
         "https://betakit.com/praemo-raises-4-5-million-cad-in-series-a-follow-on-financing/",
-        "https://communitech.ca/technews/praemo-completes-cdn3-5-million-series-a.html"
+        "https://communitech.ca/technews/praemo-completes-cdn3-5-million-series-a.html",
+        "https://www.newswire.ca/news-releases/praemo-raises-3-5m-in-series-a-funding-for-razor-tm-technology-redefining-the-future-of-industrial-operations-899734603.html",
+        "https://mcrockcapital.com/praemo-raises-cad-4-5-million-from-mcrock-caterpillar-venture-capital-and-bdc-capitals-industrial-innovation-venture-fund/"
       ]
     }
   },
@@ -69738,7 +70775,27 @@
         "wikipedia_url": ""
       }
     ],
-    "funding_rounds": [],
+    "funding_rounds": [
+      {
+        "date": "2020-09-02",
+        "round": "Financing",
+        "amount_usd": null,
+        "lead_investors": [
+          "Luge Capital",
+          "GreenSky Capital",
+          "MaRS IAF"
+        ],
+        "other_investors": [
+          "iNovia Capital",
+          "BDC",
+          "CIBC Innovation Banking"
+        ],
+        "source_urls": [
+          "https://greensky.vc/greensky-accelerator-fund-iii-invests-in-pronavigator/",
+          "https://insurance-canada.ca/2020/09/02/pronavigator-financing-round-platform-expansion/"
+        ]
+      }
+    ],
     "waterloo_ties": [
       "place"
     ],
@@ -69755,11 +70812,25 @@
         ]
       }
     ],
-    "exit": null,
+    "exit": {
+      "kind": "acquired",
+      "acquirer": "Guidewire Software",
+      "date": "2025-11-07",
+      "source_urls": [
+        "https://www.guidewire.com/en/about/press-center/press-releases/20251028/guidewire-signs-definitive-agreement-to-acquire-pronavigator",
+        "https://www.sec.gov/Archives/edgar/data/1528396/000152839626000014/gwre-20260131.htm",
+        "https://www.sec.gov/Archives/edgar/data/1528396/000152839626000046/gwre-20260731.htm"
+      ]
+    },
     "metadata": {
       "sources": [
         "https://web.archive.org/web/20180113180155/http://velocity.uwaterloo.ca/companies",
-        "https://www.velocityincubator.com/company/pronavigator"
+        "https://www.velocityincubator.com/company/pronavigator",
+        "https://www.guidewire.com/en/about/press-center/press-releases/20251028/guidewire-signs-definitive-agreement-to-acquire-pronavigator",
+        "https://www.sec.gov/Archives/edgar/data/1528396/000152839626000014/gwre-20260131.htm",
+        "https://www.sec.gov/Archives/edgar/data/1528396/000152839626000046/gwre-20260731.htm",
+        "https://greensky.vc/greensky-accelerator-fund-iii-invests-in-pronavigator/",
+        "https://insurance-canada.ca/2020/09/02/pronavigator-financing-round-platform-expansion/"
       ]
     }
   },
@@ -71099,7 +72170,24 @@
         "wikipedia_url": ""
       }
     ],
-    "funding_rounds": [],
+    "funding_rounds": [
+      {
+        "date": "2026-06-23",
+        "round": "Seed",
+        "amount_usd": 2500000,
+        "lead_investors": [
+          "Two Small Fish Ventures"
+        ],
+        "other_investors": [
+          "UC Investments",
+          "Quantacet",
+          "UCeed"
+        ],
+        "source_urls": [
+          "https://qubictech.co/media/qubic-secures-oversubscribed-2-5-million-usd-seed-round/"
+        ]
+      }
+    ],
     "waterloo_ties": [
       "place"
     ],
@@ -71131,7 +72219,8 @@
         "https://creativedestructionlab.com/companies/qubic/",
         "https://qubictech.co/about/",
         "https://uwaterloo.ca/institute-for-quantum-computing/about/quantum-startups",
-        "https://www.acceleratorcentre.com/our-startups/"
+        "https://www.acceleratorcentre.com/our-startups/",
+        "https://qubictech.co/media/qubic-secures-oversubscribed-2-5-million-usd-seed-round/"
       ]
     }
   },
@@ -72118,12 +73207,22 @@
       "place"
     ],
     "programs": [],
-    "exit": null,
+    "exit": {
+      "kind": "acquired",
+      "acquirer": "Deluxe Corporation",
+      "date": "2017-04-04",
+      "source_urls": [
+        "https://investors.deluxe.com/news-events/press-releases/detail/214/deluxe-corporation-completes-acquisition-of-rdm-corporation-of-canada",
+        "https://www.sec.gov/Archives/edgar/data/27996/000002799617000059/exhibit991042720178-k.htm"
+      ]
+    },
     "metadata": {
       "sources": [
         "http://news.communitech.ca/tech-roundup-for-february-2017/",
         "https://gowlingwlg.com/en/insights-resources/client-work/2017/deluxe-corporation-cross-border-acquisition",
-        "https://kitchener.ctvnews.ca/waterloo-s-rdm-corporation-to-be-purchased-in-us-70m-deal-1.3285511"
+        "https://kitchener.ctvnews.ca/waterloo-s-rdm-corporation-to-be-purchased-in-us-70m-deal-1.3285511",
+        "https://investors.deluxe.com/news-events/press-releases/detail/214/deluxe-corporation-completes-acquisition-of-rdm-corporation-of-canada",
+        "https://www.sec.gov/Archives/edgar/data/27996/000002799617000059/exhibit991042720178-k.htm"
       ]
     }
   },
@@ -74049,7 +75148,39 @@
         "wikipedia_url": ""
       }
     ],
-    "funding_rounds": [],
+    "funding_rounds": [
+      {
+        "date": "2023-07-18",
+        "round": "Pre-seed",
+        "amount_usd": null,
+        "lead_investors": [
+          "Panache Ventures",
+          "Y Combinator"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.reworkd.ai/blog/reworkd-raises-1-25m"
+        ]
+      },
+      {
+        "date": "2024-07-24",
+        "round": "Seed",
+        "amount_usd": null,
+        "lead_investors": [],
+        "other_investors": [
+          "AI Grant",
+          "SVA",
+          "Paul Graham",
+          "General Catalyst",
+          "Y Combinator",
+          "Panache Ventures",
+          "Rebel Fund"
+        ],
+        "source_urls": [
+          "https://www.reworkd.ai/blog/reworkd-raises-4m-seed"
+        ]
+      }
+    ],
     "waterloo_ties": [
       "founder"
     ],
@@ -74057,7 +75188,9 @@
     "exit": null,
     "metadata": {
       "sources": [
-        "https://www.ycombinator.com/companies/reworkd"
+        "https://www.ycombinator.com/companies/reworkd",
+        "https://www.reworkd.ai/blog/reworkd-raises-1-25m",
+        "https://www.reworkd.ai/blog/reworkd-raises-4m-seed"
       ]
     }
   },
@@ -74830,7 +75963,25 @@
         "wikipedia_url": ""
       }
     ],
-    "funding_rounds": [],
+    "funding_rounds": [
+      {
+        "date": "2024-07-09",
+        "round": "Pre-seed",
+        "amount_usd": null,
+        "lead_investors": [],
+        "other_investors": [
+          "Exceptional Ventures",
+          "ODX by On Deck",
+          "Minded Ventures",
+          "AngelList Fund",
+          "CABHI",
+          "Ontario Brain Institute"
+        ],
+        "source_urls": [
+          "https://www.prweb.com/releases/neurotech-wellness-company-roga-raises-1-2m-in-pre-seed-funding-302191501.html"
+        ]
+      }
+    ],
     "waterloo_ties": [
       "place"
     ],
@@ -74854,7 +76005,8 @@
         "https://uwaterloo.ca/daily-bulletin/2024-07-16",
         "https://uwaterloo.ca/daily-bulletin/2024-07-16#breaking-the-cycle-of-burnout",
         "https://web.archive.org/web/20230321200624/https://velocityincubator.com/company/",
-        "https://www.velocityincubator.com/company/roga-e0529"
+        "https://www.velocityincubator.com/company/roga-e0529",
+        "https://www.prweb.com/releases/neurotech-wellness-company-roga-raises-1-2m-in-pre-seed-funding-302191501.html"
       ]
     }
   },
@@ -75083,7 +76235,27 @@
         "wikipedia_url": ""
       }
     ],
-    "funding_rounds": [],
+    "funding_rounds": [
+      {
+        "date": "2022-02-22",
+        "round": "Series A",
+        "amount_usd": null,
+        "lead_investors": [
+          "Inovia Capital"
+        ],
+        "other_investors": [
+          "Intel Capital",
+          "Round13 Capital",
+          "Garage Capital",
+          "Ken Miller Capital"
+        ],
+        "source_urls": [
+          "https://www.inovia.vc/inovia-conversations/connecting-the-dots-how-routethis-is-revolutionizing-the-world-of-connectivity/",
+          "https://gowlingwlg.com/en-gb/insights-resources/client-work/2022/routethis-announces-series-a-investment-round",
+          "https://communitech.ca/technews/routethis-raises-cdn25m-series-a-round.html"
+        ]
+      }
+    ],
     "waterloo_ties": [
       "place"
     ],
@@ -75093,7 +76265,10 @@
       "sources": [
         "https://routethis.com/about",
         "https://www.communitech.ca/technews/routethis-launches-resolve-platform-to-empower-isps-to-provide-world-class-support-experiences.html",
-        "https://www.routethis.com/about"
+        "https://www.routethis.com/about",
+        "https://www.inovia.vc/inovia-conversations/connecting-the-dots-how-routethis-is-revolutionizing-the-world-of-connectivity/",
+        "https://gowlingwlg.com/en-gb/insights-resources/client-work/2022/routethis-announces-series-a-investment-round",
+        "https://communitech.ca/technews/routethis-raises-cdn25m-series-a-round.html"
       ]
     }
   },
@@ -76445,7 +77620,21 @@
         "wikipedia_url": ""
       }
     ],
-    "funding_rounds": [],
+    "funding_rounds": [
+      {
+        "date": "2026-06-04",
+        "round": "Series A",
+        "amount_usd": 8000000,
+        "lead_investors": [
+          "Avenue Growth Partners"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.prnewswire.com/news-releases/scispot-raises-8m-series-a-to-help-life-sciences-labs-move-faster-302790717.html",
+          "https://www.scispot.com/blog/scispot-series-a-funding"
+        ]
+      }
+    ],
     "waterloo_ties": [
       "place"
     ],
@@ -76485,7 +77674,9 @@
         "https://web.archive.org/web/20220123113709/https://velocityincubator.com/company/",
         "https://www.newswire.ca/news-releases/scispot-raises-8m-series-a-to-help-life-sciences-labs-move-faster-840217183.html",
         "https://www.velocityincubator.com/company/scispot",
-        "https://www.ycombinator.com/companies/scispot-io"
+        "https://www.ycombinator.com/companies/scispot-io",
+        "https://www.prnewswire.com/news-releases/scispot-raises-8m-series-a-to-help-life-sciences-labs-move-faster-302790717.html",
+        "https://www.scispot.com/blog/scispot-series-a-funding"
       ]
     }
   },
@@ -78126,7 +79317,22 @@
         "wikipedia_url": ""
       }
     ],
-    "funding_rounds": [],
+    "funding_rounds": [
+      {
+        "date": "2023-03-15",
+        "round": "Financing",
+        "amount_usd": null,
+        "lead_investors": [
+          "First Ascent Ventures",
+          "Export Development Canada"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.newsfilecorp.com/release/158392",
+          "https://firstascentventures.com/shinydocs-receives-16-25-million-in-financing-to-help-organizations-drive-more-value-from-unstructured-data/"
+        ]
+      }
+    ],
     "waterloo_ties": [
       "place"
     ],
@@ -78138,7 +79344,8 @@
         "https://craft.co/shinydocs",
         "https://shinydocs.com/about",
         "https://www.newsfilecorp.com/release/158392",
-        "https://www.shinydocs.com/"
+        "https://www.shinydocs.com/",
+        "https://firstascentventures.com/shinydocs-receives-16-25-million-in-financing-to-help-organizations-drive-more-value-from-unstructured-data/"
       ]
     }
   },
@@ -80513,12 +81720,20 @@
       "place"
     ],
     "programs": [],
-    "exit": null,
+    "exit": {
+      "kind": "acquired",
+      "acquirer": "Research In Motion",
+      "date": "2006-07-07",
+      "source_urls": [
+        "https://www.sec.gov/Archives/edgar/data/1070235/000090956707000770/o36215exv99w5.htm"
+      ]
+    },
     "metadata": {
       "sources": [
         "http://www.communitech.ca:80/NewsArticles/Improve%20image,%20local%20high-tech%20community%20told.htm",
         "https://mccarthy.ca/en/work/cases/research-motion-completes-acquisition-slipstream-data",
-        "https://www.itbusiness.ca/news/rim-quietly-buys-slipstream-data-for-compression-technology/8810"
+        "https://www.itbusiness.ca/news/rim-quietly-buys-slipstream-data-for-compression-technology/8810",
+        "https://www.sec.gov/Archives/edgar/data/1070235/000090956707000770/o36215exv99w5.htm"
       ]
     }
   },
@@ -81570,6 +82785,22 @@
         "source_urls": [
           "https://betakit.com/solink-secures-60-million-usd-series-c-and-backing-from-goldman-sachs-to-become-cloud-video-surveillance-leader/"
         ]
+      },
+      {
+        "date": "2026-10-29",
+        "round": "Financing",
+        "amount_usd": null,
+        "lead_investors": [
+          "Vertu Capital"
+        ],
+        "other_investors": [
+          "Goldman Sachs Alternatives",
+          "Golub Growth",
+          "Comcast Ventures"
+        ],
+        "source_urls": [
+          "https://solink.com/resources/solink-raises-more-than-100-million-in-new-funding/"
+        ]
       }
     ],
     "waterloo_ties": [
@@ -81580,7 +82811,8 @@
     "metadata": {
       "sources": [
         "https://uwaterloo.ca/engineering/news/alums-software-company-secures-us60-million",
-        "https://uwaterloo.ca/news/waterloo-linked-startups-track-billion-dollar-annual"
+        "https://uwaterloo.ca/news/waterloo-linked-startups-track-billion-dollar-annual",
+        "https://solink.com/resources/solink-raises-more-than-100-million-in-new-funding/"
       ]
     }
   },
@@ -83973,12 +85205,22 @@
       "place"
     ],
     "programs": [],
-    "exit": null,
+    "exit": {
+      "kind": "acquired",
+      "acquirer": "PartnerHero",
+      "date": "2023-05-04",
+      "source_urls": [
+        "https://www.prnewswire.com/news-releases/partnerhero-acquires-summatti-an-ai-powered-conversation-analytics-platform-301816066.html",
+        "https://gowlingwlg.com/en-gb/insights-resources/client-work/2023/partnerhero-acquires-summatti"
+      ]
+    },
     "metadata": {
       "sources": [
         "https://communitech.ca/technews/partnerhero-acquires-waterloo-based-summatti-an-ai-powered-conversation-analytics-platform.html",
         "https://gowlingwlg.com/en/insights-resources/client-work/2023/partnerhero-acquires-summatti",
-        "https://www.partnerhero.com/blog/partnerhero-acquires-summatti"
+        "https://www.partnerhero.com/blog/partnerhero-acquires-summatti",
+        "https://www.prnewswire.com/news-releases/partnerhero-acquires-summatti-an-ai-powered-conversation-analytics-platform-301816066.html",
+        "https://gowlingwlg.com/en-gb/insights-resources/client-work/2023/partnerhero-acquires-summatti"
       ]
     }
   },
@@ -84527,7 +85769,49 @@
         "wikipedia_url": ""
       }
     ],
-    "funding_rounds": [],
+    "funding_rounds": [
+      {
+        "date": "2023-02-21",
+        "round": "Seed",
+        "amount_usd": 7000000,
+        "lead_investors": [
+          "SOLV Energy"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.swaprobotics.com/news-feed",
+          "https://www.siliconranch.com/stories/silicon-ranch-makes-strategic-investment-in-swap-robotics/",
+          "https://www.solvenergy.com/news/solv-energy-partners-with-swap-robotics-to-optimize-operations-on-utility-solar-sites"
+        ]
+      },
+      {
+        "date": "2024-11-18",
+        "round": "Strategic",
+        "amount_usd": null,
+        "lead_investors": [],
+        "other_investors": [
+          "ARRAY Technologies"
+        ],
+        "source_urls": [
+          "https://ir.arraytechinc.com/news-releases/news-release-details/array-announces-3-million-investment-swap-robotics-drive/",
+          "https://www.swaprobotics.com/news-feed",
+          "https://www.siliconranch.com/stories/silicon-ranch-makes-strategic-investment-in-swap-robotics/"
+        ]
+      },
+      {
+        "date": "2025-06-03",
+        "round": "Strategic",
+        "amount_usd": null,
+        "lead_investors": [],
+        "other_investors": [
+          "Silicon Ranch"
+        ],
+        "source_urls": [
+          "https://www.siliconranch.com/stories/silicon-ranch-makes-strategic-investment-in-swap-robotics/",
+          "https://www.swaprobotics.com/news-feed"
+        ]
+      }
+    ],
     "waterloo_ties": [
       "place"
     ],
@@ -84546,7 +85830,11 @@
     "exit": null,
     "metadata": {
       "sources": [
-        "https://www.velocityincubator.com/company/swap-robotics"
+        "https://www.velocityincubator.com/company/swap-robotics",
+        "https://www.swaprobotics.com/news-feed",
+        "https://www.siliconranch.com/stories/silicon-ranch-makes-strategic-investment-in-swap-robotics/",
+        "https://www.solvenergy.com/news/solv-energy-partners-with-swap-robotics-to-optimize-operations-on-utility-solar-sites",
+        "https://ir.arraytechinc.com/news-releases/news-release-details/array-announces-3-million-investment-swap-robotics-drive/"
       ]
     }
   },
@@ -88305,12 +89593,22 @@
       "place"
     ],
     "programs": [],
-    "exit": null,
+    "exit": {
+      "kind": "acquired",
+      "acquirer": "Alpine Software Group (ASG III subsidiaries)",
+      "date": "2023-01-13",
+      "source_urls": [
+        "https://www.fasken.com/en/experience/2023/05/subsidiaries-of-asg-iii-acquire-thinklp-and-anderson-oxford",
+        "https://www.willkie.com/news/2023/01/willkie-advises-alpine-software-group"
+      ]
+    },
     "metadata": {
       "sources": [
         "https://communitech.ca/technews/tech-news-roundup-for-august-2023.html",
         "https://www.businesswire.com/news/home/20230113005038/en",
-        "https://www.thinklp.com/"
+        "https://www.thinklp.com/",
+        "https://www.fasken.com/en/experience/2023/05/subsidiaries-of-asg-iii-acquire-thinklp-and-anderson-oxford",
+        "https://www.willkie.com/news/2023/01/willkie-advises-alpine-software-group"
       ]
     }
   },
@@ -90792,7 +92090,26 @@
         "wikipedia_url": ""
       }
     ],
-    "funding_rounds": [],
+    "funding_rounds": [
+      {
+        "date": "2016-08-17",
+        "round": "Financing",
+        "amount_usd": null,
+        "lead_investors": [
+          "Real Ventures"
+        ],
+        "other_investors": [
+          "Relentless Pursuit Partners",
+          "MaRS IAF",
+          "Green Century Investment",
+          "Bryker Capital"
+        ],
+        "source_urls": [
+          "https://www.gci.vc/post/tritonwear-to-change-the-way-the-world-prepares-for-tokyo-2020",
+          "https://uwaterloo.ca/news/waterloo-tech-changes-way-competitive-swimmers-train"
+        ]
+      }
+    ],
     "waterloo_ties": [
       "founder"
     ],
@@ -90830,7 +92147,8 @@
         "https://uwaterloo.ca/news/waterloo-tech-changes-way-competitive-swimmers-train",
         "https://web.archive.org/web/20150702140318/http://velocity.uwaterloo.ca/companies/",
         "https://web.archive.org/web/20151209235434/http://velocity.uwaterloo.ca/companies/",
-        "https://www.velocityincubator.com/company/tritonwear"
+        "https://www.velocityincubator.com/company/tritonwear",
+        "https://www.gci.vc/post/tritonwear-to-change-the-way-the-world-prepares-for-tokyo-2020"
       ]
     }
   },
@@ -91007,7 +92325,30 @@
         "wikipedia_url": ""
       }
     ],
-    "funding_rounds": [],
+    "funding_rounds": [
+      {
+        "date": "2020-05-29",
+        "round": "Seed",
+        "amount_usd": null,
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://trusscore.com/press-releases/trusscore-raises-5-33-million-in-seed-financing-round.html"
+        ]
+      },
+      {
+        "date": "2021-10-14",
+        "round": "Series A",
+        "amount_usd": null,
+        "lead_investors": [
+          "Round 13 Capital"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://trusscore.com/press-releases/trusscore-aims-to-disrupt-status-quo-in-construction-sector-with-26-million-series-a-raise.html"
+        ]
+      }
+    ],
     "waterloo_ties": [
       "place"
     ],
@@ -91031,7 +92372,9 @@
         "https://web.archive.org/web/20241011202633/https://velocityincubator.com/company/",
         "https://www.communitech.ca/technews/trusscore-raises-cdn26m-series-a-round.html",
         "https://www.theglobeandmail.com/business/article-trusscore-inc-is-the-team-leading-the-anti-drywall-revolution",
-        "https://www.velocityincubator.com/company/trusscore"
+        "https://www.velocityincubator.com/company/trusscore",
+        "https://trusscore.com/press-releases/trusscore-raises-5-33-million-in-seed-financing-round.html",
+        "https://trusscore.com/press-releases/trusscore-aims-to-disrupt-status-quo-in-construction-sector-with-26-million-series-a-raise.html"
       ]
     }
   },
@@ -91572,7 +92915,18 @@
         "wikipedia_url": ""
       }
     ],
-    "funding_rounds": [],
+    "funding_rounds": [
+      {
+        "date": "2024-12-12",
+        "round": "Seed",
+        "amount_usd": null,
+        "lead_investors": [],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.tuvahealth.com/news"
+        ]
+      }
+    ],
     "waterloo_ties": [
       "founder"
     ],
@@ -91581,7 +92935,8 @@
     "metadata": {
       "sources": [
         "https://www.ycombinator.com/companies/tuva-health",
-        "https://www.ycombinator.com/founders/879667-coco-zuloaga"
+        "https://www.ycombinator.com/founders/879667-coco-zuloaga",
+        "https://www.tuvahealth.com/news"
       ]
     }
   },
@@ -92977,12 +94332,22 @@
         ]
       }
     ],
-    "exit": null,
+    "exit": {
+      "kind": "acquired",
+      "acquirer": "Altium",
+      "date": "2017-08-25",
+      "source_urls": [
+        "https://announcements.asx.com.au/asxpdf/20181015/pdf/43z7zg2zfdcmrq.pdf#page=71",
+        "https://announcements.asx.com.au/asxpdf/20170828/pdf/43lt5y1mslmxbc.pdf#page=1"
+      ]
+    },
     "metadata": {
       "sources": [
         "https://en.wikipedia.org/wiki/Upverter",
         "https://www.ycombinator.com/companies/upverter",
-        "https://www.ycombinator.com/founders/16951-stephen-hamer"
+        "https://www.ycombinator.com/founders/16951-stephen-hamer",
+        "https://announcements.asx.com.au/asxpdf/20181015/pdf/43z7zg2zfdcmrq.pdf#page=71",
+        "https://announcements.asx.com.au/asxpdf/20170828/pdf/43lt5y1mslmxbc.pdf#page=1"
       ]
     }
   },
@@ -94299,6 +95664,18 @@
         ]
       },
       {
+        "date": "2015-01-14",
+        "round": "Series B",
+        "amount_usd": null,
+        "lead_investors": [
+          "Bessemer Venture Partners"
+        ],
+        "other_investors": [],
+        "source_urls": [
+          "https://www.vidyard.com/press-releases/vidyard-raises-18m-bessemer-venture-partners-investors-fuel-video-marketing-industry/"
+        ]
+      },
+      {
         "date": "2016",
         "round": "Series C",
         "amount_usd": 35000000,
@@ -94386,7 +95763,8 @@
         "https://web.archive.org/web/20150702140318/http://velocity.uwaterloo.ca/companies/",
         "https://www.velocityincubator.com/company/vidyard",
         "https://www.ycombinator.com/companies/vidyard",
-        "https://buildfromhere.substack.com/p/it-starts-as-a-project"
+        "https://buildfromhere.substack.com/p/it-starts-as-a-project",
+        "https://www.vidyard.com/press-releases/vidyard-raises-18m-bessemer-venture-partners-investors-fuel-video-marketing-industry/"
       ]
     }
   },
@@ -95498,6 +96876,26 @@
     ],
     "funding_rounds": [
       {
+        "date": "2022",
+        "round": "Series B",
+        "amount_usd": 18400000,
+        "lead_investors": [
+          "Cycle Capital"
+        ],
+        "other_investors": [
+          "GM Ventures",
+          "TDK Ventures",
+          "Vitro",
+          "EDC",
+          "BDC"
+        ],
+        "source_urls": [
+          "https://cyclecapital.com/wp-content/uploads/2024/04/CycleCapital-Rapport_Impact_ESG_2023-FINAL_LR.pdf#page=15",
+          "https://www.prnewswire.com/news-releases/tdk-ventures-teams-with-vuereal-to-accelerate-microprinting-for-microled-301529434.html",
+          "https://tdk-ventures.com/news/announcements/tdk-ventures-teams-with-vuereal-to-accelerate-microprinting-for-microled/"
+        ]
+      },
+      {
         "date": "2025-02",
         "round": "Series C",
         "amount_usd": 40500000,
@@ -95537,7 +96935,10 @@
       "sources": [
         "https://betakit.com/vuereal-secures-58-4-million-cad-series-c-to-boost-its-semiconductor-production/",
         "https://uwaterloo.ca/engineering/news/alumni-micro-tech-startup-lands-58m-investment",
-        "https://www.semiconductor-today.com/news_items/2025/jan/vuereal-310125.shtml"
+        "https://www.semiconductor-today.com/news_items/2025/jan/vuereal-310125.shtml",
+        "https://cyclecapital.com/wp-content/uploads/2024/04/CycleCapital-Rapport_Impact_ESG_2023-FINAL_LR.pdf#page=15",
+        "https://www.prnewswire.com/news-releases/tdk-ventures-teams-with-vuereal-to-accelerate-microprinting-for-microled-301529434.html",
+        "https://tdk-ventures.com/news/announcements/tdk-ventures-teams-with-vuereal-to-accelerate-microprinting-for-microled/"
       ]
     }
   },
