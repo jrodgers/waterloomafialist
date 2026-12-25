@@ -6,7 +6,7 @@ A research dataset of companies connected to Waterloo through a founder, local o
 
 ## Read the list
 
-The December 23, 2026 snapshot covers 2,034 companies and ventures, 629 funding rounds and 1,853 links to 29 programs and communities. Company details, including funding and location, can be incomplete. [Suggest a correction](#corrections-and-removal).
+The December 25, 2026 snapshot covers 2,034 companies and ventures, 630 funding rounds and 1,854 links to 29 programs and communities. Company details, including funding and location, can be incomplete. [Suggest a correction](#corrections-and-removal).
 
 The website and CSV export use the same company records. The directory includes only programs with a documented company or founder link. We keep unlinked programs separately for research. The optional `events` and `portfolios` arrays distinguish historical listings and investments from program participation.
 
@@ -40,15 +40,15 @@ This edition includes companies at different levels of documentation. We conside
 
 ### Founder coverage
 
-Of 2,034 ventures, 1,098 have at least one named founder. The 1,975 founder entries count company relationships. One person can start several ventures. A blank list means we have no confirmed names in this edition. A populated list can still be incomplete.
+Of 2,034 ventures, 1,099 have at least one named founder. The 1,976 founder entries count company relationships. One person can start several ventures. A blank list means we have no confirmed names in this edition. A populated list can still be incomplete.
 
 | Source group | With a named founder | Total ventures |
 | --- | ---: | ---: |
 | Velocity directory and archives | 485 | 700 |
-| Accelerator Centre roster | 226 | 634 |
+| Accelerator Centre roster | 227 | 634 |
 | StartupCampWaterloo schedules | 13 | 41 |
 
-The groups overlap. The [people index](data/people-index.json) links 604 founder credits to specific public sources. For earlier credits, consult the company’s `metadata.sources`. Sources include archived Velocity profiles, Accelerator Centre interviews, public company team pages and the [Waterloo Mathematics founder directory](https://uwaterloo.ca/math/entrepreneurship-and-innovation/startups-and-founders).
+The groups overlap. The [people index](data/people-index.json) links 606 founder credits to specific public sources. For earlier credits, consult the company’s `metadata.sources`. Sources include archived Velocity profiles, Accelerator Centre interviews, public company team pages and the [Waterloo Mathematics founder directory](https://uwaterloo.ca/math/entrepreneurship-and-innovation/startups-and-founders).
 
 The index also records one project creator credit and 19 proposed presenter credits. Only explicit founder or co-founder evidence qualifies for `founders`. A demo proposal records the person named on the schedule. For example, William Spaetzel [described creating CastRoller](https://www.marketingovercoffee.com/2007/06/27/businessweek/) and appeared on two demo lists. These credits do not establish that he founded an incorporated company.
 
@@ -77,7 +77,7 @@ This edition adapts 253 records from [The Dominion List v1.5.3 by Antoine Nivard
 To combine the two lists, join `metadata.dominion_id` here to `id` in the pinned [upstream data](https://github.com/antoinenivard/dominionlist/blob/e96a0cc7298775dae526a79ec96b976b73a8d470/data/companies.json). Do this before counting companies or summing capital. Our own IDs persist across editions. The [redirect file](data/redirects.json) maps retired IDs to surviving IDs after merges.
 
 - Dates preserve the available precision, including `YYYY` and `YYYY-MM`. Empty strings, empty arrays and nulls indicate missing or unclassified information. An active company with unknown ownership has a blank status.
-- Amounts are in USD. This edition includes 43 reported round valuations and two acquisition values. Only figures with a supporting link appear in `valuation_usd` and `value_usd`. Reported amounts may be approximate. Check the linked announcement for transaction terms and timing.
+- Amounts are in USD. This edition includes 44 reported round valuations and two acquisition values. Only figures with a supporting link appear in `valuation_usd` and `value_usd`. Reported amounts may be approximate. Check the linked announcement for transaction terms and timing.
 - Company descriptions are original summaries where available. A blank description leaves the linked source as the starting point for research.
 
 ## Corrections and removal
@@ -90,7 +90,7 @@ The data files are generated. A pull request can illustrate a correction. We clo
 
 ## Cite this edition
 
-> Waterloo Mafia. *The Waterloo Mafia List*, version 0.4.9, December 23, 2026. https://github.com/jrodgers/waterloomafialist. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+> Waterloo Mafia. *The Waterloo Mafia List*, version 0.4.10, December 25, 2026. https://github.com/jrodgers/waterloomafialist. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
 For records with a Dominion ID and for the alias map, also credit Antoine Nivard, [The Dominion List v1.5.3](https://github.com/antoinenivard/dominionlist/tree/e96a0cc7298775dae526a79ec96b976b73a8d470), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), adapted by Waterloo Mafia. Indicate changes when redistributing it. The [data license](LICENSE-DATA) covers our data. The [MIT license](LICENSE) covers the scripts. Linked sites retain their own terms.
 

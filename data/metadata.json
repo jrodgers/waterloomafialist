@@ -1,6 +1,6 @@
 {
-  "version": "0.4.9",
-  "date": "2026-12-23",
+  "version": "0.4.10",
+  "date": "2026-12-25",
   "sources": [
     "Waterloo Mafia research",
     "Public sources listed in each record",
@@ -36,7 +36,7 @@
     "ventures": 41
   },
   "founders": {
-    "companies": 1098,
-    "entries": 1975
+    "companies": 1099,
+    "entries": 1976
   }
 }

@@ -23317,6 +23317,44 @@
         "source_urls": [
           "https://www.databricks.com/company/newsroom/press-releases/databricks-grows-80-yoy-surpasses-7b-revenue-run-rate-scales"
         ]
+      },
+      {
+        "date": "2026-12-16",
+        "round": "Strategic",
+        "amount_usd": 4000000000,
+        "valuation_usd": 236000000000,
+        "lead_investors": [
+          "TPG",
+          "Clearlake",
+          "J.P. Morgan Asset Management",
+          "T. Rowe Price"
+        ],
+        "other_investors": [
+          "Andreessen Horowitz",
+          "Baillie Gifford",
+          "BDT & MSD Partners",
+          "BlackRock",
+          "CPP Investments",
+          "Capital Group",
+          "Coatue",
+          "Fidelity Management & Research Company",
+          "Franklin Templeton",
+          "GIC",
+          "Insight Partners",
+          "Kinetic Partners",
+          "Lead Edge Capital",
+          "Premji Invest",
+          "Sixth Street",
+          "Summit Partners",
+          "Temasek",
+          "Thrive Capital",
+          "UC Investments",
+          "WCM Investment Management",
+          "XN"
+        ],
+        "source_urls": [
+          "https://www.databricks.com/company/newsroom/press-releases/databricks-surpasses-8-billion-revenue-run-rate-growing-70-year"
+        ]
       }
     ],
     "waterloo_ties": [
@@ -23332,7 +23370,8 @@
         "https://techcrunch.com/2017/08/22/big-data-analytics-platform-databricks-raises-140m-series-d-round-led-by-andreessen-horowitz/",
         "https://techcrunch.com/2019/02/05/databricks-raises-250m-series-e-for-its-analytics-platform/",
         "https://www.crunchbase.com/organization/databricks",
-        "https://www.databricks.com/company/newsroom/press-releases/databricks-raises-10-billion-series-j"
+        "https://www.databricks.com/company/newsroom/press-releases/databricks-raises-10-billion-series-j",
+        "https://www.databricks.com/company/newsroom/press-releases/databricks-surpasses-8-billion-revenue-run-rate-growing-70-year"
       ],
       "dominion_id": "databricks"
     }
@@ -53699,7 +53738,7 @@
     "id": "masaro",
     "name": "Masaro",
     "website": "https://masaro.io/",
-    "description": "",
+    "description": "Construction scheduling software that updates project plans as work progresses.",
     "hq_city": "",
     "hq_region": "",
     "hq_country": "",
@@ -53713,7 +53752,7 @@
       {
         "name": "Hussain Arwani",
         "role": "Founder",
-        "waterloo_institution": "",
+        "waterloo_institution": "University of Waterloo",
         "wikipedia_url": ""
       },
       {
@@ -53725,7 +53764,8 @@
     ],
     "funding_rounds": [],
     "waterloo_ties": [
-      "place"
+      "place",
+      "founder"
     ],
     "programs": [
       {
@@ -53742,7 +53782,9 @@
     "exit": null,
     "metadata": {
       "sources": [
-        "https://www.velocityincubator.com/company/masaro"
+        "https://www.velocityincubator.com/company/masaro",
+        "https://www.startupecosystem.ca/partners/hussain-arwani/",
+        "https://uwaterloo.ca/engineering/sites/default/files/uploads/documents/chemeng_project_summaries_2015.pdf#page=23"
       ]
     }
   },
@@ -89358,7 +89400,14 @@
     "status": "",
     "yc_batch": "",
     "capital_raised_usd": null,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Steven Zahanov",
+        "role": "Founder",
+        "waterloo_institution": "",
+        "wikipedia_url": ""
+      }
+    ],
     "funding_rounds": [],
     "waterloo_ties": [
       "place"
@@ -89373,6 +89422,15 @@
         "source_urls": [
           "https://www.acceleratorcentre.com/our-startups/"
         ]
+      },
+      {
+        "program": "AC:RevLab",
+        "cohorts": [],
+        "years": [],
+        "source_urls": [
+          "https://www.acceleratorcentre.com/news/accelerator-centre-welcomes-third-cohort-of-acrevlab-accelerating-revenue-growth-for-ontarios-most-promising-tech-companies/"
+        ],
+        "relationship": "Third cohort"
       }
     ],
     "exit": null,
